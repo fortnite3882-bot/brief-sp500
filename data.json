@@ -1,5 +1,254 @@
 {
  "aujourdhui": {
+  "date": "2026-11-30",
+  "maj": "2026-11-30T12:47:47.564358+00:00",
+  "cours": [],
+  "resume": {
+   "titre": "Entre euphorie boursière et réalités géopolitiques : décryptage d'un marché complexe",
+   "en_bref": "Le S&P 500 traverse une période d'optimisme historique rappelant les cycles passés, tout en restant sous surveillance face aux turbulences mondiales. Les investisseurs jonglent désormais entre l'engouement pour l'intelligence artificielle et des tensions énergétiques persistantes.",
+   "analyse": [
+    {
+     "titre": "Contexte global : de l'euphorie à la prudence",
+     "texte": "Les marchés boursiers viennent de connaître leur meilleure semaine de Thanksgiving depuis 2008, signalant un fort appétit pour le risque. Cependant, le souvenir historique de chutes brutales après ces périodes invite à une certaine vigilance. Cette confiance des investisseurs repose largement sur la conviction que la situation financière personnelle des Américains s'améliorera en 2027."
+    },
+    {
+     "titre": "Intelligence artificielle : moteur de croissance et d'incertitude",
+     "texte": "L'IA demeure un thème dominant avec des fonds d'investissement misant massivement sur des acteurs comme Anthropic pour un boom en 2027. Parallèlement, des figures comme Jensen Huang de Nvidia font face à des auditions parlementaires, soulignant la pression politique croissante sur les géants de la tech. Cette dualité entre innovation prometteuse et régulation accrue façonne les attentes de croissance du marché."
+    },
+    {
+     "titre": "Pétrole et géopolitique : tensions sous-jacentes",
+     "texte": "Malgré des tensions accrues au Moyen-Orient et les manœuvres de l'OPEP+, les prix du pétrole tendent vers une perte mensuelle, illustrant une demande mondiale incertaine. L'Irak cherche à augmenter ses capacités de production, ajoutant une pression sur les quotas du cartel. Cette dynamique complexe impacte directement les coûts opérationnels des entreprises, notamment dans le secteur aérien confronté à des chocs de carburant."
+    },
+    {
+     "titre": "Stabilité macroéconomique : le poids des coûts énergétiques",
+     "texte": "La hausse des prix de l'énergie pousse les ménages et les gouvernements, comme au Royaume-Uni, à envisager des mesures correctives pour protéger le pouvoir d'achat. Ces surcoûts énergétiques pèsent sur la consommation discrétionnaire et influencent indirectement les marges des entreprises. La gestion de l'inflation énergétique devient ainsi un levier crucial pour maintenir la trajectoire de croissance actuelle du marché."
+    }
+   ],
+   "scenarios": {
+    "haussier": "La poursuite du bull market, portée par l'intégration technologique de l'IA et une amélioration continue de la confiance des ménages, pourrait propulser les indices vers de nouveaux sommets.",
+    "baissier": "Une escalade imprévue des tensions géopolitiques couplée à une défaillance des régulateurs sur le secteur de l'IA pourrait déclencher une correction similaire aux épisodes de volatilité historique post-Thanksgiving."
+   },
+   "sentiment": {
+    "haussier": 50,
+    "neutre": 30,
+    "baissier": 20,
+    "explication": "Un optimisme palpable sur les marchés financiers est tempéré par une prudence nécessaire face aux tensions énergétiques et géopolitiques mondiales."
+   },
+   "calendrier": [],
+   "ambiance": {
+    "nom": "électrique",
+    "teinte": 45
+   }
+  },
+  "calendrier": [],
+  "ambiance": {
+   "nom": "électrique",
+   "teinte": 45
+  },
+  "titres": [
+   {
+    "source": "MarketWatch",
+    "titre": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+    "lien": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
+    "lien": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+    "lien": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
+    "lien": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental",
+    "lien": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
+    "lien": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+    "lien": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+    "lien": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+    "lien": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Should I fix my energy bill? Four things to consider as prices soar",
+    "lien": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "lien": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+    "lien": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Are you paying too much tax? Here's how to check",
+    "lien": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Some Scots in higher council tax bands to get £100 energy payment",
+    "lien": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+    "lien": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "DWP deploys 600 extra staff with services still offline after cyber attack",
+    "lien": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Kim Jong Un to visit China, says state media",
+    "lien": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Modi revives bill to dramatically redraw India's political map",
+    "lien": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+    "lien": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+    "lien": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Musetti leads Italy to fourth straight Davis Cup",
+    "lien": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "lien": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Brazil legend Neymar passes 500 career goals",
+    "lien": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Powerful Alaska earthquake prompts brief tsunami warning",
+    "lien": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "New trend in climate policy: Every country for itself?",
+    "lien": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+    "lien": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Pakistan’s first astronaut in orbit returns to Earth",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+    "lien": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+    "lien": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Will AI make us stupid? Some studies already point to declining cognition",
+    "lien": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+    "lien": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+    "lien": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "China Cuts LNG Imports as High Global Gas Prices Bite",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+    "lien": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
+    "lien": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-11-29",
   "maj": "2026-11-29T11:21:15.448667+00:00",
   "cours": [],
@@ -251,219 +500,6 @@
     "source": "OilPrice",
     "titre": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
     "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-11-28",
-  "maj": "2026-11-28T11:14:33.196164+00:00",
-  "cours": [],
-  "resume": null,
-  "calendrier": [],
-  "ambiance": {
-   "nom": "",
-   "teinte": 124
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-    "lien": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-    "lien": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-    "lien": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-    "lien": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-    "lien": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-    "lien": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-    "lien": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The warnings behind this week’s stock-market rally",
-    "lien": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-    "lien": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-    "lien": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-    "lien": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "UK to pay 'participation' fee to deliver EU deals",
-    "lien": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "My self-care ritual is a meal at a fancy restaurant - on my own",
-    "lien": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Why is there a shortage of 'wizard' elevator mechanics?",
-    "lien": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Butcher blames costs for closure after 127 years",
-    "lien": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Will new energy fixes cost more in January?",
-    "lien": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'We're scared to turn our heating on'",
-    "lien": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "How much is your rent in Birmingham?",
-    "lien": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-    "lien": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "lien": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "lien": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    "lien": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Eight killed in Peruvian military helicopter crash",
-    "lien": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-    "lien": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "lien": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "lien": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-    "lien": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-    "lien": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Several students killed in blast beside Afghan school",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Gaza’s chess players survive a genocide and rebuild a community",
-    "lien": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-    "lien": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Spain faces political shift as far right gains ground",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "What can we learn from successful peace deals? | Episode 2",
-    "lien": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-    "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
-    "lien": "https://oilprice.com/Energy/Energy-General/Georgia-Voters-to-Decide-Fate-of-17-Billion-Data-Center-Megaproject.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
-    "lien": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-    "lien": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html"
    }
   ]
  }
