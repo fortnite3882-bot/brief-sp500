@@ -1,5 +1,282 @@
 {
  "aujourdhui": {
+  "date": "2026-12-01",
+  "maj": "2026-12-01T20:16:07.338181+00:00",
+  "cours": [],
+  "resume": {
+   "titre": "Le S&P 500 à la croisée des chemins entre optimisme boursier et turbulences géopolitiques",
+   "en_bref": "Le marché américain reste porté par une confiance institutionnelle solide et l'attrait des leaders technologiques. Toutefois, cette sérénité est mise à l'épreuve par des tensions géopolitiques mondiales et l'anticipation d'une politique monétaire plus restrictive.",
+   "analyse": [
+    {
+     "titre": "Contexte global et confiance des initiés",
+     "texte": "Le marché bénéficie d'un signal positif avec des dirigeants d'entreprises qui achètent leurs propres actions lors des replis, témoignant de leur confiance en la valeur intrinsèque de leurs sociétés. Cet optimisme est soutenu par des investisseurs comme Bill Ackman qui parient sur une fin d'année euphorique pour les indices. Cependant, cette dynamique est contrastée par une volatilité sociale et des tensions internationales croissantes qui pourraient tempérer cet élan."
+    },
+    {
+     "titre": "Taux et politique monétaire de la Fed",
+     "texte": "L'anticipation d'une hausse des taux par la Réserve fédérale en décembre pèse sur les actifs sans rendement immédiat, comme en témoigne la baisse du prix de l'or. Cette perspective de resserrement monétaire force les investisseurs à réévaluer les valorisations des actions, particulièrement dans les secteurs sensibles aux coûts d'emprunt. Le marché surveille désormais de près les indicateurs économiques pour jauger la capacité de l'économie à absorber ces taux élevés."
+    },
+    {
+     "titre": "Énergie, pétrole et géopolitique",
+     "texte": "Les marchés énergétiques sont sous pression en raison des menaces iraniennes sur les infrastructures pétrolières du Golfe et des incertitudes sur la production au Venezuela. Parallèlement, les conflits au Moyen-Orient et la situation en Ukraine continuent de perturber les chaînes d'approvisionnement et les relations commerciales internationales. Ces tensions créent des risques inflationnistes qui pourraient compliquer la tâche de la Fed dans sa gestion de l'économie."
+    },
+    {
+     "titre": "Entreprises, IA et résultats technologiques",
+     "texte": "Le secteur technologique, porté par des leaders comme Nvidia et Anthropic, demeure le moteur de croissance principal du S&P 500 grâce à l'IA. Malgré les restrictions d'exportation imposées par la Chine sur les robots humanoïdes et les débats sur la sécurité des données, les investisseurs continuent de privilégier les acteurs dominants de l'innovation. La performance boursière de ces géants reste le baromètre central de la confiance des investisseurs dans la pérennité de cette expansion numérique."
+    }
+   ],
+   "scenarios": {
+    "haussier": "La résilience des résultats technologiques couplée aux achats d'initiés pourrait propulser le S&P 500 vers de nouveaux sommets malgré les taux.",
+    "baissier": "Une escalade des menaces pétrolières au Moyen-Orient ou une hausse des taux plus agressive que prévu par la Fed pourrait déclencher des prises de bénéfices massives."
+   },
+   "sentiment": {
+    "haussier": 45,
+    "neutre": 30,
+    "baissier": 25,
+    "explication": "Le ton oscille entre un enthousiasme institutionnel marqué pour les actions et une inquiétude pragmatique face à l'instabilité géopolitique mondiale."
+   },
+   "calendrier": [
+    {
+     "fr": "Indice PMI manufacturier",
+     "pourquoi": "Évaluer la santé du secteur industriel américain."
+    },
+    {
+     "fr": "Ouvertures de postes (JOLTS)",
+     "pourquoi": "Mesurer la tension sur le marché de l'emploi."
+    }
+   ],
+   "ambiance": {
+    "nom": "électrique",
+    "teinte": 280
+   }
+  },
+  "calendrier": [
+   {
+    "t": "2026-12-01T15:00:00+00:00",
+    "titre": "ISM Manufacturing PMI",
+    "impact": 2,
+    "prevu": "55.0",
+    "precedent": "55.5",
+    "fr": "Indice PMI manufacturier",
+    "pourquoi": "Évaluer la santé du secteur industriel américain."
+   },
+   {
+    "t": "2026-12-01T15:00:00+00:00",
+    "titre": "JOLTS Job Openings",
+    "impact": 2,
+    "prevu": "7.44M",
+    "precedent": "7.52M",
+    "fr": "Ouvertures de postes (JOLTS)",
+    "pourquoi": "Mesurer la tension sur le marché de l'emploi."
+   }
+  ],
+  "ambiance": {
+   "nom": "électrique",
+   "teinte": 280
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "Gen Z is more likely to bet on sports than invest, poll finds",
+    "lien": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "China restricts exports of humanoid robots — and underlying tech",
+    "lien": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Bill Ackman sees a ‘bull run’ to end 2026",
+    "lien": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+    "lien": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
+    "lien": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+    "lien": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "What it’s like to study abroad — 40 years after graduating from college",
+    "lien": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+    "lien": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "lien": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+    "lien": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+    "lien": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Ford to end car production in Germany after more than 100 years",
+    "lien": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Discount retailer Poundstretcher up for sale, boss tells staff",
+    "lien": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "How Nvidia became a money-making machine worth trillions",
+    "lien": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Thames Water's lenders submit last ditch rescue plan",
+    "lien": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "lien": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+    "lien": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "lien": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "lien": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "lien": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Modi government's bills to expand parliament clear first hurdle",
+    "lien": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Spain's vote-winner vows to govern but not cling to power at all costs",
+    "lien": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "lien": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+    "lien": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+    "lien": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+    "lien": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Protests erupt in Beirut over Hezbollah explosives case",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "US Supreme Court split over Alaska’s seizure of plane for smuggled beers",
+    "lien": "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Russia and Pakistan seek to expand economic cooperation",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Independent team probes lead contamination after US Army Iowa detonations",
+    "lien": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Chile arrests French athletes for desecrating archaeological site",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Russia Loses Major Turkish Oil Buyer",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Loses-Major-Turkish-Oil-Buyer.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan",
+    "lien": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
+    "lien": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-11-30",
   "maj": "2026-11-30T12:47:47.564358+00:00",
   "cours": [],
@@ -245,261 +522,6 @@
     "source": "OilPrice",
     "titre": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
     "lien": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-11-29",
-  "maj": "2026-11-29T11:21:15.448667+00:00",
-  "cours": [],
-  "resume": {
-   "titre": "Entre incertitudes géopolitiques et enjeux énergétiques, le S&P 500 face à ses défis",
-   "en_bref": "Le marché est actuellement tiraillé entre des craintes liées à la dépendance technologique et des tensions internationales majeures. Les investisseurs privilégient la prudence face à des risques climatiques et énergétiques persistants.",
-   "analyse": [
-    {
-     "titre": "Contexte économique global",
-     "texte": "Les préoccupations quotidiennes des ménages américains, marquées par des questions de précarité et de planification de retraite, reflètent une anxiété latente. Cette psychologie prudente influence les flux d'investissement vers des actifs plus sécurisés. L'incertitude globale freine l'appétit pour la prise de risque sur les actions."
-    },
-    {
-     "titre": "Tensions géopolitiques",
-     "texte": "Les conflits en Ukraine et au Moyen-Orient, couplés aux élections en Espagne et aux tensions à Taïwan, créent un climat d'instabilité mondiale. Ces événements perturbent la confiance des investisseurs internationaux. La volatilité augmente lorsque les tensions diplomatiques menacent la stabilité des zones économiques clés."
-    },
-    {
-     "titre": "Énergie et infrastructures",
-     "texte": "La menace d'un hiver rigoureux en Europe et les défis des infrastructures électriques aux États-Unis pèsent sur le secteur de l'énergie. L'incapacité à répondre à la demande croissante en électricité limite le potentiel de croissance industrielle. Les investissements dans le renouvelable et l'uranium montrent une transition énergétique complexe et coûteuse."
-    },
-    {
-     "titre": "Entreprises et technologie",
-     "texte": "La dépendance excessive des portefeuilles envers des figures comme le PDG de Nvidia illustre une vulnérabilité technologique. Parallèlement, des projets d'infrastructure comme les centres de données IA font face à des obstacles réglementaires et légaux. Cette concentration technologique expose le S&P 500 à des corrections brutales en cas de désillusion sur l'IA."
-    }
-   ],
-   "scenarios": {
-    "haussier": "La stabilisation des tensions géopolitiques et une résolution des freins sur les infrastructures IA pourraient relancer l'optimisme.",
-    "baissier": "Une escalade énergétique en Europe ou une déception sur les résultats des entreprises technologiques clés pourrait entraîner une correction sévère."
-   },
-   "sentiment": {
-    "haussier": 20,
-    "neutre": 30,
-    "baissier": 50,
-    "explication": "Le ton global est marqué par une anxiété diffuse liée à la précarité financière, aux conflits armés et aux défis énergétiques."
-   },
-   "calendrier": [
-    {
-     "fr": "Incertitudes sur les retraits de retraite",
-     "pourquoi": "Sujet récurrent sur la pérennité financière des ménages américains face au risque de marché."
-    },
-    {
-     "fr": "Risque de choc énergétique hivernal",
-     "pourquoi": "L'Europe redoute une flambée des prix de l'énergie en cas d'hiver très rigoureux."
-    },
-    {
-     "fr": "Instabilité politique et électorale",
-     "pourquoi": "Les élections en Espagne et les tensions au Moyen-Orient pèsent sur la stabilité mondiale."
-    },
-    {
-     "fr": "Obstacles pour les centres de données IA",
-     "pourquoi": "Google fait face à des blocages légaux pour la construction de ses infrastructures."
-    },
-    {
-     "fr": "Retards sur les réseaux électriques",
-     "pourquoi": "Les États-Unis peinent à construire les lignes nécessaires pour répondre à la demande énergétique."
-    }
-   ],
-   "ambiance": {
-    "nom": "Inquiète",
-    "teinte": 20
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Inquiète",
-   "teinte": 20
-  },
-  "titres": [
-   {
-    "source": "MarketWatch",
-    "titre": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-    "lien": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-    "lien": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-    "lien": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-    "lien": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-    "lien": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-    "lien": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-    "lien": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "What’s the most tax-efficient way to donate to charity?",
-    "lien": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "lien": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Table for one: Why my self-care treat is a fancy meal on my own",
-    "lien": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "lien": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Independent shops pin hopes on Christmas events",
-    "lien": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "How to cut the cost of Christmas, from dinners to days out",
-    "lien": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "What do people think of Translink's off-peak discount ending?",
-    "lien": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Being scammed is 'such a challenge to overcome'",
-    "lien": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Christmas market 'absolutely vital' for businesses",
-    "lien": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Israeli leadership rivals hold talks to break election deadlock",
-    "lien": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-    "lien": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Spaniards vote in general election with PM Sanchez in tight race",
-    "lien": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-    "lien": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Google halts 'illegal construction' of Belgian AI data centre",
-    "lien": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "lien": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Argentina's bid to stop Falklands oil drilling rejected",
-    "lien": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-    "lien": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Bondi Beach attack hero receives Australia’s highest bravery award",
-    "lien": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Israeli West Bank settler industries are strangling the Palestinian economy",
-    "lien": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-    "lien": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Philippine families seek justice as Duterte’s ICC trial set to open",
-    "lien": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
-    "lien": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
-    "lien": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
-    "lien": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
-    "lien": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
-    "lien": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "New York Bets $228 Million on the Future of Offshore Wind",
-    "lien": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-    "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html"
    }
   ]
  }
