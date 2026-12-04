@@ -1,5 +1,321 @@
 {
  "aujourdhui": {
+  "date": "2026-12-04",
+  "maj": "2026-12-04T03:48:26.391129+00:00",
+  "cours": [],
+  "resume": {
+   "titre": "Entre incertitudes géopolitiques et enjeux technologiques, le S&P 500 navigue en eaux troubles",
+   "en_bref": "Le marché est actuellement tiraillé entre une volatilité accrue liée à l'IA et une toile de fond géopolitique mondiale instable. Les investisseurs surveillent étroitement les données sur l'emploi américain pour jauger la solidité de l'économie.",
+   "analyse": [
+    {
+     "titre": "Contexte global et géopolitique",
+     "texte": "Le monde fait face à une multiplication des zones de tension, de l'Ukraine au Moyen-Orient, aggravée par des instabilités politiques en série. Ces conflits créent une prime de risque qui pousse les investisseurs vers des valeurs refuges comme l'or. La montée de ces incertitudes pèse mécaniquement sur la confiance des marchés boursiers mondiaux."
+    },
+    {
+     "titre": "Dynamique de l'emploi et économie",
+     "texte": "Les chiffres attendus sur le changement de l'emploi non agricole et le taux de chômage sont des indicateurs clés de la santé de la consommation américaine. Un ralentissement des créations d'emplois pourrait refroidir les anticipations de croissance. Cela influence directement les décisions des investisseurs sur le S&P 500, très sensible au pouvoir d'achat des ménages."
+    },
+    {
+     "titre": "Énergie et matières premières",
+     "texte": "La chute record des prix de l'essence en novembre et les débats sur les licences pétrolières influencent les coûts opérationnels des entreprises. Parallèlement, la lutte pour les parts de marché au sein de l'OPEP+ maintient une pression sur le secteur énergétique. Ces fluctuations affectent les marges des entreprises et les anticipations d'inflation."
+    },
+    {
+     "titre": "Technologie, IA et régulations",
+     "texte": "Le secteur technologique, moteur du S&P 500, traverse une phase de volatilité marquée par des pressions réglementaires sur l'IA et des scrutins politiques sur les exportations de puces. Nvidia, au centre de ces attentions, illustre les risques de concentration sur les valeurs IA. La capacité des entreprises à maintenir leurs investissements malgré ces obstacles dictera la direction de l'indice."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Une stabilisation des tensions géopolitiques combinée à des résultats d'entreprises technologiques résilients pourrait rassurer les investisseurs.",
+    "baissier": "Un marché du travail trop affaibli ou une escalade des conflits internationaux accentuerait la fuite des capitaux vers les actifs refuges."
+   },
+   "sentiment": {
+    "haussier": 25,
+    "neutre": 35,
+    "baissier": 40,
+    "explication": "Le ton général reflète une méfiance croissante face aux incertitudes géopolitiques et aux vents contraires réglementaires pesant sur les géants de la technologie."
+   },
+   "calendrier": [
+    {
+     "fr": "Salaires horaires moyens",
+     "pourquoi": "Mesure la pression inflationniste salariale et le pouvoir d'achat des consommateurs."
+    },
+    {
+     "fr": "Créations d'emplois non agricoles",
+     "pourquoi": "Indicateur majeur de la vitalité économique et de l'état du marché du travail."
+    },
+    {
+     "fr": "Taux de chômage",
+     "pourquoi": "Reflète la santé globale de l'économie américaine et la résilience de l'emploi."
+    },
+    {
+     "fr": "Sentiment des consommateurs",
+     "pourquoi": "Mesure la confiance des ménages face à l'avenir économique et à l'inflation."
+    },
+    {
+     "fr": "Anticipations d'inflation",
+     "pourquoi": "Influence la politique monétaire future et les décisions d'investissement à long terme."
+    }
+   ],
+   "ambiance": {
+    "nom": "Tension",
+    "teinte": 10
+   }
+  },
+  "calendrier": [
+   {
+    "t": "2026-12-04T13:30:00+00:00",
+    "titre": "Average Hourly Earnings m/m",
+    "impact": 3,
+    "prevu": "0.3%",
+    "precedent": "0.4%",
+    "fr": "Salaires horaires moyens",
+    "pourquoi": "Mesure la pression inflationniste salariale et le pouvoir d'achat des consommateurs."
+   },
+   {
+    "t": "2026-12-04T13:30:00+00:00",
+    "titre": "Non-Farm Employment Change",
+    "impact": 3,
+    "prevu": "92K",
+    "precedent": "165K",
+    "fr": "Créations d'emplois non agricoles",
+    "pourquoi": "Indicateur majeur de la vitalité économique et de l'état du marché du travail."
+   },
+   {
+    "t": "2026-12-04T13:30:00+00:00",
+    "titre": "Unemployment Rate",
+    "impact": 3,
+    "prevu": "4.1%",
+    "precedent": "4.1%",
+    "fr": "Taux de chômage",
+    "pourquoi": "Reflète la santé globale de l'économie américaine et la résilience de l'emploi."
+   },
+   {
+    "t": "2026-12-04T15:00:00+00:00",
+    "titre": "Prelim UoM Consumer Sentiment",
+    "impact": 2,
+    "prevu": "53.4",
+    "precedent": "51.0",
+    "fr": "Sentiment des consommateurs",
+    "pourquoi": "Mesure la confiance des ménages face à l'avenir économique et à l'inflation."
+   },
+   {
+    "t": "2026-12-04T15:00:00+00:00",
+    "titre": "Prelim UoM Inflation Expectations",
+    "impact": 2,
+    "prevu": "",
+    "precedent": "4.3%",
+    "fr": "Anticipations d'inflation",
+    "pourquoi": "Influence la politique monétaire future et les décisions d'investissement à long terme."
+   }
+  ],
+  "ambiance": {
+   "nom": "Tension",
+   "teinte": 10
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "lien": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+    "lien": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "lien": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "lien": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "lien": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+    "lien": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "lien": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+    "lien": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+    "lien": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+    "lien": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "lien": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+    "lien": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+    "lien": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "The biggest revelations of Jensen Huang's week in Washington",
+    "lien": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Number of billionaires hits record high, banking giant says",
+    "lien": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Three pairs of scissors? How to win at Secret Santa gifting",
+    "lien": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Electricity grid operator boss resigns as government backs fresh leadership",
+    "lien": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Why people see totally different social media comments",
+    "lien": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "lien": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "China seeks to regulate relationships between humans and robots",
+    "lien": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Carney abandons 2030 climate target as his major projects bill advances",
+    "lien": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "lien": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Number of billionaires hits record high, banking giant says",
+    "lien": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "lien": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "China seeks to regulate relationships between humans and robots",
+    "lien": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "New York City to ban fast e-bikes after fatal crashes",
+    "lien": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Race to form new Israeli governing coalition hit by ultimatum",
+    "lien": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Moscow warns of reciprocal action unless US frees Russian reporter",
+    "lien": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Rapturous scenes as Venezuela opposition leader returns from exile",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+    "lien": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+    "lien": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Canada’s controversial bill to fast-track projects clears House of Commons",
+    "lien": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Salvadorans join Haitian forces to retake strategic sites from gangs",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Trump issues 63 pardons and commutations, White House says",
+    "lien": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Can Ghana turn its raw commodities into industrial wealth?",
+    "lien": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "The Permian's Next Oil Boom Lies Deeper",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Britain Moves to Ban New North Sea Oil Licenses",
+    "lien": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-03",
   "maj": "2026-12-03T01:26:41.585086+00:00",
   "cours": [],
@@ -260,283 +576,6 @@
     "source": "OilPrice",
     "titre": "Venezuela’s Opposition Vows to Attract $200 Billion Energy Investment",
     "lien": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Opposition-Vows-to-Attract-200-Billion-Energy-Investment.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-01",
-  "maj": "2026-12-01T20:16:07.338181+00:00",
-  "cours": [],
-  "resume": {
-   "titre": "Le S&P 500 à la croisée des chemins entre optimisme boursier et turbulences géopolitiques",
-   "en_bref": "Le marché américain reste porté par une confiance institutionnelle solide et l'attrait des leaders technologiques. Toutefois, cette sérénité est mise à l'épreuve par des tensions géopolitiques mondiales et l'anticipation d'une politique monétaire plus restrictive.",
-   "analyse": [
-    {
-     "titre": "Contexte global et confiance des initiés",
-     "texte": "Le marché bénéficie d'un signal positif avec des dirigeants d'entreprises qui achètent leurs propres actions lors des replis, témoignant de leur confiance en la valeur intrinsèque de leurs sociétés. Cet optimisme est soutenu par des investisseurs comme Bill Ackman qui parient sur une fin d'année euphorique pour les indices. Cependant, cette dynamique est contrastée par une volatilité sociale et des tensions internationales croissantes qui pourraient tempérer cet élan."
-    },
-    {
-     "titre": "Taux et politique monétaire de la Fed",
-     "texte": "L'anticipation d'une hausse des taux par la Réserve fédérale en décembre pèse sur les actifs sans rendement immédiat, comme en témoigne la baisse du prix de l'or. Cette perspective de resserrement monétaire force les investisseurs à réévaluer les valorisations des actions, particulièrement dans les secteurs sensibles aux coûts d'emprunt. Le marché surveille désormais de près les indicateurs économiques pour jauger la capacité de l'économie à absorber ces taux élevés."
-    },
-    {
-     "titre": "Énergie, pétrole et géopolitique",
-     "texte": "Les marchés énergétiques sont sous pression en raison des menaces iraniennes sur les infrastructures pétrolières du Golfe et des incertitudes sur la production au Venezuela. Parallèlement, les conflits au Moyen-Orient et la situation en Ukraine continuent de perturber les chaînes d'approvisionnement et les relations commerciales internationales. Ces tensions créent des risques inflationnistes qui pourraient compliquer la tâche de la Fed dans sa gestion de l'économie."
-    },
-    {
-     "titre": "Entreprises, IA et résultats technologiques",
-     "texte": "Le secteur technologique, porté par des leaders comme Nvidia et Anthropic, demeure le moteur de croissance principal du S&P 500 grâce à l'IA. Malgré les restrictions d'exportation imposées par la Chine sur les robots humanoïdes et les débats sur la sécurité des données, les investisseurs continuent de privilégier les acteurs dominants de l'innovation. La performance boursière de ces géants reste le baromètre central de la confiance des investisseurs dans la pérennité de cette expansion numérique."
-    }
-   ],
-   "scenarios": {
-    "haussier": "La résilience des résultats technologiques couplée aux achats d'initiés pourrait propulser le S&P 500 vers de nouveaux sommets malgré les taux.",
-    "baissier": "Une escalade des menaces pétrolières au Moyen-Orient ou une hausse des taux plus agressive que prévu par la Fed pourrait déclencher des prises de bénéfices massives."
-   },
-   "sentiment": {
-    "haussier": 45,
-    "neutre": 30,
-    "baissier": 25,
-    "explication": "Le ton oscille entre un enthousiasme institutionnel marqué pour les actions et une inquiétude pragmatique face à l'instabilité géopolitique mondiale."
-   },
-   "calendrier": [
-    {
-     "fr": "Indice PMI manufacturier",
-     "pourquoi": "Évaluer la santé du secteur industriel américain."
-    },
-    {
-     "fr": "Ouvertures de postes (JOLTS)",
-     "pourquoi": "Mesurer la tension sur le marché de l'emploi."
-    }
-   ],
-   "ambiance": {
-    "nom": "électrique",
-    "teinte": 280
-   }
-  },
-  "calendrier": [
-   {
-    "t": "2026-12-01T15:00:00+00:00",
-    "titre": "ISM Manufacturing PMI",
-    "impact": 2,
-    "prevu": "55.0",
-    "precedent": "55.5",
-    "fr": "Indice PMI manufacturier",
-    "pourquoi": "Évaluer la santé du secteur industriel américain."
-   },
-   {
-    "t": "2026-12-01T15:00:00+00:00",
-    "titre": "JOLTS Job Openings",
-    "impact": 2,
-    "prevu": "7.44M",
-    "precedent": "7.52M",
-    "fr": "Ouvertures de postes (JOLTS)",
-    "pourquoi": "Mesurer la tension sur le marché de l'emploi."
-   }
-  ],
-  "ambiance": {
-   "nom": "électrique",
-   "teinte": 280
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "Gen Z is more likely to bet on sports than invest, poll finds",
-    "lien": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "China restricts exports of humanoid robots — and underlying tech",
-    "lien": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "Bill Ackman sees a ‘bull run’ to end 2026",
-    "lien": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-    "lien": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
-    "lien": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-    "lien": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "What it’s like to study abroad — 40 years after graduating from college",
-    "lien": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
-    "lien": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "lien": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
-    "lien": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-    "lien": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Ford to end car production in Germany after more than 100 years",
-    "lien": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Discount retailer Poundstretcher up for sale, boss tells staff",
-    "lien": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "How Nvidia became a money-making machine worth trillions",
-    "lien": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Thames Water's lenders submit last ditch rescue plan",
-    "lien": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Anthropic says it has found theoretical weaknesses in encryption technology",
-    "lien": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-    "lien": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Below-inflation public sector pay would be a 'disgrace', union says",
-    "lien": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-    "lien": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-    "lien": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Modi government's bills to expand parliament clear first hurdle",
-    "lien": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Spain's vote-winner vows to govern but not cling to power at all costs",
-    "lien": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-    "lien": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-    "lien": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-    "lien": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Trump says Turkiye will give up Russian defence systems and get F-35s",
-    "lien": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Protests erupt in Beirut over Hezbollah explosives case",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "‘Very good conversation’: Eisenkot and Trump speak by phone",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US Supreme Court split over Alaska’s seizure of plane for smuggled beers",
-    "lien": "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Russia and Pakistan seek to expand economic cooperation",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Independent team probes lead contamination after US Army Iowa detonations",
-    "lien": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Chile arrests French athletes for desecrating archaeological site",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
-    "lien": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Russia Loses Major Turkish Oil Buyer",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Loses-Major-Turkish-Oil-Buyer.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan",
-    "lien": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
-    "lien": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html"
    }
   ]
  }
