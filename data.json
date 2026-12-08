@@ -1,5 +1,218 @@
 {
  "aujourdhui": {
+  "date": "2026-12-08",
+  "maj": "2026-12-08T13:51:55.690597+00:00",
+  "cours": [],
+  "resume": null,
+  "calendrier": [],
+  "ambiance": {
+   "nom": "",
+   "teinte": 234
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "lien": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "lien": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+    "lien": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+    "lien": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+    "lien": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+    "lien": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
+    "lien": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
+    "lien": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
+    "lien": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+    "lien": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+    "lien": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+    "lien": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "India to release bulk whisky held in trade tariff row",
+    "lien": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Tories pledge to scrap stamp duty on shares for most companies",
+    "lien": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Social media to be banned for under-16s from May",
+    "lien": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+    "lien": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "More than 10,000 homes built on flood-risk land this year",
+    "lien": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "lien": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Far right takes power in German state for first time since World War Two",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Two years after Assad, optimism gives way to realism in Syria",
+    "lien": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "lien": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+    "lien": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+    "lien": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "North Koreans told to use app to donate for warships",
+    "lien": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Ethiopian athlete Frehiwot Gesese found killed at home",
+    "lien": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Nasa publishes first images of the Universe from new space telescope",
+    "lien": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Gaza’s people with disabilities fight Israel’s genocide through art",
+    "lien": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Hezbollah standoff with Lebanese government escalates, as protests spread",
+    "lien": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Belgian prison break: How did a murderer escape dressed as her daughter?",
+    "lien": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Israeli government rushes through settlement changes to entrench occupation",
+    "lien": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win",
+    "lien": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "NASA’s new telescope captures 300 million stars in an image",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Fury vs Joshua: Boxers heat up fight talk before historic Cardiff bout",
+    "lien": "https://www.aljazeera.com/sports/2026/12/8/fury-vs-joshua-boxers-heat-up-fight-talk-before-historic-cardiff-bout?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
+    "lien": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Prompt-Frequent-UK-Warnings-of-Tight-Power-Supply.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Papua LNG Signs Marubeni to 15-Year Supply Deal",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Papua-LNG-Signs-Marubeni-to-15-Year-Supply-Deal.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Threatens-to-Sue-Germany-Over-Offshore-Wind-Reform.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "China’s Oil Imports Surge Above Pre-War Levels",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-07",
   "maj": "2026-12-07T12:30:45.856243+00:00",
   "cours": [],
@@ -245,245 +458,6 @@
     "source": "OilPrice",
     "titre": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
     "lien": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-06",
-  "maj": "2026-12-06T11:16:37.822506+00:00",
-  "cours": [],
-  "resume": {
-   "titre": "Entre régulation de l'IA, politique énergétique et tensions mondiales : décryptage du S&P 500",
-   "en_bref": "Le marché est actuellement tiraillé entre l'enthousiasme technologique lié à l'IA et une instabilité géopolitique persistante au Moyen-Orient. Les investisseurs surveillent étroitement les nouvelles orientations réglementaires américaines qui pourraient transformer les secteurs de l'énergie et de la tech.",
-   "analyse": [
-    {
-     "titre": "Contexte politique et incertitudes",
-     "texte": "Les récentes décisions de l'administration Trump, notamment sur l'accélération des projets énergétiques, créent un climat de changement structurel. Cette nouvelle dynamique politique influence directement la confiance des entreprises face à une réglementation en mutation rapide. En conséquence, les investisseurs doivent naviguer entre les opportunités de dérégulation et les risques liés aux tensions diplomatiques."
-    },
-    {
-     "titre": "Le secteur technologique et l'IA",
-     "texte": "Les récentes auditions parlementaires de Jensen Huang (Nvidia) soulignent une pression croissante des régulateurs sur les géants de la technologie. Cette attention accrue pourrait entraîner une volatilité accrue pour les leaders de l'IA, souvent perçus comme des moteurs du S&P 500. Le marché cherche désormais à concilier innovation technologique et conformité aux nouvelles exigences de sécurité."
-    },
-    {
-     "titre": "Énergie et enjeux mondiaux",
-     "texte": "Le secteur pétrolier est sous influence directe des tensions au Moyen-Orient, marquées par des incidents militaires près du détroit d'Hormuz et des crises énergétiques régionales. Ces événements, couplés à des accords complexes comme celui impliquant Lukoil, rappellent que le prix de l'énergie reste ultra-sensible à la géopolitique. Pour le S&P 500, cela signifie un risque accru d'inflation liée aux coûts des intrants énergétiques."
-    },
-    {
-     "titre": "La prudence des investisseurs",
-     "texte": "L'accumulation d'actualités contradictoires pousse les investisseurs individuels vers des stratégies défensives, comme la recherche de rendements fiscaux ou la diversification. La peur de l'avenir et le besoin de sécurité financière dominent les échanges, reflétant une prudence accrue face aux cycles économiques. Ce comportement conservateur pourrait limiter les élans haussiers des indices boursiers sur le court terme."
-    }
-   ],
-   "scenarios": {
-    "haussier": "Une accélération fructueuse des projets énergétiques et des avancées technologiques sécurisées pourraient relancer l'appétit pour le risque.",
-    "baissier": "Une escalade militaire au Moyen-Orient couplée à un durcissement réglementaire contre les géants de l'IA pourrait peser lourdement sur les indices."
-   },
-   "sentiment": {
-    "haussier": 20,
-    "neutre": 30,
-    "baissier": 50,
-    "explication": "Le ton est marqué par une inquiétude face aux incertitudes géopolitiques et réglementaires, surpassant l'optimisme technologique."
-   },
-   "calendrier": [],
-   "ambiance": {
-    "nom": "Averti",
-    "teinte": 30
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Averti",
-   "teinte": 30
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "lien": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-    "lien": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "lien": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-    "lien": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "lien": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "lien": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "lien": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-    "lien": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-    "lien": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Do you need a back-up bank account? Why millions of people already have one",
-    "lien": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "lien": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "lien": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Two British men freed after 18 years in Dubai prison",
-    "lien": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Warren Buffett made billions - here's what you can learn from his approach to money",
-    "lien": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-    "lien": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "The biggest revelations of Jensen Huang's week in Washington",
-    "lien": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-    "lien": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-    "lien": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "lien": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "US military executes Fort Hood attacker by firing squad",
-    "lien": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Surfer dies in shark attack in eastern Australia",
-    "lien": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-    "lien": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "lien": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "lien": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-    "lien": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-    "lien": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-    "lien": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-    "lien": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-    "lien": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-    "lien": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
-    "lien": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-    "lien": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-    "lien": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
-    "lien": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-    "lien": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html"
    }
   ]
  }
