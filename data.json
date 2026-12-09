@@ -1,5 +1,308 @@
 {
  "aujourdhui": {
+  "date": "2026-12-09",
+  "maj": "2026-12-09T13:49:21.256432+00:00",
+  "cours": [],
+  "resume": {
+   "titre": "Le S&P 500 à la croisée des chemins : entre décisions monétaires et turbulences géopolitiques",
+   "en_bref": "Le marché américain navigue aujourd'hui entre la tension des taux d'intérêt de la Fed et une instabilité géopolitique grandissante au Moyen-Orient. Ces facteurs pèsent sur le moral des investisseurs, rendant la trajectoire du S&P 500 particulièrement incertaine.",
+   "analyse": [
+    {
+     "titre": "Contexte global et géopolitique",
+     "texte": "Les tensions croissantes au Moyen-Orient, marquées par des attaques à Riyad et des menaces sur le détroit d'Ormuz, déstabilisent les marchés mondiaux. Cette incertitude pousse les investisseurs vers la prudence, craignant des répercussions directes sur le commerce international. La montée des risques sécuritaires agit comme un frein aux investissements risqués, renforçant la volatilité des indices majeurs."
+    },
+    {
+     "titre": "Taux d'intérêt et décisions de la Fed",
+     "texte": "Le marché surveille de près la Fed alors que les taux d'intérêt pourraient grimper pour contrer l'inflation persistante, comme en témoigne la baisse du pouvoir d'achat des ménages américains. Une hausse des taux rend le crédit plus coûteux, ce qui pèse mécaniquement sur la valorisation des actions. Les investisseurs craignent une 'croix de la mort' technique sur les indices, signe d'un possible essoufflement de la tendance haussière."
+    },
+    {
+     "titre": "Énergie et matières premières",
+     "texte": "Le cours du Brent repasse au-dessus des 90 dollars en raison des tensions géopolitiques, malgré les prévisions de surplus pétrolier pour 2027. Cette hausse des prix de l'énergie ravive les craintes inflationnistes, car elle augmente les coûts opérationnels des entreprises et pèse sur les dépenses de consommation. La dépendance au pétrole reste un facteur d'instabilité majeur pour la santé du S&P 500."
+    },
+    {
+     "titre": "Entreprises et course technologique",
+     "texte": "Le secteur technologique est sous surveillance avec le durcissement des restrictions d'exportation vers la Chine et la pression sur les puces Nvidia. Si le cœur du S&P 500 reste solide hors tech, les scandales liés aux détournements de composants et la course à l'IA créent des poches de volatilité. Les entreprises doivent désormais concilier innovation, cybersécurité et conformité géopolitique stricte pour maintenir leurs marges."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Si la Fed adopte un ton rassurant sur l'inflation et que les tensions géopolitiques se stabilisent, l'indice pourrait rebondir grâce aux fondamentaux robustes des entreprises.",
+    "baissier": "Une hausse des taux plus marquée que prévu couplée à une escalade au Moyen-Orient pourrait confirmer les signaux techniques négatifs et provoquer une correction plus profonde."
+   },
+   "sentiment": {
+    "haussier": 25,
+    "neutre": 30,
+    "baissier": 45,
+    "explication": "Le ton est à l'anxiété prudente, dominé par la peur d'un choc monétaire et les risques géopolitiques qui éclipsent la croissance des entreprises."
+   },
+   "calendrier": [
+    {
+     "fr": "Taux des fonds fédéraux",
+     "pourquoi": "Décision cruciale sur le coût du crédit influençant directement la valorisation des actions."
+    },
+    {
+     "fr": "Projections économiques du FOMC",
+     "pourquoi": "Indique la vision de la Fed sur la croissance et l'inflation future."
+    },
+    {
+     "fr": "Déclaration du FOMC",
+     "pourquoi": "Texte officiel détaillant les motifs de la décision monétaire et le ton."
+    },
+    {
+     "fr": "Conférence de presse du FOMC",
+     "pourquoi": "L'exercice de communication où le président clarifie la direction future de la politique."
+    }
+   ],
+   "ambiance": {
+    "nom": "Orageuse",
+    "teinte": 30
+   }
+  },
+  "calendrier": [
+   {
+    "t": "2026-12-09T19:00:00+00:00",
+    "titre": "Federal Funds Rate",
+    "impact": 3,
+    "prevu": "4.25%",
+    "precedent": "4.00%",
+    "fr": "Taux des fonds fédéraux",
+    "pourquoi": "Décision cruciale sur le coût du crédit influençant directement la valorisation des actions."
+   },
+   {
+    "t": "2026-12-09T19:00:00+00:00",
+    "titre": "FOMC Economic Projections",
+    "impact": 3,
+    "prevu": "",
+    "precedent": "",
+    "fr": "Projections économiques du FOMC",
+    "pourquoi": "Indique la vision de la Fed sur la croissance et l'inflation future."
+   },
+   {
+    "t": "2026-12-09T19:00:00+00:00",
+    "titre": "FOMC Statement",
+    "impact": 3,
+    "prevu": "",
+    "precedent": "",
+    "fr": "Déclaration du FOMC",
+    "pourquoi": "Texte officiel détaillant les motifs de la décision monétaire et le ton."
+   },
+   {
+    "t": "2026-12-09T19:30:00+00:00",
+    "titre": "FOMC Press Conference",
+    "impact": 3,
+    "prevu": "",
+    "precedent": "",
+    "fr": "Conférence de presse du FOMC",
+    "pourquoi": "L'exercice de communication où le président clarifie la direction future de la politique."
+   }
+  ],
+  "ambiance": {
+   "nom": "Orageuse",
+   "teinte": 30
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "lien": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "lien": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+    "lien": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "lien": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+    "lien": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+    "lien": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
+    "lien": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
+    "lien": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+    "lien": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+    "lien": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+    "lien": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+    "lien": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+    "lien": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "lien": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Are you one of the millions who will get a £10 Christmas bonus?",
+    "lien": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "lien": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "A resurgence for the soap that grows on trees",
+    "lien": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Ferrari boss says controversial EV was launched in wrong colour",
+    "lien": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "L&G confirms it will lose more than 300 staff",
+    "lien": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+    "lien": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Iran in public shutdown over flu outbreak and gas shortages",
+    "lien": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "lien": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "lien": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "lien": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+    "lien": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Far right takes power in German state for first time since World War Two",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "lien": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "TikTok first company to be fined under Australia's social media ban",
+    "lien": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Denmark’s Eriksen, who collapsed on pitch twice, retires from football",
+    "lien": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
+    "lien": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Hezbollah supporters block roads in latest protest",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+    "lien": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
+    "lien": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
+    "lien": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Man City were denied late penalty against Arsenal: Premier League panel",
+    "lien": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Climate Groups to Sue Equinor Over Oil and Gas Expansion",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Climate-Groups-to-Sue-Equinor-Over-Oil-and-Gas-Expansion.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "U.S.-Japan Row over $550 Billion Japanese Investment Escalates",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Japan-Row-over-550-Billion-Japanese-Investment-Escalates.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Ramps-Up-Iraqi-Oil-Purchases-as-Hormuz-Flows-Recover.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-08",
   "maj": "2026-12-08T13:51:55.690597+00:00",
   "cours": [],
@@ -209,255 +512,6 @@
     "source": "OilPrice",
     "titre": "China’s Oil Imports Surge Above Pre-War Levels",
     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-07",
-  "maj": "2026-12-07T12:30:45.856243+00:00",
-  "cours": [],
-  "resume": {
-   "titre": "Le S&P 500 à la croisée des chemins entre mutations technologiques et tensions géopolitiques",
-   "en_bref": "Le marché américain navigue dans un climat d'incertitude marqué par des pressions inflationnistes, des évolutions technologiques incertaines et une instabilité géopolitique persistante. Les investisseurs surveillent de près la corrélation entre les actifs numériques et les indices traditionnels ainsi que les ajustements des politiques énergétiques mondiales.",
-   "analyse": [
-    {
-     "titre": "Contexte global et volatilité",
-     "texte": "Les marchés observent une forte corrélation entre les baisses brutales du Bitcoin et la stabilité du S&P 500. Cette volatilité sur les actifs cryptographiques souligne une nervosité croissante chez les investisseurs face aux incertitudes économiques. Une telle instabilité pourrait entraîner une réallocation des capitaux vers des valeurs refuges traditionnelles."
-    },
-    {
-     "titre": "Taux, dollar et Fed",
-     "texte": "Le dollar américain se renforce nettement en amont des annonces de la Réserve fédérale et des données sur l'inflation. Cette appréciation monétaire pèse sur les anticipations de marché, car des taux plus élevés pourraient renchérir le coût du crédit. Le marché craint que cette dynamique ne freine la croissance des bénéfices des grandes entreprises cotées."
-    },
-    {
-     "titre": "Pétrole, énergie et géopolitique",
-     "texte": "Les tensions au Moyen-Orient et les attaques sur les pétroliers près d'Hormuz provoquent une hausse des prix du brut. Parallèlement, l'Europe fait face à un hiver énergétique difficile, exacerbé par une production éolienne défaillante au Royaume-Uni. Cette crise énergétique mondiale menace d'augmenter les coûts opérationnels des entreprises et de soutenir l'inflation globale."
-    },
-    {
-     "titre": "Entreprises et mutations technologiques",
-     "texte": "L'intelligence artificielle reste au cœur des débats, avec une pression politique accrue sur les dirigeants du secteur tech. Par ailleurs, des secteurs comme la santé et l'industrie subissent des bouleversements, tels que l'impact des médicaments GLP-1 sur la consommation. Les investisseurs cherchent désormais à diversifier leurs paris technologiques au-delà des seuls leaders actuels."
-    }
-   ],
-   "scenarios": {
-    "haussier": "Une stabilisation des prix énergétiques et des signaux accommodants de la Fed pourraient rassurer les investisseurs.",
-    "baissier": "Une escalade géopolitique au Moyen-Orient couplée à une inflation persistante pourrait provoquer une correction marquée du S&P 500."
-   },
-   "sentiment": {
-    "haussier": 25,
-    "neutre": 35,
-    "baissier": 40,
-    "explication": "Le sentiment est majoritairement prudent, dominé par les inquiétudes liées à l'inflation, aux tensions géopolitiques et à la régulation des technologies."
-   },
-   "calendrier": [],
-   "ambiance": {
-    "nom": "Alerte",
-    "teinte": 10
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Alerte",
-   "teinte": 10
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-    "lien": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
-    "lien": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Tesla’s stock slides as SpaceX merger talks are called off",
-    "lien": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
-    "lien": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
-    "lien": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-    "lien": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-    "lien": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
-    "lien": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-    "lien": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Elon Musk's Tesla and SpaceX call off merger talks",
-    "lien": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Warning ticket prices will rise if more budget airlines collapse",
-    "lien": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "New 23-hour-a-day Wall Street trading kicks off",
-    "lien": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-    "lien": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Are you already spending too much? Here's how to stop",
-    "lien": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "India wants to be a chip powerhouse. What's standing in its way?",
-    "lien": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "lien": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Business secretary warns against laws to slow AI development",
-    "lien": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "lien": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "lien": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-    "lien": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "New Yorkers march to honour immigrant chef killed in subway attack",
-    "lien": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-    "lien": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "One of last WW2 Navajo Code Talkers dies",
-    "lien": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Germany's 'White Tiger' online predator sentenced to over nine years",
-    "lien": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Nigeria declared free of Ebola after 42-day monitoring period",
-    "lien": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "North Korea turns to crowdfunding to finance warship construction",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Does the US have an exit strategy for the Iran war?",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Behind Eisenkot: The men on whom Israel’s next government depends",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Israeli air strike in Gaza kills at least two Palestinians",
-    "lien": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Driver loses control of bus in Turkiye and veers off road",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "European Gas Falls Below €80 for First Time Since October",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "China’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
-    "lien": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
    }
   ]
  }
