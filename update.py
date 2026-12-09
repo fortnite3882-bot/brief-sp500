@@ -87,6 +87,8 @@ now = datetime.now(timezone.utc); today = now.date().isoformat()
 try: old = json.load(open("data.json", encoding="utf-8"))
 except Exception: old = {}
 prev, hier = old.get("aujourdhui"), old.get("hier")
+if os.environ.get("SKIP_IF_FRESH") and prev and prev.get("date") == today and prev.get("resume"):
+    print("Brief du jour déjà prêt, rien à faire."); raise SystemExit(0)
 if prev and prev.get("date") != today: hier = prev
 h, q, cal = headlines(), quotes(), calendar(today)
 r = analyse(h, q, cal, ((hier or {}).get("ambiance") or {}).get("teinte", "aucune"))

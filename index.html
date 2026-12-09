@@ -241,6 +241,7 @@ function render(e){
  ["an","sc","cal","list","q","dots"].forEach(i=>$(i).textContent="");$("tape").hidden=true;
  SEC.forEach(i=>$(i).hidden=!e);$("stk").hidden=true;$("rt").hidden=true;$("more").hidden=true;
  const hr=new Date().getHours();$("hi").textContent=hr<5?"Encore debout ? 🌙":hr<12?"Bonjour ☕":hr<18?"Bon après-midi 🌤️":"Bonsoir 🌙";
+ if(e&&e===(D&&D.aujourdhui)){const td=new Date().toLocaleDateString("sv-SE",{timeZone:"Indian/Mauritius"});if(e.date<td)$("hi").textContent="Édition d'hier ⏳ la nouvelle arrive"}
  if(!e){$("date").textContent="";$("title").textContent="Pas encore d'historique";$("brief").textContent="L'onglet Hier se remplira dès demain matin.";reveal();return}
  const r=e.resume,t=new Date(e.maj),amb=e.ambiance||{};
  document.documentElement.style.setProperty("--mh",amb.teinte??210);

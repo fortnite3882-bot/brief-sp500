@@ -1,7 +1,11 @@
 name: Mise à jour quotidienne
 on:
   schedule:
-    - cron: "0 3 * * *"   # 03:00 UTC = 07:00 à La Réunion
+    # GitHub retarde souvent les exécutions programmées de plusieurs heures (surtout pile à l'heure ronde).
+    # On tente donc trois créneaux tôt le matin, sur des minutes calmes ; le script ne refait rien si le brief du jour existe déjà.
+    - cron: "7 0 * * *"    # 00:07 UTC = 04:07 à Maurice / La Réunion
+    - cron: "37 1 * * *"   # 01:37 UTC = 05:37
+    - cron: "17 3 * * *"   # 03:17 UTC = 07:17
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +19,7 @@ jobs:
       - run: python update.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SKIP_IF_FRESH: ${{ github.event_name == 'schedule' && '1' || '' }}
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
