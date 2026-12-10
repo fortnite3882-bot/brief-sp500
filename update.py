@@ -1,4 +1,4 @@
-import json, os, urllib.request, xml.etree.ElementTree as ET
+import json, os, time, urllib.error, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
@@ -35,16 +35,30 @@ def headlines():
 
 SEANCE = None  # date de la dernière séance de Bourse, lue dans les cours
 
+YAHOO = {"S&P 500": "%5EGSPC", "Nasdaq": "%5EIXIC", "Dow Jones": "%5EDJI", "Pétrole WTI": "CL%3DF", "Taux US 10 ans": "%5ETNX", "VIX (peur)": "%5EVIX"}
+
+def quote_stooq(sym):
+    row = get(f"https://stooq.com/q/l/?s={sym}&f=sd2t2ohlcv&h&e=csv").decode().splitlines()[1].split(",")
+    return float(row[3]), float(row[6]), row[1]
+
+def quote_yahoo(sym):
+    r = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"))["chart"]["result"][0]
+    q, ts = r["indicators"]["quote"][0], r["timestamp"]
+    for i in range(len(ts) - 1, -1, -1):  # dernière séance complète
+        if q["open"][i] and q["close"][i]:
+            return q["open"][i], q["close"][i], datetime.fromtimestamp(ts[i], timezone.utc).date().isoformat()
+    raise ValueError("aucune séance")
+
 def quotes():
     global SEANCE
     res = []
     for nom, sym in QUOTES.items():
-        try:
-            row = get(f"https://stooq.com/q/l/?s={sym}&f=sd2t2ohlcv&h&e=csv").decode().splitlines()[1].split(",")
-            o, c = float(row[3]), float(row[6])
-            if nom == "S&P 500" and row[1] not in ("N/D", ""): SEANCE = row[1]
-            res.append({"nom": nom, "valeur": round(c, 2), "var": round((c / o - 1) * 100, 2)})
-        except Exception as e: print("cours ignoré :", nom, e)
+        for src, fn, s_ in (("Stooq", quote_stooq, sym), ("Yahoo", quote_yahoo, YAHOO[nom])):
+            try:
+                o, c, d = fn(s_)
+                if nom == "S&P 500" and d not in ("N/D", ""): SEANCE = d
+                res.append({"nom": nom, "valeur": round(c, 2), "var": round((c / o - 1) * 100, 2)}); break
+            except Exception as e: print("cours ignoré :", nom, src, e)
     return res
 
 def calendar(day):
@@ -79,15 +93,35 @@ def analyse(h, q, cal, teinte_hier):
         f"Date : {datetime.now(timezone.utc):%d/%m/%Y}\nCours : {json.dumps(q, ensure_ascii=False)}\n"
         "Événements américains du jour :\n" + ("\n".join(f"{i+1}. {c['titre']} (prévu {c['prevu']}, précédent {c['precedent']})" for i, c in enumerate(cal)) or "aucun") +
         "\nTitres :\n" + "\n".join(f"- [{x['source']}] {x['titre']}" for x in h[:60]))
-    models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else ["gemini-3.1-flash-lite", "gemini-2.5-flash", "gemini-flash-latest"]
+    models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else ["gemini-3.1-flash-lite", "gemini-3-flash", "gemini-flash-latest", "gemini-flash-lite-latest"]
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}}).encode()
+    def essayer(m):
+        for k in range(3):  # 503/429 = surcharge passagère : on réessaie avec une pause
+            try:
+                req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", body,
+                                             {"Content-Type": "application/json", "x-goog-api-key": key})
+                r = json.load(urllib.request.urlopen(req, timeout=120))
+                return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+            except urllib.error.HTTPError as e:
+                print("modèle ignoré :", m, e, f"(essai {k+1}/3)")
+                if e.code not in (429, 500, 503): return None
+                time.sleep(10 * (k + 1))
+            except Exception as e:
+                print("modèle ignoré :", m, e); return None
+        return None
     for m in models:
-        try:
-            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", body,
-                                         {"Content-Type": "application/json", "x-goog-api-key": key})
-            r = json.load(urllib.request.urlopen(req, timeout=120))
-            return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e: print("modèle ignoré :", m, e)
+        r = essayer(m)
+        if r: return r
+    try:  # les noms ci-dessus ont peut-être changé : on prend les modèles « flash » réellement disponibles
+        lst = json.loads(urllib.request.urlopen(urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                         headers={"x-goog-api-key": key}), timeout=30).read())["models"]
+        dispo = sorted({x["name"].split("/")[-1] for x in lst if "flash" in x["name"] and "generateContent" in x.get("supportedGenerationMethods", [])
+                        and not any(w in x["name"] for w in ("image", "tts", "live", "audio", "thinking", "exp"))}, reverse=True)
+        print("modèles disponibles :", dispo)
+        for m in [x for x in dispo if x not in models][:3]:
+            r = essayer(m)
+            if r: return r
+    except Exception as e: print("liste des modèles indisponible :", e)
     return None
 
 now = datetime.now(timezone.utc); today = now.date().isoformat()
