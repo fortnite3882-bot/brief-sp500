@@ -1,5 +1,248 @@
 {
  "aujourdhui": {
+  "date": "2026-12-10",
+  "maj": "2026-12-10T13:54:51.615382+00:00",
+  "seance": null,
+  "cours": [],
+  "resume": null,
+  "calendrier": [
+   {
+    "t": "2026-12-10T13:30:00+00:00",
+    "titre": "Core CPI m/m",
+    "impact": 3,
+    "prevu": "0.2%",
+    "precedent": "0.3%"
+   },
+   {
+    "t": "2026-12-10T13:30:00+00:00",
+    "titre": "Core CPI y/y",
+    "impact": 3,
+    "prevu": "2.9%",
+    "precedent": "2.6%"
+   },
+   {
+    "t": "2026-12-10T13:30:00+00:00",
+    "titre": "CPI m/m",
+    "impact": 3,
+    "prevu": "-0.1%",
+    "precedent": "0.4%"
+   },
+   {
+    "t": "2026-12-10T13:30:00+00:00",
+    "titre": "CPI y/y",
+    "impact": 3,
+    "prevu": "3.7%",
+    "precedent": "3.7%"
+   }
+  ],
+  "ambiance": {
+   "nom": "",
+   "teinte": 328
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "lien": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "lien": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "lien": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "lien": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "lien": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+    "lien": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+    "lien": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+    "lien": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+    "lien": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    "lien": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+    "lien": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+    "lien": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "lien": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "lien": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Royal Mail six-day delivery duty may need to change, regulator says",
+    "lien": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    "lien": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+    "lien": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "lien": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "More teetotallers, more trade wars - the woes facing California's wine industry",
+    "lien": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "lien": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "lien": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+    "lien": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+    "lien": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+    "lien": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+    "lien": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Kenya's capital risks running out of water by April 2027 if rains fail",
+    "lien": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "lien": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+    "lien": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "ChatGPT spots man is having stroke in chat about tech support",
+    "lien": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
+    "lien": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "At least four killed in building collapses after rain in Gaza",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+    "lien": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "FIFA Peace Prize won’t be awarded this year amid uncertain future: Reports",
+    "lien": "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Lebanon must shape political settlements, not wait for them",
+    "lien": "https://www.aljazeera.com/opinions/2026/12/10/lebanon-must-shape-political-settlements-not-wait-for-them?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "South Korea parliament votes to impeach Supreme Court chief justice",
+    "lien": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
+    "lien": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Why is the US Fed raising interest rates and will it curb inflation?",
+    "lien": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "China’s Solar Overcapacity Set to Persist into 2027",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Solar-Overcapacity-Set-to-Persist-into-2027.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-09",
   "maj": "2026-12-09T13:49:21.256432+00:00",
   "cours": [],
@@ -299,219 +542,6 @@
     "source": "OilPrice",
     "titre": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-08",
-  "maj": "2026-12-08T13:51:55.690597+00:00",
-  "cours": [],
-  "resume": null,
-  "calendrier": [],
-  "ambiance": {
-   "nom": "",
-   "teinte": 234
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "lien": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "lien": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
-    "lien": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
-    "lien": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-    "lien": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
-    "lien": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
-    "lien": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
-    "lien": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
-    "lien": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
-    "lien": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-    "lien": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-    "lien": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "India to release bulk whisky held in trade tariff row",
-    "lien": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Tories pledge to scrap stamp duty on shares for most companies",
-    "lien": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Social media to be banned for under-16s from May",
-    "lien": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-    "lien": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "More than 10,000 homes built on flood-risk land this year",
-    "lien": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-    "lien": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Far right takes power in German state for first time since World War Two",
-    "lien": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Two years after Assad, optimism gives way to realism in Syria",
-    "lien": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "lien": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-    "lien": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
-    "lien": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "North Koreans told to use app to donate for warships",
-    "lien": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Ethiopian athlete Frehiwot Gesese found killed at home",
-    "lien": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Nasa publishes first images of the Universe from new space telescope",
-    "lien": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Gaza’s people with disabilities fight Israel’s genocide through art",
-    "lien": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Hezbollah standoff with Lebanese government escalates, as protests spread",
-    "lien": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Belgian prison break: How did a murderer escape dressed as her daughter?",
-    "lien": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Israeli government rushes through settlement changes to entrench occupation",
-    "lien": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win",
-    "lien": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "NASA’s new telescope captures 300 million stars in an image",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Fury vs Joshua: Boxers heat up fight talk before historic Cardiff bout",
-    "lien": "https://www.aljazeera.com/sports/2026/12/8/fury-vs-joshua-boxers-heat-up-fight-talk-before-historic-cardiff-bout?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
-    "lien": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Prompt-Frequent-UK-Warnings-of-Tight-Power-Supply.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Papua LNG Signs Marubeni to 15-Year Supply Deal",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Papua-LNG-Signs-Marubeni-to-15-Year-Supply-Deal.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Threatens-to-Sue-Germany-Over-Offshore-Wind-Reform.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "China’s Oil Imports Surge Above Pre-War Levels",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html"
    }
   ]
  }
