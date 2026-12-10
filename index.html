@@ -184,7 +184,7 @@ footer p{margin:0 auto 9px;max-width:56ch}
 <section class="hero"><div class="meta"><span id="hi"></span><span id="date"></span><span class="stk" id="stk" hidden><i></i><b id="stkt"></b></span></div>
 <h1 id="title">Chargement…</h1><p id="brief"></p><span class="rt" id="rt" hidden></span></section>
 
-<section id="strip" hidden><h2 class="sh"><span class="emo">📊</span>Le tableau de bord</h2><p class="sub">Variation depuis l'ouverture. Vert : ça grimpe. Rouge : ça glisse.</p><div class="kp" id="q"></div></section>
+<section id="strip" hidden><h2 class="sh"><span class="emo">📊</span>Le tableau de bord</h2><p class="sub" id="ssub">Variation depuis l'ouverture. Vert : ça grimpe. Rouge : ça glisse.</p><div class="kp" id="q"></div></section>
 
 <section id="sec-pie" hidden><h2 class="sh"><span class="emo">🌡️</span>Le thermomètre</h2><p class="sub">Ce que ressent le marché ce matin, lu dans les titres.</p>
 <figure class="card gauge" id="pie"><span class="lbl">Humeur du marché</span>
@@ -241,12 +241,12 @@ function render(e){
  ["an","sc","cal","list","q","dots"].forEach(i=>$(i).textContent="");$("tape").hidden=true;
  SEC.forEach(i=>$(i).hidden=!e);$("stk").hidden=true;$("rt").hidden=true;$("more").hidden=true;
  const hr=new Date().getHours();$("hi").textContent=hr<5?"Encore debout ? 🌙":hr<12?"Bonjour ☕":hr<18?"Bon après-midi 🌤️":"Bonsoir 🌙";
- if(e&&e===(D&&D.aujourdhui)){const td=new Date().toLocaleDateString("sv-SE",{timeZone:"Indian/Mauritius"});if(e.date<td)$("hi").textContent="Édition d'hier ⏳ la nouvelle arrive"}
+ if(e&&e===(D&&D.aujourdhui)&&Date.now()-new Date(e.maj)>27*36e5)$("hi").textContent="Édition en retard ⏳ la nouvelle arrive";
  if(!e){$("date").textContent="";$("title").textContent="Pas encore d'historique";$("brief").textContent="L'onglet Hier se remplira dès demain matin.";reveal();return}
  const r=e.resume,t=new Date(e.maj),amb=e.ambiance||{};
  document.documentElement.style.setProperty("--mh",amb.teinte??210);
  if(amb.nom){$("stkt").textContent=amb.nom;$("stk").hidden=false}
- $("date").textContent=new Date(e.date+"T12:00:00Z").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase());
+ $("date").textContent=new Date(e.date+"T12:00:00Z").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase())+" · "+t.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}).replace(":"," h ");
  const ti=(r&&r.titre)||"L'actualité qui compte pour les marchés",h1=$("title");h1.textContent="";
  const mt=ti.match(/^(.*?)([:–—]|,| : )(.*)$/);if(mt&&mt[1].trim().length>8){const p=mt[2].trim(),m=el("mark",0,mt[1].trim()+(p==":"?" :":p==","?",":" "+p));h1.append(m,document.createTextNode(" "+mt[3].trim()))}else h1.textContent=ti;
  $("brief").textContent=r?r.en_bref:"L'analyse n'est pas disponible ce jour-là. Les titres restent consultables plus bas.";
@@ -257,6 +257,7 @@ function render(e){
   const sm=el("small");sm.append(emo(idxEmoji(c.nom)),document.createTextNode(c.nom));const b=el("b",0,"0,00");
   x.append(sm,b,el("em",u?"up":"dn",(u?"▲ +":"▼ −")+fmt(Math.abs(c.var))+" %"),m);$("q").append(x);
   setTimeout(()=>{count(b,c.valeur);f.style.width=Math.min(100,Math.max(8,Math.abs(c.var)*28))+"%"},200+i*70)});
+ if(e.seance)$("ssub").textContent="Séance du "+new Date(e.seance+"T12:00:00Z").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})+", de l'ouverture à la clôture. Vert : ça grimpe. Rouge : ça glisse.";
  $("strip").hidden=!e.cours.length;if(e.cours.length){buildTape(e.cours);$("tape").hidden=false}
 
  /* thermomètre */
@@ -307,5 +308,5 @@ $("logo").onclick=e=>{const b=e.currentTarget.getBoundingClientRect();burst(b.le
 addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;$("prog").style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")"},{passive:true});
 function tab(k){["hier","auj"].forEach(x=>$("b-"+x).setAttribute("aria-selected",x==k));render(k=="hier"?D.hier:D.aujourdhui)}
 $("b-hier").onclick=()=>{tab("hier");scrollTo({top:0,behavior:"smooth"})};$("b-auj").onclick=()=>{tab("auj");scrollTo({top:0,behavior:"smooth"})};
-fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;if(!d.aujourdhui)throw 0;tab("auj")}).catch(()=>{SEC.forEach(i=>$(i).hidden=true);$("hi").textContent="Oups 🫠";$("title").textContent="Aucune donnée pour le moment";$("brief").textContent="La première mise à jour a lieu chaque jour à 7 h (heure de La Réunion). Tu peux la lancer à la main depuis GitHub, onglet Actions.";reveal()});
+fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;if(!d.aujourdhui)throw 0;const L=x=>new Date(x.date+"T12:00:00Z").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"}).replace(/^./,c=>c.toUpperCase());$("b-auj").textContent=L(d.aujourdhui);$("b-hier").textContent=d.hier?L(d.hier):"Avant";tab("auj")}).catch(()=>{SEC.forEach(i=>$(i).hidden=true);$("hi").textContent="Oups 🫠";$("title").textContent="Aucune donnée pour le moment";$("brief").textContent="La mise à jour a lieu chaque jour vers 17 h 45 (heure de La Réunion). Tu peux la lancer à la main depuis GitHub, onglet Actions.";reveal()});
 </script></body></html>

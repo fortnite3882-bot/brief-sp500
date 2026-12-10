@@ -1,14 +1,19 @@
 name: Mise à jour quotidienne
 on:
   schedule:
-    # GitHub retarde souvent les exécutions programmées de plusieurs heures (surtout pile à l'heure ronde).
-    # On tente donc trois créneaux tôt le matin, sur des minutes calmes ; le script ne refait rien si le brief du jour existe déjà.
-    - cron: "7 0 * * *"    # 00:07 UTC = 04:07 à Maurice / La Réunion
-    - cron: "37 1 * * *"   # 01:37 UTC = 05:37
-    - cron: "17 3 * * *"   # 03:17 UTC = 07:17
+    # Édition de 17 h 45 à La Réunion = 13 h 45 UTC. GitHub retarde (ou saute) souvent les exécutions programmées :
+    # on tente donc un créneau principal puis des créneaux de secours ; le script ne refait rien si l'édition du jour existe déjà.
+    - cron: "23 13 * * *"  # 17:23 La Réunion (principal)
+    - cron: "53 13 * * *"  # 17:53
+    - cron: "23 14 * * *"  # 18:23
+    - cron: "23 15 * * *"  # 19:23
+    - cron: "23 16 * * *"  # 20:23
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest

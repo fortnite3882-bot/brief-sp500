@@ -33,12 +33,16 @@ def headlines():
         except Exception as e: print("flux ignoré :", src, e)
     return out
 
+SEANCE = None  # date de la dernière séance de Bourse, lue dans les cours
+
 def quotes():
+    global SEANCE
     res = []
     for nom, sym in QUOTES.items():
         try:
             row = get(f"https://stooq.com/q/l/?s={sym}&f=sd2t2ohlcv&h&e=csv").decode().splitlines()[1].split(",")
             o, c = float(row[3]), float(row[6])
+            if nom == "S&P 500" and row[1] not in ("N/D", ""): SEANCE = row[1]
             res.append({"nom": nom, "valeur": round(c, 2), "var": round((c / o - 1) * 100, 2)})
         except Exception as e: print("cours ignoré :", nom, e)
     return res
@@ -69,6 +73,9 @@ def analyse(h, q, cal, teinte_hier):
         '"sentiment": {"haussier": entier, "neutre": entier, "baissier": entier (somme 100), "explication": "1 phrase sur le ton général des titres et des analystes"}, '
         '"calendrier": [{"fr": "titre français", "pourquoi": "15 mots max"}] (une entrée par événement listé, même ordre ; [] si aucun), '
         f'"ambiance": {{"nom": "un mot évoquant l\'humeur du jour", "teinte": entier 0-359 choisi selon l\'humeur, différent de {teinte_hier}}}}}.\n\n'
+        "Cette édition paraît à 17 h 45 (heure de La Réunion), avant l'ouverture de Wall Street à 18 h 30. Les cours ci-dessous sont ceux de la dernière séance"
+        f" ({SEANCE or 'date inconnue'}) : commence par expliquer comment elle s'est terminée (clôture), puis ce qui est attendu pour la séance qui s'ouvre. "
+        "Dans \"en_bref\" et dans les scénarios, parle de la clôture d'hier et de la suite de la journée.\n"
         f"Date : {datetime.now(timezone.utc):%d/%m/%Y}\nCours : {json.dumps(q, ensure_ascii=False)}\n"
         "Événements américains du jour :\n" + ("\n".join(f"{i+1}. {c['titre']} (prévu {c['prevu']}, précédent {c['precedent']})" for i, c in enumerate(cal)) or "aucun") +
         "\nTitres :\n" + "\n".join(f"- [{x['source']}] {x['titre']}" for x in h[:60]))
@@ -87,8 +94,10 @@ now = datetime.now(timezone.utc); today = now.date().isoformat()
 try: old = json.load(open("data.json", encoding="utf-8"))
 except Exception: old = {}
 prev, hier = old.get("aujourdhui"), old.get("hier")
-if os.environ.get("SKIP_IF_FRESH") and prev and prev.get("date") == today and prev.get("resume"):
-    print("Brief du jour déjà prêt, rien à faire."); raise SystemExit(0)
+# Édition de 17 h 45 (La Réunion) = 13 h 45 UTC. Lancée par un créneau programmé : on ne refait rien si l'édition d'aujourd'hui (après 13 h 15 UTC) existe déjà.
+if os.environ.get("SKIP_IF_FRESH") and prev and prev.get("resume") and prev.get("date") == today \
+        and datetime.fromisoformat(prev["maj"]) >= now.replace(hour=13, minute=15, second=0, microsecond=0):
+    print("Édition du jour déjà prête, rien à faire."); raise SystemExit(0)
 if prev and prev.get("date") != today: hier = prev
 h, q, cal = headlines(), quotes(), calendar(today)
 r = analyse(h, q, cal, ((hier or {}).get("ambiance") or {}).get("teinte", "aucune"))
@@ -99,7 +108,7 @@ except Exception: teinte = (now.timetuple().tm_yday * 47) % 360
 for i, c in enumerate(cal):
     try: c["fr"], c["pourquoi"] = r["calendrier"][i]["fr"], r["calendrier"][i]["pourquoi"]
     except Exception: pass
-entry = {"date": today, "maj": now.isoformat(), "cours": q, "resume": r, "calendrier": cal,
+entry = {"date": today, "maj": now.isoformat(), "seance": SEANCE, "cours": q, "resume": r, "calendrier": cal,
          "ambiance": {"nom": amb.get("nom", ""), "teinte": teinte}, "titres": h[:40]}
 json.dump({"aujourdhui": entry, "hier": hier}, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("OK :", len(h), "titres,", len(q), "cours,", len(cal), "événements, analyse :", bool(r))
