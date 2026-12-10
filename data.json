@@ -1,43 +1,135 @@
 {
  "aujourdhui": {
   "date": "2026-12-10",
-  "maj": "2026-12-10T13:57:05.512471+00:00",
-  "seance": null,
-  "cours": [],
-  "resume": null,
+  "maj": "2026-12-10T13:57:39.244192+00:00",
+  "seance": "2026-12-09",
+  "cours": [
+   {
+    "nom": "S&P 500",
+    "valeur": 7258.07,
+    "var": 0.26
+   },
+   {
+    "nom": "Nasdaq",
+    "valeur": 24063.38,
+    "var": 0.6
+   },
+   {
+    "nom": "Dow Jones",
+    "valeur": 50735.17,
+    "var": 0.2
+   },
+   {
+    "nom": "Pétrole WTI",
+    "valeur": 82.61,
+    "var": 0.3
+   },
+   {
+    "nom": "Taux US 10 ans",
+    "valeur": 4.95,
+    "var": -0.12
+   },
+   {
+    "nom": "VIX (peur)",
+    "valeur": 21.72,
+    "var": 0.09
+   }
+  ],
+  "resume": {
+   "titre": "Le S&P 500 résiste en hausse malgré les craintes de taux et les tensions mondiales",
+   "en_bref": "Hier, le S&P 500 a clôturé en hausse de 0,26 % à 7 258,07 points, porté par les marchés actions malgré les annonces de la Fed. Pour la séance qui s'ouvre aujourd'hui, les investisseurs surveillent la publication des chiffres de l'inflation américaine (CPI) et les signaux de politique monétaire.",
+   "analyse": [
+    {
+     "titre": "Contexte global et géopolitique",
+     "texte": "Les marchés naviguent entre des tensions géopolitiques mondiales et des nouvelles sectorielles variées. Par exemple, l'impact de la guerre sur les revenus du Qatar ou les tensions USA-Ukraine influencent la prudence des investisseurs. Cette incertitude pousse les marchés à intégrer des risques externes dans leur valorisation globale."
+    },
+    {
+     "titre": "Taux et politique de la Fed",
+     "texte": "La Réserve fédérale a relevé ses taux d'intérêt et signale de nouvelles hausses pour 2027, tandis que le taux américain à 10 ans évolue à 4,95 %. Ce resserrement monétaire vise à contrer l'inflation mesurée par l'indice CPI, augmentant mécaniquement le coût du crédit. Les investisseurs craignent qu'une telle politique ne pèse à terme sur la croissance économique."
+    },
+    {
+     "titre": "Pétrole et énergie",
+     "texte": "Le pétrole WTI s'établit à 82,61 dollars avec une légère hausse, tiraillé entre les craintes d'un excédent d'offre et les tensions au Moyen-Orient. Des carburants moins chers ont pu influencer à la baisse l'inflation mensuelle globale, mais l'impact énergétique reste surveillé de près. Cela affecte directement les coûts de production des entreprises et les marges sectorielles."
+    },
+    {
+     "titre": "Entreprises et intelligence artificielle",
+     "texte": "Le secteur technologique et l'IA continuent d'animer les cotations, partagés entre la domination des rivaux américains face aux modèles chinois et des perspectives plus nuancées comme celles d'Adobe. Les résultats et déclarations des géants technologiques dictent en grande partie l'appétit pour le risque des acheteurs. Cette dynamique soutient l'indice malgré les signaux macroéconomiques restrictifs."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Si les données d'inflation confirment un ralentissement des prix supérieur aux attentes, le S&P 500 pourrait accentuer la hausse amorcée à la clôture d'hier.",
+    "baissier": "Si les craintes de dégradation du crédit et les signaux de nouvelles hausses de taux de la Fed pèsent trop lourd, l'indice pourrait effacer les gains de la veille dès l'ouverture."
+   },
+   "sentiment": {
+    "haussier": 35,
+    "neutre": 45,
+    "baissier": 20,
+    "explication": "Le ton est partagé entre l'optimisme technologique persistant et l'inquiétude face aux hausses de taux de la Fed."
+   },
+   "calendrier": [
+    {
+     "fr": "Inflation mensuelle de l'indice des prix à la consommation (Core CPI m/m)",
+     "pourquoi": "Mesure l'évolution des prix hors alimentation et énergie pour évaluer l'inflation sous-jacente."
+    },
+    {
+     "fr": "Inflation annuelle de l'indice des prix à la consommation (Core CPI y/y)",
+     "pourquoi": "Indique la tendance à long terme de l'inflation surveillée de près par la Fed."
+    },
+    {
+     "fr": "Indice global des prix à la consommation (CPI m/m)",
+     "pourquoi": "Reflète la variation mensuelle du coût de la vie pour les consommateurs américains."
+    },
+    {
+     "fr": "Indice global des prix à la consommation en glissement annuel (CPI y/y)",
+     "pourquoi": "Permet de suivre la stabilité des prix sur une année glissante et guide la politique monétaire."
+    }
+   ],
+   "ambiance": {
+    "nom": "Prudent",
+    "teinte": 210
+   }
+  },
   "calendrier": [
    {
     "t": "2026-12-10T13:30:00+00:00",
     "titre": "Core CPI m/m",
     "impact": 3,
     "prevu": "0.2%",
-    "precedent": "0.3%"
+    "precedent": "0.3%",
+    "fr": "Inflation mensuelle de l'indice des prix à la consommation (Core CPI m/m)",
+    "pourquoi": "Mesure l'évolution des prix hors alimentation et énergie pour évaluer l'inflation sous-jacente."
    },
    {
     "t": "2026-12-10T13:30:00+00:00",
     "titre": "Core CPI y/y",
     "impact": 3,
     "prevu": "2.9%",
-    "precedent": "2.6%"
+    "precedent": "2.6%",
+    "fr": "Inflation annuelle de l'indice des prix à la consommation (Core CPI y/y)",
+    "pourquoi": "Indique la tendance à long terme de l'inflation surveillée de près par la Fed."
    },
    {
     "t": "2026-12-10T13:30:00+00:00",
     "titre": "CPI m/m",
     "impact": 3,
     "prevu": "-0.1%",
-    "precedent": "0.4%"
+    "precedent": "0.4%",
+    "fr": "Indice global des prix à la consommation (CPI m/m)",
+    "pourquoi": "Reflète la variation mensuelle du coût de la vie pour les consommateurs américains."
    },
    {
     "t": "2026-12-10T13:30:00+00:00",
     "titre": "CPI y/y",
     "impact": 3,
     "prevu": "3.7%",
-    "precedent": "3.7%"
+    "precedent": "3.7%",
+    "fr": "Indice global des prix à la consommation en glissement annuel (CPI y/y)",
+    "pourquoi": "Permet de suivre la stabilité des prix sur une année glissante et guide la politique monétaire."
    }
   ],
   "ambiance": {
-   "nom": "",
-   "teinte": 328
+   "nom": "Prudent",
+   "teinte": 210
   },
   "titres": [
    {
@@ -64,6 +156,46 @@
     "source": "CNBC",
     "titre": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
     "lien": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+    "lien": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+    "lien": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+    "lien": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+    "lien": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    "lien": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+    "lien": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+    "lien": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "lien": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
    },
    {
     "source": "BBC Business",
@@ -199,41 +331,6 @@
     "source": "OilPrice",
     "titre": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
     "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "China Faces Its Biggest Oil Demand Slump on Record",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Eyes-Revival-of-Idled-Louisiana-Oil-Refinery.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "China’s Crude Buying Spree May Be Short-Lived",
-    "lien": "https://oilprice.com/Energy/Crude-Oil/Chinas-Crude-Buying-Spree-May-Be-Short-Lived.html"
-   },
-   {
-    "source": "Fed",
-    "titre": "Federal Reserve issues FOMC statement",
-    "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-   },
-   {
-    "source": "Fed",
-    "titre": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
    }
   ]
  },
