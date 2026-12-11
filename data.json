@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-11",
-  "maj": "2026-12-11T07:11:42.066455+00:00",
+  "maj": "2026-12-11T07:43:03.939613+00:00",
   "seance": "2026-12-10",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 78.96,
-    "var": -2.96
+    "valeur": 79.0,
+    "var": -2.91
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,45 +36,45 @@
    }
   ],
   "resume": {
-   "titre": "Tempête sur les marchés : entre hausse des taux et incertitudes géopolitiques",
-   "en_bref": "Le S&P 500 a clôturé hier en recul de 2,21 %, reflétant une nervosité marquée avant l'ouverture de ce jour. Les investisseurs attendent désormais le discours de Waller pour clarifier la trajectoire monétaire après une séance marquée par une forte poussée de l'indice de la peur, le VIX.",
+   "titre": "Wall Street sous tension : la peur s'installe face aux taux et à l'instabilité",
+   "en_bref": "Le S&P 500 a clôturé en baisse de 2,21 % hier, marqué par une forte poussée de l'indice de la peur, le VIX. Avant l'ouverture, les investisseurs restent prudents après les récentes annonces de la Fed et les incertitudes sur les taux.",
    "analyse": [
     {
-     "titre": "Un contexte de volatilité accrue",
-     "texte": "La chute brutale des indices hier, couplée à une explosion de 20,88 % du VIX, montre une inquiétude généralisée. Ce regain de peur suggère que les investisseurs réévaluent les risques systémiques. Une telle nervosité précède souvent des mouvements erratiques à l'ouverture de Wall Street."
+     "titre": "Le retour de la peur et de la prudence",
+     "texte": "La chute généralisée des indices et l'envolée du VIX de plus de 20 % signalent une nervosité accrue des investisseurs. Cette réaction reflète une perte de confiance face à des perspectives économiques incertaines. Le marché cherche désormais à évaluer le risque de crédit réel au sein du système financier."
     },
     {
-     "titre": "La Fed sous pression",
-     "texte": "Les avertissements sur la détérioration du crédit et les perspectives de hausses de taux de la Fed pèsent lourdement sur le moral. En rendant l'emprunt plus coûteux, ces décisions resserrent les conditions financières pour les entreprises. Le marché craint désormais que cet environnement restrictif freine durablement la croissance."
+     "titre": "La Fed et le spectre du resserrement",
+     "texte": "Les récentes annonces de la Réserve fédérale, couplées aux mises en garde de Gundlach sur la dégradation du crédit, pointent vers de futures hausses de taux. Ce durcissement monétaire pèse mécaniquement sur les valorisations des actions. Les investisseurs attendent désormais les interventions des membres de la Fed pour anticiper la trajectoire des coûts d'emprunt."
     },
     {
-     "titre": "Énergie et instabilité mondiale",
-     "texte": "Le recul du prix du pétrole WTI reflète l'espoir d'un retour des approvisionnements malgré les tensions au Moyen-Orient. Cette baisse des cours énergétiques pourrait soulager les coûts des entreprises à long terme. Cependant, les conflits régionaux maintiennent une pression constante sur la stabilité des marchés mondiaux."
+     "titre": "Pétrole et géopolitique en mutation",
+     "texte": "Le cours du pétrole WTI recule, les marchés pariant sur un rétablissement de l'offre au Moyen-Orient. Parallèlement, de nouvelles législations américaines sur l'énergie tentent de stimuler les projets locaux. Ces facteurs créent une divergence entre la baisse des prix de l'énergie et la complexité des tensions régionales persistantes."
     },
     {
-     "titre": "Le secteur technologique en pleine mutation",
-     "texte": "Nvidia traverse une phase délicate, perdant près de 1 000 milliards de dollars en capitalisation boursière tout en révisant son modèle de vente. Malgré la domination technologique américaine sur la Chine, les investisseurs sanctionnent les incertitudes opérationnelles. L'IA reste une opportunité, mais la focalisation se déplace vers les infrastructures énergétiques nécessaires à son essor."
+     "titre": "Le pivot difficile du secteur technologique",
+     "texte": "Nvidia fait face à des défis majeurs, incluant la perte de capitalisation boursière et des contraintes sur ses modèles de vente de puces. Si l'IA reste un moteur, la pression sur les résultats des entreprises technologiques s'intensifie. Les investisseurs surveillent désormais si les gains de productivité pourront compenser ces coûts opérationnels croissants."
     }
    ],
    "scenarios": {
-    "haussier": "Si le discours de Waller apporte un ton plus apaisant, le marché pourrait tenter un rebond technique après la correction d'hier.",
-    "baissier": "La persistance des craintes liées aux taux pourrait maintenir la pression vendeuse, prolongeant la tendance baissière observée lors de la clôture précédente."
+    "haussier": "Une stabilisation des taux et des propos rassurants de la Fed pourraient favoriser un rebond technique après la correction d'hier.",
+    "baissier": "Si les craintes de dégradation du crédit persistent, la volatilité pourrait augmenter, poussant le S&P 500 sous ses supports actuels."
    },
    "sentiment": {
     "haussier": 20,
-    "neutre": 20,
-    "baissier": 60,
-    "explication": "Les titres reflètent une forte anxiété liée aux taux d'intérêt, aux résultats technologiques et à l'instabilité politique mondiale."
+    "neutre": 30,
+    "baissier": 50,
+    "explication": "Le ton est marqué par la défiance et l'incertitude face aux décisions de la Fed et aux difficultés de géants technologiques."
    },
    "calendrier": [
     {
-     "fr": "Discours de Christopher Waller",
-     "pourquoi": "Décisif pour anticiper les futures hausses de taux de la Réserve fédérale américaine."
+     "fr": "Intervention d'un membre du FOMC",
+     "pourquoi": "Cherche des indices sur la future politique monétaire de la Fed."
     }
    ],
    "ambiance": {
-    "nom": "Tension",
-    "teinte": 15
+    "nom": "Tendu",
+    "teinte": 30
    }
   },
   "calendrier": [
@@ -84,13 +84,13 @@
     "impact": 2,
     "prevu": "",
     "precedent": "",
-    "fr": "Discours de Christopher Waller",
-    "pourquoi": "Décisif pour anticiper les futures hausses de taux de la Réserve fédérale américaine."
+    "fr": "Intervention d'un membre du FOMC",
+    "pourquoi": "Cherche des indices sur la future politique monétaire de la Fed."
    }
   ],
   "ambiance": {
-   "nom": "Tension",
-   "teinte": 15
+   "nom": "Tendu",
+   "teinte": 30
   },
   "titres": [
    {
@@ -160,6 +160,11 @@
    },
    {
     "source": "BBC Business",
+    "titre": "UK economy stalls in October but growth robust, says ONS",
+    "lien": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
     "titre": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
     "lien": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
    },
@@ -180,23 +185,18 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Who is Time Person of The Year Dario Amodei?",
-    "lien": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
     "titre": "Why packaging is becoming collectable",
     "lien": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    "lien": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+    "titre": "Who is Time Person of The Year Dario Amodei?",
+    "lien": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "Royal Mail six-day delivery duty may need to change, regulator says",
-    "lien": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+    "titre": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    "lien": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
