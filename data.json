@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-11",
-  "maj": "2026-12-11T07:43:03.939613+00:00",
+  "maj": "2026-12-11T08:07:43.775300+00:00",
   "seance": "2026-12-10",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 79.0,
-    "var": -2.91
+    "valeur": 78.41,
+    "var": -3.64
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,44 +36,44 @@
    }
   ],
   "resume": {
-   "titre": "Wall Street sous tension : la peur s'installe face aux taux et à l'instabilité",
-   "en_bref": "Le S&P 500 a clôturé en baisse de 2,21 % hier, marqué par une forte poussée de l'indice de la peur, le VIX. Avant l'ouverture, les investisseurs restent prudents après les récentes annonces de la Fed et les incertitudes sur les taux.",
+   "titre": "Tempête sur les marchés : entre incertitudes monétaires et nervosité technologique",
+   "en_bref": "Le S&P 500 a clôturé en baisse de 2,21% hier, illustrant une forte nervosité des investisseurs alors que l'indice de la peur (VIX) bondit de plus de 20%. À l'ouverture, les marchés cherchent à se stabiliser après une séance marquée par des craintes sur les taux d'intérêt et une correction du secteur technologique.",
    "analyse": [
     {
-     "titre": "Le retour de la peur et de la prudence",
-     "texte": "La chute généralisée des indices et l'envolée du VIX de plus de 20 % signalent une nervosité accrue des investisseurs. Cette réaction reflète une perte de confiance face à des perspectives économiques incertaines. Le marché cherche désormais à évaluer le risque de crédit réel au sein du système financier."
+     "titre": "Contexte global et volatilité",
+     "texte": "L'atmosphère actuelle est marquée par une méfiance généralisée, reflétée par une chute brutale des indices mondiaux et une explosion du VIX. Cette volatilité témoigne de l'inquiétude des investisseurs face aux signaux de détérioration du crédit. Dans ce climat, la prudence domine les échanges avant l'ouverture de Wall Street."
     },
     {
-     "titre": "La Fed et le spectre du resserrement",
-     "texte": "Les récentes annonces de la Réserve fédérale, couplées aux mises en garde de Gundlach sur la dégradation du crédit, pointent vers de futures hausses de taux. Ce durcissement monétaire pèse mécaniquement sur les valorisations des actions. Les investisseurs attendent désormais les interventions des membres de la Fed pour anticiper la trajectoire des coûts d'emprunt."
+     "titre": "La Fed et la pression des taux",
+     "texte": "La Réserve fédérale signale de nouvelles hausses de taux à venir, une perspective qui pèse lourdement sur le moral des marchés. Ce durcissement monétaire, couplé aux mises en garde sur la santé du crédit, restreint les conditions de financement. En conséquence, les actifs risqués subissent des pressions vendeuses importantes."
     },
     {
-     "titre": "Pétrole et géopolitique en mutation",
-     "texte": "Le cours du pétrole WTI recule, les marchés pariant sur un rétablissement de l'offre au Moyen-Orient. Parallèlement, de nouvelles législations américaines sur l'énergie tentent de stimuler les projets locaux. Ces facteurs créent une divergence entre la baisse des prix de l'énergie et la complexité des tensions régionales persistantes."
+     "titre": "Pétrole et géopolitique",
+     "texte": "Les cours du pétrole WTI ont chuté de 3,64%, les marchés pariant sur un rétablissement de l'offre au Moyen-Orient. Parallèlement, des changements politiques majeurs en Israël et de nouvelles réglementations énergétiques aux États-Unis ajoutent une couche d'incertitude. Cette baisse des prix de l'énergie pourrait toutefois offrir un léger répit inflationniste pour les entreprises."
     },
     {
-     "titre": "Le pivot difficile du secteur technologique",
-     "texte": "Nvidia fait face à des défis majeurs, incluant la perte de capitalisation boursière et des contraintes sur ses modèles de vente de puces. Si l'IA reste un moteur, la pression sur les résultats des entreprises technologiques s'intensifie. Les investisseurs surveillent désormais si les gains de productivité pourront compenser ces coûts opérationnels croissants."
+     "titre": "Géants technologiques et IA",
+     "texte": "Le secteur technologique, moteur habituel de la croissance, traverse une zone de turbulences avec une perte substantielle de capitalisation boursière pour Nvidia. Les investisseurs scrutent désormais l'efficacité réelle des modèles d'IA face aux coûts croissants et aux nouveaux enjeux de régulation. La performance boursière de ces géants est devenue le pivot de la direction globale des indices."
     }
    ],
    "scenarios": {
-    "haussier": "Une stabilisation des taux et des propos rassurants de la Fed pourraient favoriser un rebond technique après la correction d'hier.",
-    "baissier": "Si les craintes de dégradation du crédit persistent, la volatilité pourrait augmenter, poussant le S&P 500 sous ses supports actuels."
+    "haussier": "Si les investisseurs interprètent la baisse d'hier comme une opportunité d'achat sur les valeurs technologiques, le S&P 500 pourrait tenter un rebond technique à l'ouverture.",
+    "baissier": "La persistance des craintes liées à la Fed et à la fragilité du crédit pourrait prolonger la pression vendeuse observée lors de la clôture précédente."
    },
    "sentiment": {
-    "haussier": 20,
-    "neutre": 30,
-    "baissier": 50,
-    "explication": "Le ton est marqué par la défiance et l'incertitude face aux décisions de la Fed et aux difficultés de géants technologiques."
+    "haussier": 15,
+    "neutre": 25,
+    "baissier": 60,
+    "explication": "Le ton général des titres est marqué par l'anxiété face au resserrement monétaire et aux difficultés spécifiques de grands noms technologiques."
    },
    "calendrier": [
     {
-     "fr": "Intervention d'un membre du FOMC",
-     "pourquoi": "Cherche des indices sur la future politique monétaire de la Fed."
+     "fr": "Discours de Christopher Waller (Fed)",
+     "pourquoi": "Déterminant pour anticiper la trajectoire future des taux d'intérêt."
     }
    ],
    "ambiance": {
-    "nom": "Tendu",
+    "nom": "Orageuse",
     "teinte": 30
    }
   },
@@ -84,12 +84,12 @@
     "impact": 2,
     "prevu": "",
     "precedent": "",
-    "fr": "Intervention d'un membre du FOMC",
-    "pourquoi": "Cherche des indices sur la future politique monétaire de la Fed."
+    "fr": "Discours de Christopher Waller (Fed)",
+    "pourquoi": "Déterminant pour anticiper la trajectoire future des taux d'intérêt."
    }
   ],
   "ambiance": {
-   "nom": "Tendu",
+   "nom": "Orageuse",
    "teinte": 30
   },
   "titres": [
@@ -160,7 +160,7 @@
    },
    {
     "source": "BBC Business",
-    "titre": "UK economy stalls in October but growth robust, says ONS",
+    "titre": "UK economy stalls in October but overall growth robust",
     "lien": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
    },
    {
@@ -175,13 +175,13 @@
    },
    {
     "source": "BBC Business",
-    "titre": "What GWR renationalisation means for passengers",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss"
+    "titre": "Construction jobs shielded as visa rules tightened further",
+    "lien": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "lien": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    "titre": "What GWR renationalisation means for passengers",
+    "lien": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
@@ -190,13 +190,13 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Who is Time Person of The Year Dario Amodei?",
-    "lien": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+    "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "lien": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    "lien": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+    "titre": "Who is Time Person of The Year Dario Amodei?",
+    "lien": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
@@ -225,18 +225,28 @@
    },
    {
     "source": "BBC Monde",
-    "titre": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-    "lien": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
     "titre": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
     "lien": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
+    "titre": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "lien": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
     "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
     "lien": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+    "lien": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+    "lien": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
@@ -269,14 +279,9 @@
     "lien": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
    },
    {
-    "source": "Al Jazeera",
-    "titre": "Can Eisenkot match Netanyahu’s closeness to Trump?",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Will the US government shut down? Here’s what to know",
-    "lien": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
+    "source": "OilPrice",
+    "titre": "Russia’s Largest LNG Producer Turns to China Ahead of EU Import Ban",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html"
    },
    {
     "source": "OilPrice",
@@ -287,11 +292,6 @@
     "source": "OilPrice",
     "titre": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
     "lien": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
-    "lien": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html"
    }
   ]
  },
