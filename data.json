@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-12",
-  "maj": "2026-12-12T06:36:06.627169+00:00",
+  "maj": "2026-12-12T06:48:27.431397+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,35 +36,35 @@
    }
   ],
   "resume": {
-   "titre": "Wall Street reprend son souffle : le S&P 500 hésite entre optimisme technologique et prudence monétaire",
-   "en_bref": "Le S&P 500 a terminé la séance du 11 décembre en hausse de 0,43 %, soutenu par un net recul de la peur et des taux. À l'ouverture, les investisseurs surveilleront l'équilibre fragile entre la détente géopolitique et les craintes persistantes d'inflation.",
+   "titre": "Le S&P 500 hésite entre espoirs de paix et inquiétudes sur l'inflation",
+   "en_bref": "Le S&P 500 a clôturé en hausse de 0,43 % hier à 7066,17 points, soutenu par une détente spectaculaire de l'indice de la peur, le VIX. À l'ouverture ce soir, les investisseurs surveilleront si l'accalmie sur les cours du pétrole et les taux obligataires permet de poursuivre cette dynamique.",
    "analyse": [
     {
-     "titre": "Le calme géopolitique et le choc pétrolier",
-     "texte": "Le pétrole WTI a chuté de plus de 5 % suite à des espoirs de trêve dans le conflit entre les États-Unis et l'Iran. Cette baisse des cours de l'énergie réduit la pression inflationniste, offrant une bouffée d'oxygène aux marchés. Cependant, cette volatilité illustre la dépendance des prix aux nouvelles diplomatiques soudaines."
+     "titre": "Contexte global et géopolitique",
+     "texte": "Les marchés réagissent aux espoirs de cessez-le-feu en Ukraine et aux tensions au Moyen-Orient. La baisse du pétrole WTI (-5,12 %) témoigne d'un apaisement des craintes liées aux approvisionnements énergétiques. Cette stabilité géopolitique naissante offre un souffle bienvenu aux indices américains."
     },
     {
-     "titre": "La Fed face à la persistance de l'inflation",
-     "texte": "Malgré la détente sur les taux obligataires, des membres de la Fed comme Goolsbee et Waller expriment leur inquiétude face à une inflation qui semble s'aggraver. Ce discours suggère que les taux pourraient rester élevés plus longtemps, voire augmenter, ce qui pourrait freiner l'enthousiasme des investisseurs. La vigilance demeure donc de mise concernant la politique monétaire future."
+     "titre": "Taux directeurs et posture de la Fed",
+     "texte": "Des responsables de la Fed, comme Goolsbee et Waller, expriment des inquiétudes persistantes sur l'inflation et suggèrent de nouvelles hausses de taux. Cette rhétorique restrictive pèse sur les obligations, bien que les taux à 10 ans aient baissé, reflétant une lutte interne entre besoin de ralentir l'économie et crainte de casser la croissance."
     },
     {
-     "titre": "L'IA et la domination technologique américaine",
-     "texte": "Le secteur technologique, porté par Nvidia, continue de dicter la tendance, avec des modèles d'IA américains surpassant largement la concurrence chinoise. Néanmoins, les questions sur les chaînes d'approvisionnement et les témoignages de Jensen Huang devant le Congrès montrent que le secteur subit une pression réglementaire accrue. Ces résultats d'entreprises restent le moteur principal de la surperformance du Nasdaq."
+     "titre": "Pétrole et économie réelle",
+     "texte": "La chute du pétrole à son plus bas niveau depuis août, dopée par des espoirs diplomatiques, réduit les coûts énergétiques pour les entreprises. Cependant, l'écart persistant entre la baisse des prix de gros de l'électricité et la hausse des factures ménagères freine la consommation. Cette dualité maintient une pression constante sur les marges bénéficiaires globales."
     },
     {
-     "titre": "Risques opérationnels et cybersécurité",
-     "texte": "Plusieurs incidents récents, incluant des cyberattaques chez Principal Financial et Ryanair, rappellent la vulnérabilité des grandes entreprises face à la menace numérique. Ces événements peuvent peser sur le moral des investisseurs, car ils touchent directement à la confiance des clients et à la gestion des actifs. La sécurité informatique devient désormais un indicateur de risque crucial pour la valorisation des sociétés."
+     "titre": "Entreprises, IA et risques opérationnels",
+     "texte": "Nvidia reste sous le feu des critiques parlementaires et modifie sa logistique de puces pour maintenir sa domination face à la Chine. Parallèlement, des incidents de cybersécurité chez Principal Financial et Ryanair rappellent aux investisseurs que le risque opérationnel numérique est devenu une menace majeure pour la valorisation des entreprises."
     }
    ],
    "scenarios": {
-    "haussier": "Si la trêve géopolitique se confirme, le S&P 500 pourrait consolider ses gains récents en profitant de la baisse durable des taux et des prix de l'énergie.",
-    "baissier": "Si les déclarations hawkish de la Fed se traduisent par une remontée des rendements, les investisseurs pourraient prendre leurs bénéfices, notamment sur les valeurs technologiques déjà sous pression réglementaire."
+    "haussier": "Si la détente des taux se confirme et que l'optimisme géopolitique persiste, le S&P 500 pourrait s'extraire de sa zone de consolidation actuelle pour tester de nouveaux sommets.",
+    "baissier": "Une réactivation des craintes inflationnistes par la Fed ou de nouveaux incidents de cybersécurité majeurs pourraient annuler le gain de la veille et faire grimper le VIX à nouveau."
    },
    "sentiment": {
-    "haussier": 45,
-    "neutre": 35,
+    "haussier": 40,
+    "neutre": 40,
     "baissier": 20,
-    "explication": "Le sentiment est prudemment optimiste, porté par une détente sur les taux et l'énergie, malgré une nervosité résiduelle liée aux discours de la Fed."
+    "explication": "Le ton est à une prudence vigilante, partagée entre le soulagement d'un apaisement géopolitique et l'inquiétude persistante face à l'obstination de l'inflation."
    },
    "calendrier": [],
    "ambiance": {
@@ -135,7 +135,7 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Ryanair reports data breach affecting up to 500,000 passengers",
+    "titre": "Ryanair reports data breach affecting 500,000 passengers",
     "lien": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
    },
    {
@@ -235,7 +235,7 @@
    },
    {
     "source": "Al Jazeera",
-    "titre": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+    "titre": "Milwaukee mosque attack: What we know about the victims, suspect",
     "lien": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
    },
    {
