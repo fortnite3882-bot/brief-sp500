@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-12",
-  "maj": "2026-12-12T07:08:36.983054+00:00",
+  "maj": "2026-12-12T07:45:49.931273+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 hésite entre optimisme technologique et tensions monétaires persistantes",
-   "en_bref": "Le S&P 500 a terminé la séance d'hier en hausse de 0,43 % à 7066,17 points, soutenu par un net recul de la peur. Pour l'ouverture de ce soir, les investisseurs surveillent la stabilisation des taux et les tensions géopolitiques.",
+   "titre": "Entre optimisme boursier et turbulences pétrolières, le S&P 500 cherche sa direction",
+   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,43 %, porté par un regain d'appétit pour le risque et une détente marquée du VIX. Pour l'ouverture de ce soir, les investisseurs devront naviguer entre une chute notable du prix du pétrole et les incertitudes persistantes sur la politique monétaire américaine.",
    "analyse": [
     {
-     "titre": "Contexte global et apaisement",
-     "texte": "La clôture d'hier a été marquée par une chute spectaculaire de 15,05 % du VIX, l'indice de la peur, reflétant un regain de confiance. Cet optimisme est nourri par des avancées diplomatiques, notamment les espoirs de cessez-le-feu en Ukraine, malgré des foyers de tension persistants. Le marché semble privilégier la stabilité politique sur les incertitudes sécuritaires mondiales."
+     "titre": "Contexte global et géopolitique",
+     "texte": "Les tensions géopolitiques mondiales, marquées par des conflits au Moyen-Orient et en Europe, créent une atmosphère d'incertitude. Cependant, les espoirs de cessez-le-feu en Ukraine et les évolutions politiques au Moyen-Orient modèrent les craintes des marchés. Cette toile de fond volatile incite les investisseurs à une vigilance accrue malgré la dynamique boursière positive."
     },
     {
-     "titre": "Taux directeurs et rhétorique de la Fed",
-     "texte": "Bien que les taux US à 10 ans aient baissé de 0,45 %, les membres de la Fed comme Goolsbee et Waller maintiennent une ligne ferme contre l'inflation. Cette divergence entre la détente des taux obligataires et les discours restrictifs des banquiers centraux crée une pression latente. Les investisseurs craignent que des hausses de taux supplémentaires ne viennent briser la dynamique actuelle des marchés."
+     "titre": "Taux directeurs et Fed",
+     "texte": "Des membres de la Réserve fédérale expriment leurs craintes face à une inflation persistante, certains plaidant même pour de nouvelles hausses de taux. Cette rhétorique hawkish contraste avec la détente récente des rendements obligataires à 10 ans. La Fed maintient donc une pression constante, forçant le marché à réévaluer ses attentes sur le coût du crédit."
     },
     {
-     "titre": "Pétrole et géopolitique",
-     "texte": "Le cours du pétrole WTI a décroché de 5,12 %, atteignant son plus bas niveau depuis août, porté par des espoirs de paix entre les États-Unis et l'Iran. Cette baisse des prix de l'énergie est généralement perçue comme un facteur déflationniste favorable pour les entreprises et les consommateurs. Cependant, le marché reste vulnérable aux fluctuations rapides des tensions au Moyen-Orient et en Europe."
+     "titre": "Pétrole et énergie",
+     "texte": "Le prix du pétrole WTI a chuté de plus de 5 %, atteignant son plus bas niveau depuis août en raison d'espoirs de paix. Cette baisse significative du coût de l'énergie pourrait théoriquement alléger les pressions inflationnistes. Pour le S&P 500, cela représente un facteur complexe qui soutient les marges des entreprises tout en reflétant une demande énergétique mondiale en mutation."
     },
     {
-     "titre": "Entreprises et domination de l'IA",
-     "texte": "Le secteur technologique, porté par Nvidia et le succès des modèles d'IA américains, continue de surpasser la concurrence chinoise, stimulant ainsi le Nasdaq. Parallèlement, des incidents de cybersécurité, comme chez Principal Financial ou Ryanair, rappellent les risques opérationnels majeurs. La capacité des entreprises à monétiser ces technologies tout en sécurisant leurs infrastructures sera le moteur clé de la valorisation future."
+     "titre": "Entreprises et IA",
+     "texte": "Le secteur de l'IA reste sous les projecteurs avec Nvidia adaptant ses stratégies de distribution et ses modèles face à une concurrence chinoise en perte de vitesse. Parallèlement, des incidents de cybersécurité affectant des institutions financières rappellent les risques opérationnels majeurs pesant sur le secteur des services. La capacité des entreprises technologiques à maintenir leurs marges reste le moteur principal de la confiance des investisseurs."
     }
    ],
    "scenarios": {
-    "haussier": "Si la baisse du pétrole et la détente obligataire persistent, le S&P 500 pourrait consolider ses gains d'hier au-delà des 7066 points.",
-    "baissier": "Un regain d'agressivité verbale des membres de la Fed pourrait annuler la baisse des taux, entraînant une correction rapide du marché."
+    "haussier": "Si la baisse du pétrole est perçue comme un frein durable à l'inflation, le S&P 500 pourrait consolider ses gains de la veille et poursuivre son ascension.",
+    "baissier": "Un regain de nervosité concernant les discours des membres de la Fed pourrait annuler le rebond technique observé hier et engendrer une correction."
    },
    "sentiment": {
-    "haussier": 45,
-    "neutre": 35,
+    "haussier": 40,
+    "neutre": 40,
     "baissier": 20,
-    "explication": "Le sentiment est majoritairement optimiste grâce à la chute du VIX et des prix du pétrole, malgré une certaine méfiance liée aux intentions de la Fed."
+    "explication": "Le ton est à une prudence optimiste, où les gains boursiers récents sont tempérés par des inquiétudes structurelles sur l'inflation et la géopolitique."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Averti",
-    "teinte": 210
+    "nom": "Alerte",
+    "teinte": 200
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Averti",
-   "teinte": 210
+   "nom": "Alerte",
+   "teinte": 200
   },
   "titres": [
    {
@@ -135,7 +135,7 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Ryanair reports data breach affecting 500,000 passengers",
+    "titre": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "lien": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
    },
    {
@@ -215,6 +215,31 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Hezbollah supporters close Beirut roads overnight before planned march",
+    "lien": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+    "lien": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Real-life ‘Up’ house lifts off in California with 600+ balloons",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+    "lien": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "ECOWAS must reclaim authority in West Africa",
+    "lien": "https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Huge blasts at Serbian explosives factory force evacuation of residents",
     "lien": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
    },
@@ -227,31 +252,6 @@
     "source": "Al Jazeera",
     "titre": "India’s Modi faces Sikh protesters at Toronto rally",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Puigdemont returns to Catalonia. Can he revive its independence push?",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Muslim leaders respond to Milwaukee shooting",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US agents search Shen Yun headquarters in New York",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
    },
    {
     "source": "OilPrice",
