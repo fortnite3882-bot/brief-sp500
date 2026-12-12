@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-12",
-  "maj": "2026-12-12T07:45:49.931273+00:00",
+  "maj": "2026-12-12T08:18:17.478889+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Entre optimisme boursier et turbulences pétrolières, le S&P 500 cherche sa direction",
-   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,43 %, porté par un regain d'appétit pour le risque et une détente marquée du VIX. Pour l'ouverture de ce soir, les investisseurs devront naviguer entre une chute notable du prix du pétrole et les incertitudes persistantes sur la politique monétaire américaine.",
+   "titre": "Wall Street reprend son souffle : entre optimisme technologique et apaisement géopolitique",
+   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,43 % dans un climat d'apaisement marqué par une chute du VIX. À l'ouverture, les investisseurs surveillent la détente sur les prix du pétrole et les signaux mitigés de la Réserve fédérale.",
    "analyse": [
     {
-     "titre": "Contexte global et géopolitique",
-     "texte": "Les tensions géopolitiques mondiales, marquées par des conflits au Moyen-Orient et en Europe, créent une atmosphère d'incertitude. Cependant, les espoirs de cessez-le-feu en Ukraine et les évolutions politiques au Moyen-Orient modèrent les craintes des marchés. Cette toile de fond volatile incite les investisseurs à une vigilance accrue malgré la dynamique boursière positive."
+     "titre": "Stabilité institutionnelle et contexte global",
+     "texte": "Le Congrès américain a adopté une loi évitant le « shutdown », éliminant un risque immédiat de paralysie budgétaire qui aurait pesé sur les marchés. Parallèlement, des signaux de cessez-le-feu en Ukraine offrent une lueur d'espoir pour la stabilité internationale. Cette levée des incertitudes politiques renforce la confiance des investisseurs, favorisant une hausse modérée des indices boursiers."
     },
     {
-     "titre": "Taux directeurs et Fed",
-     "texte": "Des membres de la Réserve fédérale expriment leurs craintes face à une inflation persistante, certains plaidant même pour de nouvelles hausses de taux. Cette rhétorique hawkish contraste avec la détente récente des rendements obligataires à 10 ans. La Fed maintient donc une pression constante, forçant le marché à réévaluer ses attentes sur le coût du crédit."
+     "titre": "La Fed face à l'inflation persistante",
+     "texte": "Des responsables de la Fed, comme Austan Goolsbee et Christopher Waller, expriment des inquiétudes sur la persistance de l'inflation, évoquant même de possibles hausses de taux. Ce discours ferme limite l'euphorie, bien que le recul récent des taux à 10 ans suggère que le marché anticipe une gestion prudente. La contradiction entre ces annonces et les cours actuels crée une zone d'incertitude sur la trajectoire monétaire."
     },
     {
-     "titre": "Pétrole et énergie",
-     "texte": "Le prix du pétrole WTI a chuté de plus de 5 %, atteignant son plus bas niveau depuis août en raison d'espoirs de paix. Cette baisse significative du coût de l'énergie pourrait théoriquement alléger les pressions inflationnistes. Pour le S&P 500, cela représente un facteur complexe qui soutient les marges des entreprises tout en reflétant une demande énergétique mondiale en mutation."
+     "titre": "Pétrole et géopolitique",
+     "texte": "Le prix du pétrole WTI a chuté de plus de 5 %, touchant ses plus bas niveaux depuis août, sous l'effet de l'espoir d'une paix entre les États-Unis et l'Iran. Cette baisse réduit mécaniquement les pressions inflationnistes sur les coûts de transport et de production. Pour les investisseurs, cette détente est un signal positif qui pourrait soutenir les marges des entreprises à court terme."
     },
     {
-     "titre": "Entreprises et IA",
-     "texte": "Le secteur de l'IA reste sous les projecteurs avec Nvidia adaptant ses stratégies de distribution et ses modèles face à une concurrence chinoise en perte de vitesse. Parallèlement, des incidents de cybersécurité affectant des institutions financières rappellent les risques opérationnels majeurs pesant sur le secteur des services. La capacité des entreprises technologiques à maintenir leurs marges reste le moteur principal de la confiance des investisseurs."
+     "titre": "Le moteur de l'IA et les entreprises",
+     "texte": "Nvidia reste au cœur de l'attention avec des ajustements logistiques sur ses puces, tandis que les modèles d'IA américains consolident leur domination mondiale. Cependant, des incidents de cybersécurité, comme chez Principal Financial, rappellent la vulnérabilité numérique des grandes structures. Le marché privilégie les entreprises capables de démontrer une supériorité technologique réelle face aux défis opérationnels croissants."
     }
    ],
    "scenarios": {
-    "haussier": "Si la baisse du pétrole est perçue comme un frein durable à l'inflation, le S&P 500 pourrait consolider ses gains de la veille et poursuivre son ascension.",
-    "baissier": "Un regain de nervosité concernant les discours des membres de la Fed pourrait annuler le rebond technique observé hier et engendrer une correction."
+    "haussier": "La détente sur le pétrole et l'absence de shutdown pourraient pousser le S&P 500 à tester de nouveaux sommets si les taux restent calmes.",
+    "baissier": "Un discours plus agressif des membres de la Fed pourrait provoquer une correction rapide, effaçant le gain de 0,43 % de la veille."
    },
    "sentiment": {
-    "haussier": 40,
-    "neutre": 40,
-    "baissier": 20,
-    "explication": "Le ton est à une prudence optimiste, où les gains boursiers récents sont tempérés par des inquiétudes structurelles sur l'inflation et la géopolitique."
+    "haussier": 55,
+    "neutre": 30,
+    "baissier": 15,
+    "explication": "Le ton est globalement optimiste grâce à la baisse du pétrole et de la volatilité, malgré une vigilance persistante sur la politique monétaire."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Alerte",
-    "teinte": 200
+    "nom": "Sereine",
+    "teinte": 120
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Alerte",
-   "teinte": 200
+   "nom": "Sereine",
+   "teinte": 120
   },
   "titres": [
    {
@@ -215,6 +215,11 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "US Senate passes bill to avert government shutdown, sending it to Trump",
+    "lien": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Hezbollah supporters close Beirut roads overnight before planned march",
     "lien": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss"
    },
@@ -247,11 +252,6 @@
     "source": "Al Jazeera",
     "titre": "Muslims are (allegedly) cancelling Christmas again",
     "lien": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "India’s Modi faces Sikh protesters at Toronto rally",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss"
    },
    {
     "source": "OilPrice",
