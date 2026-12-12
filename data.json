@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-12",
-  "maj": "2026-12-12T06:48:27.431397+00:00",
+  "maj": "2026-12-12T07:08:36.983054+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 hésite entre espoirs de paix et inquiétudes sur l'inflation",
-   "en_bref": "Le S&P 500 a clôturé en hausse de 0,43 % hier à 7066,17 points, soutenu par une détente spectaculaire de l'indice de la peur, le VIX. À l'ouverture ce soir, les investisseurs surveilleront si l'accalmie sur les cours du pétrole et les taux obligataires permet de poursuivre cette dynamique.",
+   "titre": "Le S&P 500 hésite entre optimisme technologique et tensions monétaires persistantes",
+   "en_bref": "Le S&P 500 a terminé la séance d'hier en hausse de 0,43 % à 7066,17 points, soutenu par un net recul de la peur. Pour l'ouverture de ce soir, les investisseurs surveillent la stabilisation des taux et les tensions géopolitiques.",
    "analyse": [
     {
-     "titre": "Contexte global et géopolitique",
-     "texte": "Les marchés réagissent aux espoirs de cessez-le-feu en Ukraine et aux tensions au Moyen-Orient. La baisse du pétrole WTI (-5,12 %) témoigne d'un apaisement des craintes liées aux approvisionnements énergétiques. Cette stabilité géopolitique naissante offre un souffle bienvenu aux indices américains."
+     "titre": "Contexte global et apaisement",
+     "texte": "La clôture d'hier a été marquée par une chute spectaculaire de 15,05 % du VIX, l'indice de la peur, reflétant un regain de confiance. Cet optimisme est nourri par des avancées diplomatiques, notamment les espoirs de cessez-le-feu en Ukraine, malgré des foyers de tension persistants. Le marché semble privilégier la stabilité politique sur les incertitudes sécuritaires mondiales."
     },
     {
-     "titre": "Taux directeurs et posture de la Fed",
-     "texte": "Des responsables de la Fed, comme Goolsbee et Waller, expriment des inquiétudes persistantes sur l'inflation et suggèrent de nouvelles hausses de taux. Cette rhétorique restrictive pèse sur les obligations, bien que les taux à 10 ans aient baissé, reflétant une lutte interne entre besoin de ralentir l'économie et crainte de casser la croissance."
+     "titre": "Taux directeurs et rhétorique de la Fed",
+     "texte": "Bien que les taux US à 10 ans aient baissé de 0,45 %, les membres de la Fed comme Goolsbee et Waller maintiennent une ligne ferme contre l'inflation. Cette divergence entre la détente des taux obligataires et les discours restrictifs des banquiers centraux crée une pression latente. Les investisseurs craignent que des hausses de taux supplémentaires ne viennent briser la dynamique actuelle des marchés."
     },
     {
-     "titre": "Pétrole et économie réelle",
-     "texte": "La chute du pétrole à son plus bas niveau depuis août, dopée par des espoirs diplomatiques, réduit les coûts énergétiques pour les entreprises. Cependant, l'écart persistant entre la baisse des prix de gros de l'électricité et la hausse des factures ménagères freine la consommation. Cette dualité maintient une pression constante sur les marges bénéficiaires globales."
+     "titre": "Pétrole et géopolitique",
+     "texte": "Le cours du pétrole WTI a décroché de 5,12 %, atteignant son plus bas niveau depuis août, porté par des espoirs de paix entre les États-Unis et l'Iran. Cette baisse des prix de l'énergie est généralement perçue comme un facteur déflationniste favorable pour les entreprises et les consommateurs. Cependant, le marché reste vulnérable aux fluctuations rapides des tensions au Moyen-Orient et en Europe."
     },
     {
-     "titre": "Entreprises, IA et risques opérationnels",
-     "texte": "Nvidia reste sous le feu des critiques parlementaires et modifie sa logistique de puces pour maintenir sa domination face à la Chine. Parallèlement, des incidents de cybersécurité chez Principal Financial et Ryanair rappellent aux investisseurs que le risque opérationnel numérique est devenu une menace majeure pour la valorisation des entreprises."
+     "titre": "Entreprises et domination de l'IA",
+     "texte": "Le secteur technologique, porté par Nvidia et le succès des modèles d'IA américains, continue de surpasser la concurrence chinoise, stimulant ainsi le Nasdaq. Parallèlement, des incidents de cybersécurité, comme chez Principal Financial ou Ryanair, rappellent les risques opérationnels majeurs. La capacité des entreprises à monétiser ces technologies tout en sécurisant leurs infrastructures sera le moteur clé de la valorisation future."
     }
    ],
    "scenarios": {
-    "haussier": "Si la détente des taux se confirme et que l'optimisme géopolitique persiste, le S&P 500 pourrait s'extraire de sa zone de consolidation actuelle pour tester de nouveaux sommets.",
-    "baissier": "Une réactivation des craintes inflationnistes par la Fed ou de nouveaux incidents de cybersécurité majeurs pourraient annuler le gain de la veille et faire grimper le VIX à nouveau."
+    "haussier": "Si la baisse du pétrole et la détente obligataire persistent, le S&P 500 pourrait consolider ses gains d'hier au-delà des 7066 points.",
+    "baissier": "Un regain d'agressivité verbale des membres de la Fed pourrait annuler la baisse des taux, entraînant une correction rapide du marché."
    },
    "sentiment": {
-    "haussier": 40,
-    "neutre": 40,
+    "haussier": 45,
+    "neutre": 35,
     "baissier": 20,
-    "explication": "Le ton est à une prudence vigilante, partagée entre le soulagement d'un apaisement géopolitique et l'inquiétude persistante face à l'obstination de l'inflation."
+    "explication": "Le sentiment est majoritairement optimiste grâce à la chute du VIX et des prix du pétrole, malgré une certaine méfiance liée aux intentions de la Fed."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Sereine",
-    "teinte": 120
+    "nom": "Averti",
+    "teinte": 210
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Sereine",
-   "teinte": 120
+   "nom": "Averti",
+   "teinte": 210
   },
   "titres": [
    {
@@ -215,6 +215,26 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Huge blasts at Serbian explosives factory force evacuation of residents",
+    "lien": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Muslims are (allegedly) cancelling Christmas again",
+    "lien": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "India’s Modi faces Sikh protesters at Toronto rally",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+    "lien": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Muslim leaders respond to Milwaukee shooting",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
    },
@@ -232,26 +252,6 @@
     "source": "Al Jazeera",
     "titre": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Milwaukee mosque attack: What we know about the victims, suspect",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
-    "lien": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Maryland declares State of Emergency over cyberattacks",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Ryanair confirms data breach affecting 500,000 customers",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
    },
    {
     "source": "OilPrice",
