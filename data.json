@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-13",
-  "maj": "2026-12-13T05:40:13.250103+00:00",
+  "maj": "2026-12-13T06:00:33.085895+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,45 +36,45 @@
    }
   ],
   "resume": {
-   "titre": "Entre craintes de récession et détente des taux, le S&P 500 navigue en eaux troubles",
-   "en_bref": "Le S&P 500 a terminé la séance précédente en hausse de 0,43 %, porté par une détente notable des taux obligataires et une baisse de l'indice VIX. À l'approche de l'ouverture, le marché reste suspendu entre optimisme sur les taux et inquiétudes persistantes sur la croissance économique.",
+   "titre": "Wall Street navigue entre résilience technologique et inquiétudes persistantes sur l'inflation",
+   "en_bref": "Le S&P 500 a terminé en hausse de 0,43 % hier, soutenu par une détente marquée de l'indice de la peur, le VIX. Alors que le marché s'apprête à ouvrir, les investisseurs restent attentifs aux signaux contradictoires de la Fed et à la volatilité énergétique.",
    "analyse": [
     {
-     "titre": "Contexte macroéconomique et inquiétudes sur la croissance",
-     "texte": "Le marché est traversé par des signaux contradictoires, avec des analystes avertissant d'un risque de ralentissement économique majeur. Malgré cette nervosité, les investisseurs cherchent des outils comme les ETF obligataires pour mieux gérer la volatilité. La prudence reste de mise face à ces signes de fragilité globale."
+     "titre": "Contexte macroéconomique incertain",
+     "texte": "L'économie mondiale fait face à des tensions géopolitiques majeures, illustrées par les récents conflits au Proche-Orient et en Europe. Ces événements pèsent sur le pouvoir d'achat des ménages américains et créent un climat d'incertitude sociale. Cette instabilité globale incite les investisseurs à privilégier la prudence malgré une apparente solidité boursière."
     },
     {
-     "titre": "La Fed face au dilemme de l'inflation",
-     "texte": "Les membres de la Réserve fédérale affichent des positions divergentes, certains s'inquiétant d'une inflation persistante quand d'autres plaident pour un maintien des taux élevés. Ce débat influence directement les taux souverains américains, dont la récente baisse soutient mécaniquement la valorisation des actions. Les investisseurs attendent des éclaircissements sur la trajectoire monétaire à venir."
+     "titre": "La Fed face au dilemme inflationniste",
+     "texte": "Des responsables de la Réserve fédérale, comme Goolsbee et Waller, expriment des inquiétudes persistantes sur la persistance de l'inflation. Ce discours laisse planer la menace de nouvelles hausses de taux, ce qui renchérit le coût de la dette. Les marchés surveillent ces déclarations, car tout durcissement monétaire pourrait freiner la dynamique de croissance actuelle."
     },
     {
-     "titre": "Énergie et instabilité géopolitique",
-     "texte": "La chute marquée du pétrole WTI impacte les coûts opérationnels des entreprises, tout en reflétant une baisse de la demande mondiale. Parallèlement, les tensions géopolitiques mondiales renforcent l'incertitude pesant sur les chaînes d'approvisionnement. Ce cocktail alimente une volatilité qui oblige les marchés à rester en alerte constante."
+     "titre": "Volatilité des matières premières",
+     "texte": "Le pétrole WTI a enregistré une chute significative de 5,12 %, signalant un changement de dynamique dans le secteur de l'énergie. Cette baisse, liée à des ajustements de l'offre et des politiques d'électrification, impacte directement les coûts opérationnels des entreprises, notamment dans le transport aérien. Ce réajustement des prix énergétiques est un facteur clé pour stabiliser l'inflation globale à court terme."
     },
     {
-     "titre": "Entreprises et dynamiques sectorielles",
-     "texte": "Le secteur technologique et industriel fait face à des défis variés, allant de cyberattaques sur les données des passagers à des interrogations sur les capacités de leadership. Les résultats des entreprises restent scrutés, les investisseurs cherchant à savoir si la productivité actuelle pourra compenser les pressions inflationnistes. La solidité des bilans est désormais le critère majeur de sélection boursière."
+     "titre": "Entreprises et résilience technologique",
+     "texte": "Malgré les mises en garde des analystes sur un possible essoufflement de la croissance, le secteur technologique reste au centre de l'attention. Les performances individuelles de leaders, comme Jensen Huang (Nvidia), continuent d'influencer le sentiment des investisseurs sur l'IA. Le marché semble privilégier la solidité des fondamentaux technologiques pour contrer les craintes d'une correction plus large."
     }
    ],
    "scenarios": {
-    "haussier": "Si la baisse des taux se poursuit, le S&P 500 pourrait consolider ses gains de la veille et tester de nouveaux sommets.",
-    "baissier": "Un regain de peur concernant une récession imminente pourrait effacer la hausse d'hier et ramener l'indice vers des zones de support plus basses."
+    "haussier": "Si le calme revient sur les taux longs, le S&P 500 pourrait consolider ses gains d'hier en s'appuyant sur la baisse du VIX.",
+    "baissier": "Un regain d'inquiétude sur les discours hawkish de la Fed pourrait effacer la performance de la veille et inciter à une vente massive."
    },
    "sentiment": {
-    "haussier": 30,
+    "haussier": 40,
     "neutre": 30,
-    "baissier": 40,
-    "explication": "Le ton général oscille entre un soulagement lié à la baisse des taux et une anxiété profonde concernant la santé économique mondiale."
+    "baissier": 30,
+    "explication": "Le ton général reste partagé entre une performance boursière solide et une grande méfiance face aux discours restrictifs de la Fed."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Alerte",
+    "nom": "Vigilante",
     "teinte": 30
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Alerte",
+   "nom": "Vigilante",
    "teinte": 30
   },
   "titres": [
