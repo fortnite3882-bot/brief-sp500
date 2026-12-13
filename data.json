@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-13",
-  "maj": "2026-12-13T05:15:53.376107+00:00",
+  "maj": "2026-12-13T05:24:59.251064+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Entre volatilité persistante et ajustements monétaires, le S&P 500 navigue en eaux troubles",
-   "en_bref": "Le S&P 500 a clôturé en légère hausse à 7066 points hier, porté par une détente notable des taux et de la peur. Pour l'ouverture de ce soir, le marché reste suspendu aux craintes de croissance et aux discours divergents des banquiers centraux.",
+   "titre": "Le S&P 500 oscille entre soulagement sur les taux et craintes de ralentissement économique",
+   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,43 %, porté par une détente notable des taux obligataires et une baisse de la volatilité. Alors que Wall Street s'apprête à ouvrir, les investisseurs tentent de concilier ces conditions financières plus souples avec les inquiétudes grandissantes sur la croissance économique.",
    "analyse": [
     {
-     "titre": "Le contexte macroéconomique sous pression",
-     "texte": "Les marchés font face à une accumulation de tensions géopolitiques, allant des conflits au Moyen-Orient aux instabilités politiques en Europe. Ces facteurs créent une incertitude globale qui pèse sur le moral des investisseurs, malgré une récente accalmie mesurée par l'indice VIX. Cette atmosphère incite les acteurs financiers à la prudence, cherchant des stratégies pour protéger leur épargne face à une volatilité qui reste sous-jacente."
+     "titre": "Contexte économique : le spectre du ralentissement",
+     "texte": "Le marché fait face à un 'growth scare', c'est-à-dire une crainte réelle de ralentissement de l'économie mondiale. Certains analystes appellent à la prudence face à ces incertitudes, malgré la capacité historique des investisseurs aguerris à ne pas paniquer lors des corrections. Cette prudence tempère l'euphorie boursière alors que les perspectives de croissance deviennent moins lisibles."
     },
     {
-     "titre": "La Fed en plein dilemme monétaire",
-     "texte": "Les déclarations récentes des membres de la Fed, comme Waller et Goolsbee, soulignent une fracture interne sur la trajectoire des taux. Tandis que certains craignent une persistance de l'inflation, cette hésitation nourrit les inquiétudes sur une éventuelle erreur de politique monétaire. La baisse des taux longs observée récemment offre un répit aux actions, mais la menace de resserrements futurs limite l'optimisme."
+     "titre": "Politique monétaire : l'inflation et la Fed",
+     "texte": "La Réserve fédérale reste en position délicate, tiraillée entre des membres craignant une inflation persistante et d'autres plaidant pour des hausses de taux. La baisse des taux à 10 ans observée hier a soulagé le marché, mais le discours hawkish de la Fed limite l'optimisme. Si les taux restent élevés, le coût du crédit continuera de peser sur les ménages et les entreprises."
     },
     {
-     "titre": "Pétrole et énergie : un retournement brutal",
-     "texte": "La chute marquée du cours du pétrole WTI (-5,12%) reflète des craintes accrues sur la demande mondiale et les perspectives économiques. Pour les compagnies aériennes et industrielles, cette baisse des prix peut alléger les coûts, mais elle est surtout perçue comme un signe avant-coureur d'un ralentissement économique. Ce déséquilibre impacte directement les marges des entreprises dépendantes des hydrocarbures."
+     "titre": "Géopolitique et énergie : la chute du brut",
+     "texte": "La chute marquée du pétrole WTI (-5,12 %) est un signal contradictoire, reflétant à la fois un possible ralentissement de la demande mondiale et des tensions géopolitiques complexes. Si cela réduit les coûts opérationnels pour certains secteurs comme l'aérien, cela souligne également des risques structurels persistants. Le marché surveille ces fluctuations comme un baromètre de la santé économique mondiale."
     },
     {
-     "titre": "Entreprises et résilience face au risque",
-     "texte": "Les résultats des entreprises, illustrés par des incidents comme les failles de données chez Ryanair, rappellent les risques opérationnels en période de ralentissement. Le débat se déplace vers la gestion de la dette et la planification de la retraite, signe que les ménages et les entreprises cherchent à renforcer leur solidité financière. La question de l'IA et de la gestion des talents reste un moteur de croissance potentielle malgré ces vents contraires."
+     "titre": "Entreprises et dynamiques sectorielles",
+     "texte": "Le secteur technologique, porté par les leaders de l'IA, reste scruté, notamment après des interrogations sur la gouvernance des grands noms du secteur. Parallèlement, des événements de cybersécurité touchent les entreprises de transport, rappelant les risques opérationnels permanents. Les résultats futurs et la capacité d'innovation seront cruciaux pour maintenir la confiance des investisseurs."
     }
    ],
    "scenarios": {
-    "haussier": "Si la baisse des taux se confirme durablement, le S&P 500 pourrait consolider ses gains d'hier et tester de nouveaux sommets.",
-    "baissier": "Un regain d'inquiétude sur l'inflation ou une escalade géopolitique pourrait annuler la hausse d'hier, poussant les investisseurs vers une vente massive."
+    "haussier": "Si la baisse des taux obligataires se confirme à l'ouverture, le marché pourrait poursuivre sa dynamique positive entamée hier.",
+    "baissier": "Un regain d'inquiétude sur l'inflation ou de mauvaises nouvelles macroéconomiques pourrait briser l'élan de la clôture précédente et raviver la volatilité."
    },
    "sentiment": {
     "haussier": 30,
     "neutre": 40,
     "baissier": 30,
-    "explication": "L'optimisme de la clôture est tempéré par des mises en garde d'analystes sur les risques structurels de croissance."
+    "explication": "Le sentiment est partagé entre le soulagement technique de la baisse des taux et l'anxiété fondamentale concernant la solidité de la croissance."
    },
    "calendrier": [],
    "ambiance": {
     "nom": "prudent",
-    "teinte": 35
+    "teinte": 30
    }
   },
   "calendrier": [],
   "ambiance": {
    "nom": "prudent",
-   "teinte": 35
+   "teinte": 30
   },
   "titres": [
    {
@@ -210,6 +210,11 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "French right-wing mayor to hold first major presidential campaign rally",
+    "lien": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "South Africa probing teen’s flight to Hong Kong without documents check",
     "lien": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss"
    },
@@ -242,11 +247,6 @@
     "source": "Al Jazeera",
     "titre": "Nearly 1,000 Santas take over London streets for charity ride",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
    },
    {
     "source": "OilPrice",
