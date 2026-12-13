@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-13",
-  "maj": "2026-12-13T06:00:33.085895+00:00",
+  "maj": "2026-12-13T06:31:52.137208+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Wall Street navigue entre résilience technologique et inquiétudes persistantes sur l'inflation",
-   "en_bref": "Le S&P 500 a terminé en hausse de 0,43 % hier, soutenu par une détente marquée de l'indice de la peur, le VIX. Alors que le marché s'apprête à ouvrir, les investisseurs restent attentifs aux signaux contradictoires de la Fed et à la volatilité énergétique.",
+   "titre": "Entre apaisement des marchés et incertitudes économiques persistantes",
+   "en_bref": "Le S&P 500 a clôturé en hausse de 0,43 % hier dans un climat marqué par une forte détente de l'indice de peur VIX. Alors que Wall Street s'apprête à ouvrir, les investisseurs naviguent entre un optimisme technique prudent et des craintes persistantes sur l'inflation et la géopolitique.",
    "analyse": [
     {
-     "titre": "Contexte macroéconomique incertain",
-     "texte": "L'économie mondiale fait face à des tensions géopolitiques majeures, illustrées par les récents conflits au Proche-Orient et en Europe. Ces événements pèsent sur le pouvoir d'achat des ménages américains et créent un climat d'incertitude sociale. Cette instabilité globale incite les investisseurs à privilégier la prudence malgré une apparente solidité boursière."
+     "titre": "Contexte global et volatilité",
+     "texte": "Le marché affiche une résilience surprenante malgré des signaux d'alerte sur la croissance et la situation sociale tendue. Si la baisse marquée du VIX suggère une accalmie, les analystes préviennent que cette sérénité pourrait être fragile face aux risques réels pesant sur les ménages. Cette divergence entre la hausse des indices et les préoccupations économiques crée une atmosphère de vigilance accrue."
     },
     {
-     "titre": "La Fed face au dilemme inflationniste",
-     "texte": "Des responsables de la Réserve fédérale, comme Goolsbee et Waller, expriment des inquiétudes persistantes sur la persistance de l'inflation. Ce discours laisse planer la menace de nouvelles hausses de taux, ce qui renchérit le coût de la dette. Les marchés surveillent ces déclarations, car tout durcissement monétaire pourrait freiner la dynamique de croissance actuelle."
+     "titre": "Taux directeurs et politique monétaire",
+     "texte": "Les déclarations des membres de la Fed, comme Goolsbee et Waller, soulignent une persistance de l'inflation, poussant certains à envisager des hausses de taux supplémentaires. Ce resserrement monétaire agit comme un frein pour l'économie, renchérissant le coût de la dette pour les particuliers. Les investisseurs surveillent étroitement cet équilibre délicat entre lutte contre la hausse des prix et risque de ralentissement économique."
     },
     {
-     "titre": "Volatilité des matières premières",
-     "texte": "Le pétrole WTI a enregistré une chute significative de 5,12 %, signalant un changement de dynamique dans le secteur de l'énergie. Cette baisse, liée à des ajustements de l'offre et des politiques d'électrification, impacte directement les coûts opérationnels des entreprises, notamment dans le transport aérien. Ce réajustement des prix énergétiques est un facteur clé pour stabiliser l'inflation globale à court terme."
+     "titre": "Pétrole et géopolitique",
+     "texte": "La chute spectaculaire du pétrole WTI de plus de 5 % apporte un soulagement temporaire, bien que les tensions géopolitiques mondiales restent vives. Des coûts de carburant élevés impactent durablement les secteurs comme l'aérien, tandis que les conflits en cours maintiennent une pression inflationniste structurelle. Cette volatilité énergétique reste un moteur clé de l'incertitude sur les marges bénéficiaires des entreprises."
     },
     {
-     "titre": "Entreprises et résilience technologique",
-     "texte": "Malgré les mises en garde des analystes sur un possible essoufflement de la croissance, le secteur technologique reste au centre de l'attention. Les performances individuelles de leaders, comme Jensen Huang (Nvidia), continuent d'influencer le sentiment des investisseurs sur l'IA. Le marché semble privilégier la solidité des fondamentaux technologiques pour contrer les craintes d'une correction plus large."
+     "titre": "Entreprises et dynamiques de marché",
+     "texte": "Les entreprises doivent faire face à des environnements opérationnels complexes, allant des risques de cyber-sécurité aux défis de gouvernance technologique. Malgré des alertes sur le marché haussier, les investisseurs continuent de favoriser des outils comme les ETF obligataires pour gérer leurs portefeuilles. La capacité des entreprises à maintenir leurs résultats malgré le poids des taux élevés déterminera la trajectoire future des indices."
     }
    ],
    "scenarios": {
-    "haussier": "Si le calme revient sur les taux longs, le S&P 500 pourrait consolider ses gains d'hier en s'appuyant sur la baisse du VIX.",
-    "baissier": "Un regain d'inquiétude sur les discours hawkish de la Fed pourrait effacer la performance de la veille et inciter à une vente massive."
+    "haussier": "Si la baisse du pétrole favorise une détente durable sur l'inflation, le S&P 500 pourrait consolider ses gains récents au-delà de la clôture d'hier.",
+    "baissier": "Un regain d'inquiétude sur les taux de la Fed pourrait annuler le calme de la veille, provoquant un retour de la volatilité en séance."
    },
    "sentiment": {
-    "haussier": 40,
-    "neutre": 30,
+    "haussier": 30,
+    "neutre": 40,
     "baissier": 30,
-    "explication": "Le ton général reste partagé entre une performance boursière solide et une grande méfiance face aux discours restrictifs de la Fed."
+    "explication": "Le ton est à une prudence lucide, reconnaissant la solidité des indices malgré des fondamentaux macroéconomiques et géopolitiques très préoccupants."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Vigilante",
-    "teinte": 30
+    "nom": "Vigilance",
+    "teinte": 35
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Vigilante",
-   "teinte": 30
+   "nom": "Vigilance",
+   "teinte": 35
   },
   "titres": [
    {
@@ -150,6 +150,11 @@
    },
    {
     "source": "BBC Business",
+    "titre": "Too few applying for £350 heating subsidy, says MP",
+    "lien": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
     "titre": "Free kids' Christmas events at 'challenging time'",
     "lien": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss"
    },
@@ -170,13 +175,8 @@
    },
    {
     "source": "BBC Monde",
-    "titre": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-    "lien": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "lien": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    "titre": "Volunteers give mattresses and food to those displaced by Serbian blast",
+    "lien": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
@@ -195,6 +195,16 @@
    },
    {
     "source": "BBC Monde",
+    "titre": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "lien": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Escaped tiger recaptured alive in India after a week on loose",
+    "lien": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
     "titre": "Belgium's prime minister resigns after failed budget negotiations",
     "lien": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
    },
@@ -204,9 +214,14 @@
     "lien": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "source": "BBC Monde",
-    "titre": "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "lien": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    "source": "Al Jazeera",
+    "titre": "Huckabee says Palestinians cause more violence than Israelis in the occupie",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "South Africa’s poorest pupils still learning under asbestos roofs",
+    "lien": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
@@ -239,16 +254,6 @@
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss"
    },
    {
-    "source": "Al Jazeera",
-    "titre": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-    "lien": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss"
-   },
-   {
     "source": "OilPrice",
     "titre": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
     "lien": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html"
@@ -272,11 +277,6 @@
     "source": "OilPrice",
     "titre": "The Harsh Economics Behind Venezuela’s Oil Comeback",
     "lien": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Will America's New Permitting Law Actually Lower Your Power Bill?",
-    "lien": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html"
    }
   ]
  },
