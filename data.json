@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-13",
-  "maj": "2026-12-13T05:24:59.251064+00:00",
+  "maj": "2026-12-13T05:40:13.250103+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -36,45 +36,45 @@
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 oscille entre soulagement sur les taux et craintes de ralentissement économique",
-   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,43 %, porté par une détente notable des taux obligataires et une baisse de la volatilité. Alors que Wall Street s'apprête à ouvrir, les investisseurs tentent de concilier ces conditions financières plus souples avec les inquiétudes grandissantes sur la croissance économique.",
+   "titre": "Entre craintes de récession et détente des taux, le S&P 500 navigue en eaux troubles",
+   "en_bref": "Le S&P 500 a terminé la séance précédente en hausse de 0,43 %, porté par une détente notable des taux obligataires et une baisse de l'indice VIX. À l'approche de l'ouverture, le marché reste suspendu entre optimisme sur les taux et inquiétudes persistantes sur la croissance économique.",
    "analyse": [
     {
-     "titre": "Contexte économique : le spectre du ralentissement",
-     "texte": "Le marché fait face à un 'growth scare', c'est-à-dire une crainte réelle de ralentissement de l'économie mondiale. Certains analystes appellent à la prudence face à ces incertitudes, malgré la capacité historique des investisseurs aguerris à ne pas paniquer lors des corrections. Cette prudence tempère l'euphorie boursière alors que les perspectives de croissance deviennent moins lisibles."
+     "titre": "Contexte macroéconomique et inquiétudes sur la croissance",
+     "texte": "Le marché est traversé par des signaux contradictoires, avec des analystes avertissant d'un risque de ralentissement économique majeur. Malgré cette nervosité, les investisseurs cherchent des outils comme les ETF obligataires pour mieux gérer la volatilité. La prudence reste de mise face à ces signes de fragilité globale."
     },
     {
-     "titre": "Politique monétaire : l'inflation et la Fed",
-     "texte": "La Réserve fédérale reste en position délicate, tiraillée entre des membres craignant une inflation persistante et d'autres plaidant pour des hausses de taux. La baisse des taux à 10 ans observée hier a soulagé le marché, mais le discours hawkish de la Fed limite l'optimisme. Si les taux restent élevés, le coût du crédit continuera de peser sur les ménages et les entreprises."
+     "titre": "La Fed face au dilemme de l'inflation",
+     "texte": "Les membres de la Réserve fédérale affichent des positions divergentes, certains s'inquiétant d'une inflation persistante quand d'autres plaident pour un maintien des taux élevés. Ce débat influence directement les taux souverains américains, dont la récente baisse soutient mécaniquement la valorisation des actions. Les investisseurs attendent des éclaircissements sur la trajectoire monétaire à venir."
     },
     {
-     "titre": "Géopolitique et énergie : la chute du brut",
-     "texte": "La chute marquée du pétrole WTI (-5,12 %) est un signal contradictoire, reflétant à la fois un possible ralentissement de la demande mondiale et des tensions géopolitiques complexes. Si cela réduit les coûts opérationnels pour certains secteurs comme l'aérien, cela souligne également des risques structurels persistants. Le marché surveille ces fluctuations comme un baromètre de la santé économique mondiale."
+     "titre": "Énergie et instabilité géopolitique",
+     "texte": "La chute marquée du pétrole WTI impacte les coûts opérationnels des entreprises, tout en reflétant une baisse de la demande mondiale. Parallèlement, les tensions géopolitiques mondiales renforcent l'incertitude pesant sur les chaînes d'approvisionnement. Ce cocktail alimente une volatilité qui oblige les marchés à rester en alerte constante."
     },
     {
      "titre": "Entreprises et dynamiques sectorielles",
-     "texte": "Le secteur technologique, porté par les leaders de l'IA, reste scruté, notamment après des interrogations sur la gouvernance des grands noms du secteur. Parallèlement, des événements de cybersécurité touchent les entreprises de transport, rappelant les risques opérationnels permanents. Les résultats futurs et la capacité d'innovation seront cruciaux pour maintenir la confiance des investisseurs."
+     "texte": "Le secteur technologique et industriel fait face à des défis variés, allant de cyberattaques sur les données des passagers à des interrogations sur les capacités de leadership. Les résultats des entreprises restent scrutés, les investisseurs cherchant à savoir si la productivité actuelle pourra compenser les pressions inflationnistes. La solidité des bilans est désormais le critère majeur de sélection boursière."
     }
    ],
    "scenarios": {
-    "haussier": "Si la baisse des taux obligataires se confirme à l'ouverture, le marché pourrait poursuivre sa dynamique positive entamée hier.",
-    "baissier": "Un regain d'inquiétude sur l'inflation ou de mauvaises nouvelles macroéconomiques pourrait briser l'élan de la clôture précédente et raviver la volatilité."
+    "haussier": "Si la baisse des taux se poursuit, le S&P 500 pourrait consolider ses gains de la veille et tester de nouveaux sommets.",
+    "baissier": "Un regain de peur concernant une récession imminente pourrait effacer la hausse d'hier et ramener l'indice vers des zones de support plus basses."
    },
    "sentiment": {
     "haussier": 30,
-    "neutre": 40,
-    "baissier": 30,
-    "explication": "Le sentiment est partagé entre le soulagement technique de la baisse des taux et l'anxiété fondamentale concernant la solidité de la croissance."
+    "neutre": 30,
+    "baissier": 40,
+    "explication": "Le ton général oscille entre un soulagement lié à la baisse des taux et une anxiété profonde concernant la santé économique mondiale."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "prudent",
+    "nom": "Alerte",
     "teinte": 30
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "prudent",
+   "nom": "Alerte",
    "teinte": 30
   },
   "titres": [
@@ -210,6 +210,11 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Protests in Italy call for Meloni’s resignation over high cost of living",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "French right-wing mayor to hold first major presidential campaign rally",
     "lien": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss"
    },
@@ -242,11 +247,6 @@
     "source": "Al Jazeera",
     "titre": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
     "lien": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Nearly 1,000 Santas take over London streets for charity ride",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss"
    },
    {
     "source": "OilPrice",
