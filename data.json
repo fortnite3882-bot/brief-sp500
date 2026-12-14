@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-14",
-  "maj": "2026-12-14T05:09:38.011093+00:00",
+  "maj": "2026-12-14T05:47:18.510249+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 77.2,
-    "var": -5.12
+    "valeur": 77.91,
+    "var": 1.43
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 hésite entre optimisme technologique et inquiétudes sur la croissance",
-   "en_bref": "Le S&P 500 a terminé en hausse de 0,43 % jeudi, soutenu par une détente sur les taux obligataires et une baisse marquée du VIX. Pour l'ouverture ce soir, les investisseurs restent attentifs à la solidité des bénéfices face à une politique monétaire restrictive.",
+   "titre": "Entre craintes de croissance et vigilance sur les taux, le S&P 500 teste sa résilience",
+   "en_bref": "Le S&P 500 a clôturé en hausse de 0,43 % à 7066,17 points lors de la dernière séance, témoignant d'un optimisme persistant malgré les doutes. Pour l'ouverture à venir, les investisseurs restent attentifs aux signaux macroéconomiques et aux risques liés à la politique monétaire restrictive.",
    "analyse": [
     {
-     "titre": "Contexte macroéconomique et croissance",
-     "texte": "Les investisseurs s'inquiètent d'un possible ralentissement économique dû à une politique monétaire rigide. Certains indicateurs montrent déjà un essoufflement de l'activité, provoquant une crainte de 'scare growth'. Cela pousse le marché à scruter la résilience réelle de l'économie américaine."
+     "titre": "Le contexte global : entre peur et résilience",
+     "texte": "Le marché oscille entre une confiance affichée par les indices et des avertissements sur une potentielle crise de croissance. Les investisseurs craignent qu'une politique trop restrictive ne finisse par étouffer l'économie réelle. Cette dualité maintient une certaine volatilité alors que le marché cherche à confirmer sa trajectoire actuelle."
     },
     {
-     "titre": "Taux directeurs et stratégie de la Fed",
-     "texte": "La Réserve fédérale a durci son discours sur l'inflation, envisageant potentiellement des hausses de taux pour contrer la hausse des prix. Cette approche restrictive vise à ralentir la demande pour freiner l'inflation. En conséquence, le marché obligataire réagit, influençant directement le coût du financement des entreprises."
+     "titre": "Politique monétaire : l'ombre de la Fed",
+     "texte": "La Réserve fédérale a durci son ton concernant l'inflation, suggérant une possible poursuite de la hausse des taux. Bien que les taux à 10 ans aient baissé de 0,45 %, cette menace pèse lourdement sur la confiance des investisseurs. La conséquence est un risque accru de ralentissement économique, forçant les acteurs à réévaluer leurs allocations d'actifs."
     },
     {
-     "titre": "Pétrole et géopolitique",
-     "texte": "La chute de 5,12 % du prix du pétrole WTI allège une pression inflationniste majeure, offrant un répit aux entreprises consommatrices d'énergie. Parallèlement, les tensions géopolitiques globales persistent, créant une incertitude latente sur les marchés mondiaux des matières premières. Ces facteurs combinés dictent la volatilité des coûts opérationnels pour de nombreux secteurs industriels."
+     "titre": "Énergie et instabilité mondiale",
+     "texte": "La hausse du pétrole WTI (+1,43 %) reflète les tensions géopolitiques mondiales et les pressions sur l'offre énergétique. Ces coûts énergétiques plus élevés pèsent sur la rentabilité des entreprises, notamment dans le secteur aérien, et alimentent les craintes inflationnistes. Cette instabilité crée une incertitude supplémentaire pesant sur les marges opérationnelles des entreprises."
     },
     {
-     "titre": "Performance des entreprises et IA",
-     "texte": "Le secteur technologique, notamment via Nvidia et Micron, reste le moteur de la croissance des bénéfices du S&P 500. Les investisseurs attendent avec impatience les résultats de Micron, qui pourrait surpasser Nvidia en termes de croissance des profits. La capacité de ces entreprises à maintenir leur dynamique malgré les contraintes économiques est le test majeur de la semaine."
+     "titre": "Entreprises et IA : le nouveau moteur",
+     "texte": "Le secteur technologique, et notamment les semi-conducteurs avec Micron et Nvidia, reste au cœur des attentions. Ces entreprises sont scrutées pour leur capacité à générer des profits croissants malgré l'incertitude économique liée aux modèles d'IA complexes. Leur performance sera le juge de paix pour maintenir le S&P 500 sur sa dynamique haussière."
     }
    ],
    "scenarios": {
-    "haussier": "Si la baisse des taux se confirme et que Micron rassure sur ses résultats, le S&P 500 pourrait consolider sa hausse entamée hier.",
-    "baissier": "Un regain d'inquiétude sur la croissance économique, couplé à une Fed trop intransigeante, pourrait faire replier les indices après la progression d'hier."
+    "haussier": "Si les résultats des entreprises technologiques dépassent les attentes, le marché pourrait poursuivre sa progression entamée hier.",
+    "baissier": "Une réévaluation des risques de croissance liée au discours de la Fed pourrait entraîner une correction sous les 7000 points."
    },
    "sentiment": {
-    "haussier": 45,
-    "neutre": 35,
-    "baissier": 20,
-    "explication": "Le ton est à une vigilance prudente, marquée par un optimisme technologique qui tempère les craintes macroéconomiques."
+    "haussier": 30,
+    "neutre": 40,
+    "baissier": 30,
+    "explication": "Le ton est à une vigilance prudente, partagée entre l'élan des entreprises et les craintes persistantes d'une politique monétaire restrictive."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Indécise",
-    "teinte": 45
+    "nom": "circonspect",
+    "teinte": 210
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Indécise",
-   "teinte": 45
+   "nom": "circonspect",
+   "teinte": 210
   },
   "titres": [
    {
@@ -125,6 +125,11 @@
    },
    {
     "source": "BBC Business",
+    "titre": "Anthropic boss says 'we don't know how' AI models work",
+    "lien": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
     "titre": "BP agrees $3.6bn deal to exit North Sea after 60 years",
     "lien": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
    },
@@ -145,23 +150,18 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Should India's bank customers be worried about their money?",
-    "lien": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
     "titre": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
     "lien": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "How to keep your parcels safe from thieves ahead of Christmas",
-    "lien": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+    "titre": "Should India's bank customers be worried about their money?",
+    "lien": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+    "titre": "How to keep your parcels safe from thieves ahead of Christmas",
+    "lien": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
@@ -205,6 +205,11 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Death tolls rises after earthquake hits northwest China",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss"
    },
@@ -237,11 +242,6 @@
     "source": "Al Jazeera",
     "titre": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
-    "lien": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss"
    },
    {
     "source": "OilPrice",
