@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-14",
-  "maj": "2026-12-14T04:39:49.805584+00:00",
+  "maj": "2026-12-14T05:09:38.011093+00:00",
   "seance": "2026-12-11",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 77.91,
-    "var": 1.43
+    "valeur": 77.2,
+    "var": -5.12
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,46 +36,46 @@
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 hésite entre optimisme technologique et craintes persistantes sur les taux",
-   "en_bref": "Après une clôture positive hier avec le S&P 500 à 7066 points, le marché se prépare à une séance marquée par la prudence. Les investisseurs surveillent étroitement le discours de la Fed face aux signes de ralentissement économique.",
+   "titre": "Le S&P 500 hésite entre optimisme technologique et inquiétudes sur la croissance",
+   "en_bref": "Le S&P 500 a terminé en hausse de 0,43 % jeudi, soutenu par une détente sur les taux obligataires et une baisse marquée du VIX. Pour l'ouverture ce soir, les investisseurs restent attentifs à la solidité des bénéfices face à une politique monétaire restrictive.",
    "analyse": [
     {
-     "titre": "Le dilemme de la croissance",
-     "texte": "Des signaux de ralentissement économique émergent, suscitant des craintes chez les investisseurs. Si la croissance faiblit trop rapidement, les bénéfices des entreprises pourraient être sous pression. Le marché évalue actuellement si ce ralentissement est une simple correction ou le prélude à une récession plus profonde."
+     "titre": "Contexte macroéconomique et croissance",
+     "texte": "Les investisseurs s'inquiètent d'un possible ralentissement économique dû à une politique monétaire rigide. Certains indicateurs montrent déjà un essoufflement de l'activité, provoquant une crainte de 'scare growth'. Cela pousse le marché à scruter la résilience réelle de l'économie américaine."
     },
     {
-     "titre": "La Fed sous surveillance",
-     "texte": "La politique monétaire est au centre des attentions, avec des interrogations sur un durcissement potentiel de la Fed face à l'inflation. Ce changement de ton pourrait augmenter le coût de l'emprunt pour les entreprises et les ménages. Conséquemment, les investisseurs craignent que des taux élevés ne finissent par étouffer la dynamique boursière actuelle."
+     "titre": "Taux directeurs et stratégie de la Fed",
+     "texte": "La Réserve fédérale a durci son discours sur l'inflation, envisageant potentiellement des hausses de taux pour contrer la hausse des prix. Cette approche restrictive vise à ralentir la demande pour freiner l'inflation. En conséquence, le marché obligataire réagit, influençant directement le coût du financement des entreprises."
     },
     {
-     "titre": "Énergie et instabilité mondiale",
-     "texte": "Les tensions géopolitiques et les fluctuations du prix du pétrole (WTI) continuent d'influencer les coûts opérationnels des entreprises, notamment dans le transport aérien. La dépendance persistante aux énergies fossiles et les conflits mondiaux créent un environnement incertain. Cela se traduit par une volatilité qui oblige les marchés à rester en alerte face à toute nouvelle rupture d'approvisionnement."
+     "titre": "Pétrole et géopolitique",
+     "texte": "La chute de 5,12 % du prix du pétrole WTI allège une pression inflationniste majeure, offrant un répit aux entreprises consommatrices d'énergie. Parallèlement, les tensions géopolitiques globales persistent, créant une incertitude latente sur les marchés mondiaux des matières premières. Ces facteurs combinés dictent la volatilité des coûts opérationnels pour de nombreux secteurs industriels."
     },
     {
-     "titre": "L'IA et les champions du profit",
-     "texte": "Le secteur technologique reste le moteur du S&P 500, avec des entreprises comme Micron défiant Nvidia pour le titre de champion de la croissance. Ces résultats sont scrutés car ils valident la puissance de l'investissement dans l'IA. Une performance solide ici pourrait compenser les craintes macroéconomiques et soutenir les indices."
+     "titre": "Performance des entreprises et IA",
+     "texte": "Le secteur technologique, notamment via Nvidia et Micron, reste le moteur de la croissance des bénéfices du S&P 500. Les investisseurs attendent avec impatience les résultats de Micron, qui pourrait surpasser Nvidia en termes de croissance des profits. La capacité de ces entreprises à maintenir leur dynamique malgré les contraintes économiques est le test majeur de la semaine."
     }
    ],
    "scenarios": {
-    "haussier": "Si les résultats des entreprises technologiques dépassent les attentes, le S&P 500 pourrait confirmer sa tendance haussière de clôture d'hier.",
-    "baissier": "Un regain de peur lié aux taux ou à la géopolitique pourrait inverser les gains de la veille et augmenter la nervosité du marché."
+    "haussier": "Si la baisse des taux se confirme et que Micron rassure sur ses résultats, le S&P 500 pourrait consolider sa hausse entamée hier.",
+    "baissier": "Un regain d'inquiétude sur la croissance économique, couplé à une Fed trop intransigeante, pourrait faire replier les indices après la progression d'hier."
    },
    "sentiment": {
-    "haussier": 40,
-    "neutre": 30,
-    "baissier": 30,
-    "explication": "Le ton est à la vigilance prudente, oscillant entre l'enthousiasme pour l'innovation technologique et l'inquiétude face aux politiques de la Fed."
+    "haussier": 45,
+    "neutre": 35,
+    "baissier": 20,
+    "explication": "Le ton est à une vigilance prudente, marquée par un optimisme technologique qui tempère les craintes macroéconomiques."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Vigilance",
-    "teinte": 30
+    "nom": "Indécise",
+    "teinte": 45
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Vigilance",
-   "teinte": 30
+   "nom": "Indécise",
+   "teinte": 45
   },
   "titres": [
    {
