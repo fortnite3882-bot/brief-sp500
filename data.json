@@ -1,5 +1,286 @@
 {
  "aujourdhui": {
+  "date": "2026-12-14",
+  "maj": "2026-12-14T04:26:19.275542+00:00",
+  "seance": "2026-12-11",
+  "cours": [
+   {
+    "nom": "S&P 500",
+    "valeur": 7066.17,
+    "var": 0.43
+   },
+   {
+    "nom": "Nasdaq",
+    "valeur": 23587.96,
+    "var": 0.98
+   },
+   {
+    "nom": "Dow Jones",
+    "valeur": 48993.88,
+    "var": 0.05
+   },
+   {
+    "nom": "Pétrole WTI",
+    "valeur": 77.86,
+    "var": 1.37
+   },
+   {
+    "nom": "Taux US 10 ans",
+    "valeur": 4.88,
+    "var": -0.45
+   },
+   {
+    "nom": "VIX (peur)",
+    "valeur": 23.25,
+    "var": -15.05
+   }
+  ],
+  "resume": {
+   "titre": "Entre optimisme boursier et craintes économiques : le S&P 500 face à ses défis",
+   "en_bref": "Le S&P 500 a clôturé en hausse de 0,43 % à 7066,17 points lors de la dernière séance, porté par une détente sur les taux. Avant l'ouverture, le marché surveille de près les signaux de ralentissement économique et les pressions inflationnistes.",
+   "analyse": [
+    {
+     "titre": "Le contexte global : entre croissance et craintes",
+     "texte": "Les investisseurs naviguent entre une dynamique de marché haussière et des inquiétudes croissantes sur la solidité de la croissance. Des analystes préviennent qu'il ne faut pas paniquer, mais les craintes d'un essoufflement économique limitent l'enthousiasme. Cette dualité maintient une certaine nervosité malgré des indices boursiers orientés positivement."
+    },
+    {
+     "titre": "Taux et Fed : le pivot de la surveillance",
+     "texte": "Les taux US à 10 ans ont reculé de 0,45 %, offrant un répit bienvenu au marché. Cependant, la Réserve fédérale durcit son discours sur l'inflation, menaçant de maintenir des taux élevés pour freiner l'économie. Cette politique restrictive est perçue comme un risque majeur pouvant étouffer la croissance future."
+    },
+    {
+     "titre": "Pétrole et géopolitique",
+     "texte": "Le prix du pétrole WTI a progressé de 1,37 %, reflétant les tensions persistantes sur l'offre et les enjeux énergétiques mondiaux. Les conflits géopolitiques, de l'Europe au Moyen-Orient, renforcent cette instabilité des prix. Cela pèse sur les coûts de transport et d'énergie, impactant les marges des entreprises."
+    },
+    {
+     "titre": "Entreprises et IA : les nouveaux leaders",
+     "texte": "Le secteur technologique reste le moteur du S&P 500, avec une concurrence accrue dans le domaine de l'IA. Micron émerge comme un potentiel leader de croissance, défiant même Nvidia dans les résultats. Ces performances individuelles sont cruciales pour soutenir le moral des investisseurs dans un environnement incertain."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Si la détente des taux se poursuit, le S&P 500 pourrait consolider ses gains récents au-dessus de 7066 points. Une résilience des bénéfices des entreprises technologiques soutiendrait cette dynamique.",
+    "baissier": "Un regain d'inquiétude sur la politique de la Fed ou une hausse marquée du pétrole pourrait entraîner des prises de bénéfices. Le marché pourrait alors corriger rapidement en réaction aux craintes de récession."
+   },
+   "sentiment": {
+    "haussier": 40,
+    "neutre": 30,
+    "baissier": 30,
+    "explication": "Le ton est à une vigilance prudente, mélangeant un optimisme lié aux cours actuels et une inquiétude réelle concernant la politique monétaire."
+   },
+   "calendrier": [],
+   "ambiance": {
+    "nom": "Alerte",
+    "teinte": 20
+   }
+  },
+  "calendrier": [],
+  "ambiance": {
+   "nom": "Alerte",
+   "teinte": 20
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "lien": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "lien": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+    "lien": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+    "lien": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "lien": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    "lien": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+    "lien": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+    "lien": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+    "lien": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "lien": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "lien": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+    "lien": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Palace warning over Andrew bankers' North Korea links",
+    "lien": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Should India's bank customers be worried about their money?",
+    "lien": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+    "lien": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "How to keep your parcels safe from thieves ahead of Christmas",
+    "lien": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+    "lien": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Burnham will call out Putin if he joins G20 via video",
+    "lien": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+    "lien": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "lien": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "lien": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "lien": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "lien": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Journey drummer Deen Castronovo dies aged 62",
+    "lien": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "lien": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+    "lien": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Earthquake in northwest China kills at least 39",
+    "lien": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "New dawn for Italian football after under-17 World Cup win",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Forty Indian coal miners feared trapped after mine explosion",
+    "lien": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Israeli teens confronted after spitting at Armenian monastery",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+    "lien": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
+    "lien": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+    "lien": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
+    "lien": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+    "lien": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "China and Europe Lead a Global Push for Electrification",
+    "lien": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "64% of Britons Say New Data Centers Would Hurt the Environment",
+    "lien": "https://oilprice.com/Energy/Energy-General/64-of-Britons-Say-New-Data-Centers-Would-Hurt-the-Environment.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-13",
   "maj": "2026-12-13T06:31:52.137208+00:00",
   "seance": "2026-12-11",
@@ -277,287 +558,6 @@
     "source": "OilPrice",
     "titre": "The Harsh Economics Behind Venezuela’s Oil Comeback",
     "lien": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-12",
-  "maj": "2026-12-12T08:18:17.478889+00:00",
-  "seance": "2026-12-11",
-  "cours": [
-   {
-    "nom": "S&P 500",
-    "valeur": 7066.17,
-    "var": 0.43
-   },
-   {
-    "nom": "Nasdaq",
-    "valeur": 23587.96,
-    "var": 0.98
-   },
-   {
-    "nom": "Dow Jones",
-    "valeur": 48993.88,
-    "var": 0.05
-   },
-   {
-    "nom": "Pétrole WTI",
-    "valeur": 77.2,
-    "var": -5.12
-   },
-   {
-    "nom": "Taux US 10 ans",
-    "valeur": 4.88,
-    "var": -0.45
-   },
-   {
-    "nom": "VIX (peur)",
-    "valeur": 23.25,
-    "var": -15.05
-   }
-  ],
-  "resume": {
-   "titre": "Wall Street reprend son souffle : entre optimisme technologique et apaisement géopolitique",
-   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,43 % dans un climat d'apaisement marqué par une chute du VIX. À l'ouverture, les investisseurs surveillent la détente sur les prix du pétrole et les signaux mitigés de la Réserve fédérale.",
-   "analyse": [
-    {
-     "titre": "Stabilité institutionnelle et contexte global",
-     "texte": "Le Congrès américain a adopté une loi évitant le « shutdown », éliminant un risque immédiat de paralysie budgétaire qui aurait pesé sur les marchés. Parallèlement, des signaux de cessez-le-feu en Ukraine offrent une lueur d'espoir pour la stabilité internationale. Cette levée des incertitudes politiques renforce la confiance des investisseurs, favorisant une hausse modérée des indices boursiers."
-    },
-    {
-     "titre": "La Fed face à l'inflation persistante",
-     "texte": "Des responsables de la Fed, comme Austan Goolsbee et Christopher Waller, expriment des inquiétudes sur la persistance de l'inflation, évoquant même de possibles hausses de taux. Ce discours ferme limite l'euphorie, bien que le recul récent des taux à 10 ans suggère que le marché anticipe une gestion prudente. La contradiction entre ces annonces et les cours actuels crée une zone d'incertitude sur la trajectoire monétaire."
-    },
-    {
-     "titre": "Pétrole et géopolitique",
-     "texte": "Le prix du pétrole WTI a chuté de plus de 5 %, touchant ses plus bas niveaux depuis août, sous l'effet de l'espoir d'une paix entre les États-Unis et l'Iran. Cette baisse réduit mécaniquement les pressions inflationnistes sur les coûts de transport et de production. Pour les investisseurs, cette détente est un signal positif qui pourrait soutenir les marges des entreprises à court terme."
-    },
-    {
-     "titre": "Le moteur de l'IA et les entreprises",
-     "texte": "Nvidia reste au cœur de l'attention avec des ajustements logistiques sur ses puces, tandis que les modèles d'IA américains consolident leur domination mondiale. Cependant, des incidents de cybersécurité, comme chez Principal Financial, rappellent la vulnérabilité numérique des grandes structures. Le marché privilégie les entreprises capables de démontrer une supériorité technologique réelle face aux défis opérationnels croissants."
-    }
-   ],
-   "scenarios": {
-    "haussier": "La détente sur le pétrole et l'absence de shutdown pourraient pousser le S&P 500 à tester de nouveaux sommets si les taux restent calmes.",
-    "baissier": "Un discours plus agressif des membres de la Fed pourrait provoquer une correction rapide, effaçant le gain de 0,43 % de la veille."
-   },
-   "sentiment": {
-    "haussier": 55,
-    "neutre": 30,
-    "baissier": 15,
-    "explication": "Le ton est globalement optimiste grâce à la baisse du pétrole et de la volatilité, malgré une vigilance persistante sur la politique monétaire."
-   },
-   "calendrier": [],
-   "ambiance": {
-    "nom": "Sereine",
-    "teinte": 120
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Sereine",
-   "teinte": 120
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-    "lien": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-    "lien": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "lien": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-    "lien": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "lien": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-    "lien": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-    "lien": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-    "lien": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-    "lien": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-    "lien": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-    "lien": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "lien": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "lien": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "UK economy stalls in October but overall growth robust",
-    "lien": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "lien": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "From Christmas parties to leaving dos: Should you always go to work socials?",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Why packaging is becoming collectable",
-    "lien": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "lien": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "lien": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "lien": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-    "lien": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "lien": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Senate passes funding bill to avert US government shutdown",
-    "lien": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "lien": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "lien": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "lien": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-    "lien": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US Senate passes bill to avert government shutdown, sending it to Trump",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Hezbollah supporters close Beirut roads overnight before planned march",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-    "lien": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Real-life ‘Up’ house lifts off in California with 600+ balloons",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "ECOWAS must reclaim authority in West Africa",
-    "lien": "https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Huge blasts at Serbian explosives factory force evacuation of residents",
-    "lien": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Muslims are (allegedly) cancelling Christmas again",
-    "lien": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "The Harsh Economics Behind Venezuela’s Oil Comeback",
-    "lien": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Will America's New Permitting Law Actually Lower Your Power Bill?",
-    "lien": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "U.S. Oil Drilling Inches Up Just as Prices Crash",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Inside the New Law Designed to Unlock America’s Energy Potential",
-    "lien": "https://oilprice.com/Energy/Energy-General/Inside-the-New-Law-Designed-to-Unlock-Americas-Energy-Potential.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "U.S. Oil Rig Count Inches Up Just as Prices Crash",
-    "lien": "https://oilprice.com/Energy/Energy-General/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html"
    }
   ]
  }
