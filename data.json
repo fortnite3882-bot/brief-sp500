@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-15",
-  "maj": "2026-12-15T12:06:57.563616+00:00",
+  "maj": "2026-12-15T12:52:08.703382+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.93,
-    "var": -0.61
+    "valeur": 77.19,
+    "var": -0.27
    },
    {
     "nom": "Taux US 10 ans",
@@ -31,53 +31,53 @@
    },
    {
     "nom": "VIX (peur)",
-    "valeur": 24.03,
-    "var": 1.22
+    "valeur": 23.52,
+    "var": -0.93
    }
   ],
   "resume": {
-   "titre": "Wall Street sous pression : entre incertitudes monétaires et craintes sur l'IA",
-   "en_bref": "Le S&P 500 a clôturé en baisse de 1,37 % hier, reflétant une nervosité accrue des investisseurs face aux perspectives économiques. L'ouverture de ce soir reste incertaine, les marchés cherchant à digérer les derniers indicateurs d'inflation avant le début de la séance.",
+   "titre": "Le S&P 500 sous pression alors que le marché redoute une récession imminente",
+   "en_bref": "Après une clôture en baisse de 1,37 % hier, le S&P 500 aborde la séance d'aujourd'hui dans un climat de nervosité croissante. Les investisseurs surveillent désormais de près les données sur l'inflation et les signes de ralentissement économique global.",
    "analyse": [
     {
-     "titre": "Contexte global et géopolitique",
-     "texte": "Les tensions au Moyen-Orient menacent la sécurité des routes maritimes pétrolières, malgré des prix en baisse. Parallèlement, les sommets du G20 et les nouvelles signatures d'accords commerciaux avec le Vietnam et l'Inde influencent les flux économiques mondiaux. Ces incertitudes ajoutent une prime de risque que les marchés peinent à ignorer."
+     "titre": "Contexte macroéconomique incertain",
+     "texte": "Les marchés font face à des signaux contradictoires, entre une économie chinoise atone et des craintes de récession aux États-Unis. Cette morosité globale pousse les analystes à la prudence, certains évoquant un point de rupture imminent pour le S&P 500. La perspective d'une croissance mondiale ralentie pèse sur le moral des investisseurs."
     },
     {
-     "titre": "Taux et politique monétaire",
-     "texte": "Les déclarations du président de la Fed de Saint-Louis, Musalem, évoquant de nouvelles hausses de taux, pèsent sur le moral des investisseurs. Cette posture restrictive, couplée aux révisions à la baisse des cibles de fin d'année, renforce la prudence globale. Les indices surveillent désormais les chiffres du PPI pour jauger la pression inflationniste réelle."
+     "titre": "Tensions sur les taux et inflation",
+     "texte": "Le président de la Fed de Saint-Louis évoque de nouvelles hausses de taux pour maîtriser l'inflation, ce qui renchérit le coût du capital. Des taux élevés pénalisent mécaniquement les actions en rendant les placements sans risque plus attractifs. La publication du PPI (indice des prix à la production) sera scrutée pour anticiper la trajectoire monétaire."
     },
     {
-     "titre": "Pétrole et énergie",
-     "texte": "Le pétrole recule malgré les attaques contre les navires gaziers au Qatar et les risques persistants dans le golfe Persique. Le marché privilégie actuellement la peur d'une offre excédentaire plutôt que les risques géopolitiques immédiats. Cette dynamique montre une divergence entre l'offre physique sous tension et la demande globale perçue comme affaiblie par le ralentissement chinois."
+     "titre": "Pétrole et géopolitique",
+     "texte": "Malgré les tensions au Moyen-Orient et les menaces sur le transport maritime, les cours du pétrole glissent par crainte d'un excès d'offre mondiale. Ce repli reflète une inquiétude majeure sur la demande future plutôt qu'une résolution des conflits géopolitiques. Les investisseurs craignent que cette instabilité ne freine durablement la production industrielle."
     },
     {
-     "titre": "Entreprises et enjeux technologiques",
-     "texte": "Le secteur technologique est sous surveillance après des avertissements sur un possible plafonnement des dépenses d'infrastructure liées à l'IA. Si certains résultats comme ceux d'Oracle apportent un soutien ponctuel, le sentiment général est marqué par une méfiance croissante. Les investisseurs réévaluent désormais la rentabilité à long terme des investissements massifs dans l'intelligence artificielle."
+     "titre": "Entreprises et plafond de l'IA",
+     "texte": "L'optimisme autour de l'IA est tempéré par des avertissements sur les plafonds de dépenses d'infrastructure et les difficultés de financement des géants du secteur. Des entreprises comme Pfizer et Nvidia ajustent leurs stratégies, illustrant les défis de rentabilité après des investissements massifs. Ces résultats contrastés alimentent les débats sur la pérennité du rallye boursier technologique."
     }
    ],
    "scenarios": {
-    "haussier": "Si les chiffres du PPI montrent une décrue de l'inflation, les marchés pourraient effacer une partie des pertes de la clôture d'hier.",
-    "baissier": "Une lecture de l'inflation supérieure aux attentes prolongerait la dynamique négative de la clôture précédente, accentuant la volatilité sur le VIX."
+    "haussier": "Une surprise positive sur le PPI pourrait rassurer les investisseurs, permettant au S&P 500 de rebondir après la chute d'hier.",
+    "baissier": "Si les données économiques confirment une récession ou si les craintes sur les taux persistent, le marché pourrait enfoncer son seuil critique."
    },
    "sentiment": {
     "haussier": 20,
     "neutre": 30,
     "baissier": 50,
-    "explication": "Les titres reflètent une inquiétude généralisée nourrie par des prévisions de taux plus élevés et une croissance technologique qui montre des signes de fatigue."
+    "explication": "Le ton est nettement prudent, dominé par la peur d'une récession et le scepticisme des analystes face aux valorisations actuelles."
    },
    "calendrier": [
     {
-     "fr": "Core PPI (Inflation producteurs)",
-     "pourquoi": "Indicateur clé pour anticiper les futures décisions de la Fed sur les taux."
+     "fr": "PPI Cœur (mensuel)",
+     "pourquoi": "Mesure l'inflation industrielle hors énergie et alimentation pour anticiper les pressions sur les prix."
     },
     {
-     "fr": "PPI (Indice des prix à la production)",
-     "pourquoi": "Mesure l'évolution des coûts de production, cruciale pour évaluer la pression inflationniste globale."
+     "fr": "PPI (mensuel)",
+     "pourquoi": "Indicateur clé des coûts de production influençant les marges des entreprises et la politique Fed."
     }
    ],
    "ambiance": {
-    "nom": "Tendu",
+    "nom": "Apathie",
     "teinte": 30
    }
   },
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "0.2%",
     "precedent": "0.3%",
-    "fr": "Core PPI (Inflation producteurs)",
-    "pourquoi": "Indicateur clé pour anticiper les futures décisions de la Fed sur les taux."
+    "fr": "PPI Cœur (mensuel)",
+    "pourquoi": "Mesure l'inflation industrielle hors énergie et alimentation pour anticiper les pressions sur les prix."
    },
    {
     "t": "2026-12-15T13:30:00+00:00",
@@ -97,12 +97,12 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.3%",
-    "fr": "PPI (Indice des prix à la production)",
-    "pourquoi": "Mesure l'évolution des coûts de production, cruciale pour évaluer la pression inflationniste globale."
+    "fr": "PPI (mensuel)",
+    "pourquoi": "Indicateur clé des coûts de production influençant les marges des entreprises et la politique Fed."
    }
   ],
   "ambiance": {
-   "nom": "Tendu",
+   "nom": "Apathie",
    "teinte": 30
   },
   "titres": [
@@ -133,6 +133,26 @@
    },
    {
     "source": "MarketWatch",
+    "titre": "Stocks are in correction. A recession signal is close.",
+    "lien": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+    "lien": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+    "lien": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+    "lien": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
     "titre": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
     "lien": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories"
    },
@@ -147,29 +167,14 @@
     "lien": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
    },
    {
-    "source": "MarketWatch",
-    "titre": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-    "lien": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-    "lien": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Why Oracle’s earnings beat could bring good news for the AI trade",
-    "lien": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-    "lien": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories"
-   },
-   {
     "source": "BBC Business",
     "titre": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
     "lien": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Sainsbury's latest business to be hit by data breach",
+    "lien": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
@@ -178,7 +183,7 @@
    },
    {
     "source": "BBC Business",
-    "titre": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+    "titre": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
     "lien": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss"
    },
    {
@@ -188,23 +193,18 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Billionaire Warren Buffett leaves millions for longtime employees",
-    "lien": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
     "titre": "Will the Nvidia scandal help rival chip makers?",
     "lien": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "First major redesign of euro banknotes revealed",
-    "lien": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+    "titre": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "lien": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "US signs trade deals with Vietnam and India at G20",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    "titre": "First major redesign of euro banknotes revealed",
+    "lien": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
@@ -218,11 +218,6 @@
    },
    {
     "source": "BBC Monde",
-    "titre": "US signs trade deals with Vietnam and India at G20",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
     "titre": "Hope and anguish as Indian miners remain trapped since Sunday",
     "lien": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
    },
@@ -230,6 +225,11 @@
     "source": "BBC Monde",
     "titre": "Venezuela pardons more than 1,000 people detained over political protests",
     "lien": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Top court asks for Air India crash report to be submitted confidentially",
+    "lien": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
@@ -248,6 +248,31 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Tunisia’s court upholds life sentence for Rached Ghannouchi",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Photographer tells stories of children’s realities in Gaza",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Is the EU able to survive Europe’s rising far-right tide?",
+    "lien": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
     "lien": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss"
    },
@@ -262,29 +287,9 @@
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss"
    },
    {
-    "source": "Al Jazeera",
-    "titre": "India to buy $500bn of US goods under trade deal: How did they get here?",
-    "lien": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Palestine Action barrister appeals UK contempt of court charges",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss"
+    "source": "OilPrice",
+    "titre": "China Builds Oil Stocks Again as Refining Rates Slide",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html"
    },
    {
     "source": "OilPrice",
@@ -300,11 +305,6 @@
     "source": "OilPrice",
     "titre": "China’s Coal Output Hits Six-Month High as Winter Demand Surges",
     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Coal-Output-Hits-Six-Month-High-as-Winter-Demand-Surges.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "QatarEnergy Signals LNG Supply Recovery in 2027",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signals-LNG-Supply-Recovery-in-2027.html"
    }
   ]
  },
