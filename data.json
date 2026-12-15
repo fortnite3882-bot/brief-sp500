@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-15",
-  "maj": "2026-12-15T11:33:34.239191+00:00",
+  "maj": "2026-12-15T12:06:57.563616+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.97,
-    "var": -0.56
+    "valeur": 76.93,
+    "var": -0.61
    },
    {
     "nom": "Taux US 10 ans",
@@ -31,53 +31,53 @@
    },
    {
     "nom": "VIX (peur)",
-    "valeur": 24.12,
-    "var": 1.6
+    "valeur": 24.03,
+    "var": 1.22
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 sous pression : entre craintes inflationnistes et incertitudes stratégiques",
-   "en_bref": "Le S&P 500 a terminé la séance d'hier en repli de 1,37 % à 6984,58 points, reflétant une nervosité croissante des investisseurs. La séance qui s'ouvre ce jour devra digérer les chiffres de l'inflation à la production alors que les craintes sur la trajectoire des taux persistent.",
+   "titre": "Wall Street sous pression : entre incertitudes monétaires et craintes sur l'IA",
+   "en_bref": "Le S&P 500 a clôturé en baisse de 1,37 % hier, reflétant une nervosité accrue des investisseurs face aux perspectives économiques. L'ouverture de ce soir reste incertaine, les marchés cherchant à digérer les derniers indicateurs d'inflation avant le début de la séance.",
    "analyse": [
     {
-     "titre": "Contexte global et incertitudes géopolitiques",
-     "texte": "Les tensions internationales, notamment entre les États-Unis et la Chine, ainsi que les risques persistants sur les routes maritimes du Golfe pèsent sur le moral des marchés. Ces facteurs créent une instabilité qui encourage les investisseurs à privilégier la prudence. Le regain de peur, illustré par la hausse de l'indice VIX, montre une volonté de protection face à ces aléas."
+     "titre": "Contexte global et géopolitique",
+     "texte": "Les tensions au Moyen-Orient menacent la sécurité des routes maritimes pétrolières, malgré des prix en baisse. Parallèlement, les sommets du G20 et les nouvelles signatures d'accords commerciaux avec le Vietnam et l'Inde influencent les flux économiques mondiaux. Ces incertitudes ajoutent une prime de risque que les marchés peinent à ignorer."
     },
     {
-     "titre": "Taux directeurs et politique de la Fed",
-     "texte": "Les déclarations du président de la Fed de Saint-Louis, évoquant de possibles hausses de taux supplémentaires, ont refroidi l'optimisme des investisseurs. Cette perspective de resserrement monétaire pour contrer l'inflation augmente le coût de financement des entreprises. Par conséquent, les analystes commencent à réviser à la baisse leurs objectifs de cours pour 2027."
+     "titre": "Taux et politique monétaire",
+     "texte": "Les déclarations du président de la Fed de Saint-Louis, Musalem, évoquant de nouvelles hausses de taux, pèsent sur le moral des investisseurs. Cette posture restrictive, couplée aux révisions à la baisse des cibles de fin d'année, renforce la prudence globale. Les indices surveillent désormais les chiffres du PPI pour jauger la pression inflationniste réelle."
     },
     {
-     "titre": "Pétrole et dynamiques énergétiques",
-     "texte": "Malgré les tensions géopolitiques, les cours du pétrole reculent, les traders anticipant un excédent d'offre mondiale. Cette dynamique reflète une demande chinoise jugée décevante, ce qui tempère les craintes sur les coûts énergétiques. Cette baisse du brut pourrait offrir un répit inflationniste, bien que le marché reste focalisé sur la fragilité de la croissance mondiale."
+     "titre": "Pétrole et énergie",
+     "texte": "Le pétrole recule malgré les attaques contre les navires gaziers au Qatar et les risques persistants dans le golfe Persique. Le marché privilégie actuellement la peur d'une offre excédentaire plutôt que les risques géopolitiques immédiats. Cette dynamique montre une divergence entre l'offre physique sous tension et la demande globale perçue comme affaiblie par le ralentissement chinois."
     },
     {
-     "titre": "Entreprises et maturité de l'IA",
-     "texte": "Le secteur technologique est scruté alors que des experts alertent sur un possible plafond des dépenses liées aux infrastructures d'IA. Toutefois, les bons résultats d'Oracle montrent que la demande reste sélective et robuste. L'équilibre du marché dépendra de la capacité des entreprises technologiques à transformer ces investissements en profits réels."
+     "titre": "Entreprises et enjeux technologiques",
+     "texte": "Le secteur technologique est sous surveillance après des avertissements sur un possible plafonnement des dépenses d'infrastructure liées à l'IA. Si certains résultats comme ceux d'Oracle apportent un soutien ponctuel, le sentiment général est marqué par une méfiance croissante. Les investisseurs réévaluent désormais la rentabilité à long terme des investissements massifs dans l'intelligence artificielle."
     }
    ],
    "scenarios": {
-    "haussier": "Si les données sur l'inflation à la production sont inférieures aux attentes, le marché pourrait rebondir en espérant une pause de la Fed.",
-    "baissier": "Une persistance des pressions inflationnistes, couplée à des tensions géopolitiques accrues, pourrait enfoncer le S&P 500 sous le seuil technique des 6900 points."
+    "haussier": "Si les chiffres du PPI montrent une décrue de l'inflation, les marchés pourraient effacer une partie des pertes de la clôture d'hier.",
+    "baissier": "Une lecture de l'inflation supérieure aux attentes prolongerait la dynamique négative de la clôture précédente, accentuant la volatilité sur le VIX."
    },
    "sentiment": {
     "haussier": 20,
     "neutre": 30,
     "baissier": 50,
-    "explication": "Le sentiment est majoritairement prudent, dominé par la peur d'un durcissement monétaire et de déceptions sur la croissance économique."
+    "explication": "Les titres reflètent une inquiétude généralisée nourrie par des prévisions de taux plus élevés et une croissance technologique qui montre des signes de fatigue."
    },
    "calendrier": [
     {
-     "fr": "Indice des prix à la production (Core PPI)",
-     "pourquoi": "Mesure l'inflation hors énergie et alimentation pour anticiper les pressions sur les prix finaux."
+     "fr": "Core PPI (Inflation producteurs)",
+     "pourquoi": "Indicateur clé pour anticiper les futures décisions de la Fed sur les taux."
     },
     {
-     "fr": "Indice des prix à la production (PPI)",
-     "pourquoi": "Indicateur clé pour évaluer l'inflation globale au niveau des producteurs avant impact consommateur."
+     "fr": "PPI (Indice des prix à la production)",
+     "pourquoi": "Mesure l'évolution des coûts de production, cruciale pour évaluer la pression inflationniste globale."
     }
    ],
    "ambiance": {
-    "nom": "Apathique",
+    "nom": "Tendu",
     "teinte": 30
    }
   },
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "0.2%",
     "precedent": "0.3%",
-    "fr": "Indice des prix à la production (Core PPI)",
-    "pourquoi": "Mesure l'inflation hors énergie et alimentation pour anticiper les pressions sur les prix finaux."
+    "fr": "Core PPI (Inflation producteurs)",
+    "pourquoi": "Indicateur clé pour anticiper les futures décisions de la Fed sur les taux."
    },
    {
     "t": "2026-12-15T13:30:00+00:00",
@@ -97,12 +97,12 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.3%",
-    "fr": "Indice des prix à la production (PPI)",
-    "pourquoi": "Indicateur clé pour évaluer l'inflation globale au niveau des producteurs avant impact consommateur."
+    "fr": "PPI (Indice des prix à la production)",
+    "pourquoi": "Mesure l'évolution des coûts de production, cruciale pour évaluer la pression inflationniste globale."
    }
   ],
   "ambiance": {
-   "nom": "Apathique",
+   "nom": "Tendu",
    "teinte": 30
   },
   "titres": [
@@ -125,6 +125,16 @@
     "source": "CNBC",
     "titre": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
     "lien": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+    "lien": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+    "lien": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories"
    },
    {
     "source": "MarketWatch",
@@ -155,16 +165,6 @@
     "source": "MarketWatch",
     "titre": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
     "lien": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-    "lien": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-    "lien": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
    },
    {
     "source": "BBC Business",
@@ -248,6 +248,21 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Aden: Between the Houthi threat and political disputes",
+    "lien": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "India to buy $500bn of US goods under trade deal: How did they get here?",
     "lien": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss"
    },
@@ -270,21 +285,6 @@
     "source": "Al Jazeera",
     "titre": "Palestine Action barrister appeals UK contempt of court charges",
     "lien": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
-    "lien": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
-    "lien": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
-    "lien": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss"
    },
    {
     "source": "OilPrice",
