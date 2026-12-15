@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-15",
-  "maj": "2026-12-15T10:51:37.671692+00:00",
+  "maj": "2026-12-15T11:00:23.123072+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.55,
-    "var": -1.1
+    "valeur": 76.61,
+    "var": -1.02
    },
    {
     "nom": "Taux US 10 ans",
@@ -31,53 +31,53 @@
    },
    {
     "nom": "VIX (peur)",
-    "valeur": 23.96,
-    "var": 0.93
+    "valeur": 24.13,
+    "var": 1.64
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 sous pression : entre craintes inflationnistes et incertitudes géopolitiques",
-   "en_bref": "Après une clôture en baisse hier à 6984,58 points, le marché aborde l'ouverture de ce jour dans un climat de prudence accrue. Les investisseurs attendent désormais les indicateurs d'inflation américains pour ajuster leurs anticipations sur la politique monétaire.",
+   "titre": "Le S&P 500 sous pression : entre incertitudes sur les taux et refroidissement de l'engouement pour l'IA",
+   "en_bref": "Après une clôture en baisse de 1,37 % hier, le S&P 500 aborde la séance d'ouverture sous le signe de la prudence. Les investisseurs digèrent des perspectives économiques mitigées et la perspective de hausses de taux persistantes.",
    "analyse": [
     {
-     "titre": "Contexte global et inquiétudes internationales",
-     "texte": "La faiblesse persistante de l'économie chinoise et les tensions géopolitiques, notamment au Moyen-Orient et au G20, pèsent sur le sentiment des investisseurs. L'incertitude entourant les relations commerciales entre les États-Unis et la Chine crée un climat de méfiance. Ces vents contraires internationaux tendent à limiter l'appétit pour le risque sur les marchés actions."
+     "titre": "Contexte économique global et géopolitique",
+     "texte": "Les marchés sont sous tension en raison de la faiblesse persistante de l'économie chinoise et des risques d'instabilité au Moyen-Orient affectant le transport maritime. Ces éléments créent un climat d'incertitude qui incite les investisseurs à privilégier la prudence. Cette nervosité se traduit par une hausse de l'indice de volatilité VIX, signalant une crainte accrue des acteurs du marché face aux développements mondiaux."
     },
     {
-     "titre": "Taux directeurs et politique de la Fed",
-     "texte": "Les déclarations de responsables de la Fed suggérant de futures hausses de taux pour contrer l'inflation maintiennent les rendements obligataires sous surveillance. Cette perspective de resserrement monétaire prolongé rend les investisseurs plus nerveux, comme en témoigne la hausse de l'indice VIX. Une politique plus restrictive renchérit le coût du crédit, ce qui pénalise mécaniquement les valorisations boursières."
+     "titre": "La Fed et la politique monétaire",
+     "texte": "Les déclarations du président de la Fed de Saint-Louis, Alberto Musalem, évoquant de possibles hausses de taux supplémentaires pour contrer l'inflation, pèsent sur le moral des investisseurs. Cette perspective de resserrement monétaire prolongé contraint les analystes à revoir à la baisse leurs objectifs pour le S&P 500 à l'horizon 2027. La hausse des taux renchérit le coût du crédit, ce qui pénalise traditionnellement la valorisation des actions."
     },
     {
-     "titre": "Pétrole et instabilité géopolitique",
-     "texte": "Malgré les risques sécuritaires dans le détroit d'Ormuz, les prix du pétrole chutent sous l'effet de craintes d'une offre excédentaire. Le marché semble privilégier la peur d'un ralentissement de la demande mondiale sur les risques d'approvisionnement immédiats. Cette baisse des cours de l'énergie reflète une inquiétude plus large sur la solidité de la croissance économique mondiale."
+     "titre": "Pétrole et énergie",
+     "texte": "Malgré les tensions géopolitiques persistantes, les prix du pétrole WTI ont reculé, les traders anticipant un surplus d'offre malgré les menaces sur les routes maritimes du Golfe. Cette baisse reflète une demande globale qui semble plafonner, notamment en Chine, principal importateur mondial. Le marché pétrolier semble privilégier les données fondamentales d'offre et de demande plutôt que la seule prime de risque géopolitique."
     },
     {
-     "titre": "Entreprises, IA et résultats",
-     "texte": "Le secteur de l'intelligence artificielle fait face à des questions sur la pérennité de ses dépenses d'infrastructure massives, JPMorgan évoquant un possible plafond en 2027. Toutefois, les bons résultats d'entreprises comme Oracle offrent un espoir de résilience pour le secteur technologique. Les investisseurs scrutent désormais les prévisions de résultats pour évaluer si la croissance des bénéfices pourra justifier les valorisations actuelles."
+     "titre": "Entreprises et engouement IA",
+     "texte": "Le secteur technologique, moteur du marché, fait face à des doutes sur la pérennité des dépenses massives en infrastructures liées à l'intelligence artificielle, JPMorgan suggérant un possible plafonnement. Cependant, les bons résultats d'entreprises comme Oracle montrent que le secteur conserve des poches de résilience. Cette divergence crée une sélection plus stricte des valeurs, les investisseurs devenant plus sélectifs sur les bénéficiaires réels de l'IA."
     }
    ],
    "scenarios": {
-    "haussier": "Si les chiffres du PPI sont inférieurs aux attentes, le marché pourrait rebondir suite à la baisse d'hier, soulagé par une inflation sous contrôle.",
-    "baissier": "Une lecture de l'inflation plus forte que prévu pourrait entraîner une nouvelle séance de vente, confirmant la tendance baissière amorcée à la clôture précédente."
+    "haussier": "Si les chiffres du PPI confirment un ralentissement de l'inflation, le marché pourrait se reprendre en pariant sur une posture plus accommodante de la Fed.",
+    "baissier": "Une persistance des pressions inflationnistes au-delà des attentes pourrait enfoncer davantage les indices, prolongeant la dynamique de baisse enregistrée hier."
    },
    "sentiment": {
     "haussier": 20,
     "neutre": 30,
     "baissier": 50,
-    "explication": "Le ton est à la prudence, marqué par une inquiétude face à l'inflation persistante et à la fragilité de la croissance mondiale."
+    "explication": "Le ton est à la défensive, marqué par un scepticisme croissant sur la croissance économique et la politique monétaire."
    },
    "calendrier": [
     {
-     "fr": "Indice des prix à la production (Core PPI)",
-     "pourquoi": "Indicateur clé mesurant l'inflation côté entreprises avant qu'elle n'atteigne le consommateur final."
+     "fr": "Indice des prix à la production (PPI) de base mensuel",
+     "pourquoi": "Indicateur clé mesurant l'inflation des prix à la production hors énergie et alimentaire."
     },
     {
-     "fr": "Indice des prix à la production (PPI)",
-     "pourquoi": "Mesure la variation mensuelle des prix de gros pour évaluer les pressions inflationnistes globales."
+     "fr": "Indice des prix à la production (PPI) global mensuel",
+     "pourquoi": "Mesure l'évolution globale des prix payés aux producteurs, influençant les anticipations d'inflation future."
     }
    ],
    "ambiance": {
-    "nom": "Inquiétude",
+    "nom": "Apathique",
     "teinte": 30
    }
   },
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "0.2%",
     "precedent": "0.3%",
-    "fr": "Indice des prix à la production (Core PPI)",
-    "pourquoi": "Indicateur clé mesurant l'inflation côté entreprises avant qu'elle n'atteigne le consommateur final."
+    "fr": "Indice des prix à la production (PPI) de base mensuel",
+    "pourquoi": "Indicateur clé mesurant l'inflation des prix à la production hors énergie et alimentaire."
    },
    {
     "t": "2026-12-15T13:30:00+00:00",
@@ -97,12 +97,12 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.3%",
-    "fr": "Indice des prix à la production (PPI)",
-    "pourquoi": "Mesure la variation mensuelle des prix de gros pour évaluer les pressions inflationnistes globales."
+    "fr": "Indice des prix à la production (PPI) global mensuel",
+    "pourquoi": "Mesure l'évolution globale des prix payés aux producteurs, influençant les anticipations d'inflation future."
    }
   ],
   "ambiance": {
-   "nom": "Inquiétude",
+   "nom": "Apathique",
    "teinte": 30
   },
   "titres": [
@@ -243,8 +243,18 @@
    },
    {
     "source": "BBC Monde",
-    "titre": "Guterres laments deepening conflict and division in farewell to United Nations",
-    "lien": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+    "titre": "South Africa's poet laureate Wally Serote dies aged 82",
+    "lien": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
@@ -277,14 +287,9 @@
     "lien": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss"
    },
    {
-    "source": "Al Jazeera",
-    "titre": "Thousands displaced by earthquake in northwest China face extreme cold",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss"
+    "source": "OilPrice",
+    "titre": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
    },
    {
     "source": "OilPrice",
@@ -300,11 +305,6 @@
     "source": "OilPrice",
     "titre": "QatarEnergy Signals LNG Supply Recovery in 2027",
     "lien": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signals-LNG-Supply-Recovery-in-2027.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Traders-Bet-on-a-Supply-Glut-Despite-Middle-East-Attacks.html"
    }
   ]
  },
