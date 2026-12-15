@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-15",
-  "maj": "2026-12-15T11:00:23.123072+00:00",
+  "maj": "2026-12-15T11:33:34.239191+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.61,
-    "var": -1.02
+    "valeur": 76.97,
+    "var": -0.56
    },
    {
     "nom": "Taux US 10 ans",
@@ -31,49 +31,49 @@
    },
    {
     "nom": "VIX (peur)",
-    "valeur": 24.13,
-    "var": 1.64
+    "valeur": 24.12,
+    "var": 1.6
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 sous pression : entre incertitudes sur les taux et refroidissement de l'engouement pour l'IA",
-   "en_bref": "Après une clôture en baisse de 1,37 % hier, le S&P 500 aborde la séance d'ouverture sous le signe de la prudence. Les investisseurs digèrent des perspectives économiques mitigées et la perspective de hausses de taux persistantes.",
+   "titre": "Le S&P 500 sous pression : entre craintes inflationnistes et incertitudes stratégiques",
+   "en_bref": "Le S&P 500 a terminé la séance d'hier en repli de 1,37 % à 6984,58 points, reflétant une nervosité croissante des investisseurs. La séance qui s'ouvre ce jour devra digérer les chiffres de l'inflation à la production alors que les craintes sur la trajectoire des taux persistent.",
    "analyse": [
     {
-     "titre": "Contexte économique global et géopolitique",
-     "texte": "Les marchés sont sous tension en raison de la faiblesse persistante de l'économie chinoise et des risques d'instabilité au Moyen-Orient affectant le transport maritime. Ces éléments créent un climat d'incertitude qui incite les investisseurs à privilégier la prudence. Cette nervosité se traduit par une hausse de l'indice de volatilité VIX, signalant une crainte accrue des acteurs du marché face aux développements mondiaux."
+     "titre": "Contexte global et incertitudes géopolitiques",
+     "texte": "Les tensions internationales, notamment entre les États-Unis et la Chine, ainsi que les risques persistants sur les routes maritimes du Golfe pèsent sur le moral des marchés. Ces facteurs créent une instabilité qui encourage les investisseurs à privilégier la prudence. Le regain de peur, illustré par la hausse de l'indice VIX, montre une volonté de protection face à ces aléas."
     },
     {
-     "titre": "La Fed et la politique monétaire",
-     "texte": "Les déclarations du président de la Fed de Saint-Louis, Alberto Musalem, évoquant de possibles hausses de taux supplémentaires pour contrer l'inflation, pèsent sur le moral des investisseurs. Cette perspective de resserrement monétaire prolongé contraint les analystes à revoir à la baisse leurs objectifs pour le S&P 500 à l'horizon 2027. La hausse des taux renchérit le coût du crédit, ce qui pénalise traditionnellement la valorisation des actions."
+     "titre": "Taux directeurs et politique de la Fed",
+     "texte": "Les déclarations du président de la Fed de Saint-Louis, évoquant de possibles hausses de taux supplémentaires, ont refroidi l'optimisme des investisseurs. Cette perspective de resserrement monétaire pour contrer l'inflation augmente le coût de financement des entreprises. Par conséquent, les analystes commencent à réviser à la baisse leurs objectifs de cours pour 2027."
     },
     {
-     "titre": "Pétrole et énergie",
-     "texte": "Malgré les tensions géopolitiques persistantes, les prix du pétrole WTI ont reculé, les traders anticipant un surplus d'offre malgré les menaces sur les routes maritimes du Golfe. Cette baisse reflète une demande globale qui semble plafonner, notamment en Chine, principal importateur mondial. Le marché pétrolier semble privilégier les données fondamentales d'offre et de demande plutôt que la seule prime de risque géopolitique."
+     "titre": "Pétrole et dynamiques énergétiques",
+     "texte": "Malgré les tensions géopolitiques, les cours du pétrole reculent, les traders anticipant un excédent d'offre mondiale. Cette dynamique reflète une demande chinoise jugée décevante, ce qui tempère les craintes sur les coûts énergétiques. Cette baisse du brut pourrait offrir un répit inflationniste, bien que le marché reste focalisé sur la fragilité de la croissance mondiale."
     },
     {
-     "titre": "Entreprises et engouement IA",
-     "texte": "Le secteur technologique, moteur du marché, fait face à des doutes sur la pérennité des dépenses massives en infrastructures liées à l'intelligence artificielle, JPMorgan suggérant un possible plafonnement. Cependant, les bons résultats d'entreprises comme Oracle montrent que le secteur conserve des poches de résilience. Cette divergence crée une sélection plus stricte des valeurs, les investisseurs devenant plus sélectifs sur les bénéficiaires réels de l'IA."
+     "titre": "Entreprises et maturité de l'IA",
+     "texte": "Le secteur technologique est scruté alors que des experts alertent sur un possible plafond des dépenses liées aux infrastructures d'IA. Toutefois, les bons résultats d'Oracle montrent que la demande reste sélective et robuste. L'équilibre du marché dépendra de la capacité des entreprises technologiques à transformer ces investissements en profits réels."
     }
    ],
    "scenarios": {
-    "haussier": "Si les chiffres du PPI confirment un ralentissement de l'inflation, le marché pourrait se reprendre en pariant sur une posture plus accommodante de la Fed.",
-    "baissier": "Une persistance des pressions inflationnistes au-delà des attentes pourrait enfoncer davantage les indices, prolongeant la dynamique de baisse enregistrée hier."
+    "haussier": "Si les données sur l'inflation à la production sont inférieures aux attentes, le marché pourrait rebondir en espérant une pause de la Fed.",
+    "baissier": "Une persistance des pressions inflationnistes, couplée à des tensions géopolitiques accrues, pourrait enfoncer le S&P 500 sous le seuil technique des 6900 points."
    },
    "sentiment": {
     "haussier": 20,
     "neutre": 30,
     "baissier": 50,
-    "explication": "Le ton est à la défensive, marqué par un scepticisme croissant sur la croissance économique et la politique monétaire."
+    "explication": "Le sentiment est majoritairement prudent, dominé par la peur d'un durcissement monétaire et de déceptions sur la croissance économique."
    },
    "calendrier": [
     {
-     "fr": "Indice des prix à la production (PPI) de base mensuel",
-     "pourquoi": "Indicateur clé mesurant l'inflation des prix à la production hors énergie et alimentaire."
+     "fr": "Indice des prix à la production (Core PPI)",
+     "pourquoi": "Mesure l'inflation hors énergie et alimentation pour anticiper les pressions sur les prix finaux."
     },
     {
-     "fr": "Indice des prix à la production (PPI) global mensuel",
-     "pourquoi": "Mesure l'évolution globale des prix payés aux producteurs, influençant les anticipations d'inflation future."
+     "fr": "Indice des prix à la production (PPI)",
+     "pourquoi": "Indicateur clé pour évaluer l'inflation globale au niveau des producteurs avant impact consommateur."
     }
    ],
    "ambiance": {
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "0.2%",
     "precedent": "0.3%",
-    "fr": "Indice des prix à la production (PPI) de base mensuel",
-    "pourquoi": "Indicateur clé mesurant l'inflation des prix à la production hors énergie et alimentaire."
+    "fr": "Indice des prix à la production (Core PPI)",
+    "pourquoi": "Mesure l'inflation hors énergie et alimentation pour anticiper les pressions sur les prix finaux."
    },
    {
     "t": "2026-12-15T13:30:00+00:00",
@@ -97,8 +97,8 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.3%",
-    "fr": "Indice des prix à la production (PPI) global mensuel",
-    "pourquoi": "Mesure l'évolution globale des prix payés aux producteurs, influençant les anticipations d'inflation future."
+    "fr": "Indice des prix à la production (PPI)",
+    "pourquoi": "Indicateur clé pour évaluer l'inflation globale au niveau des producteurs avant impact consommateur."
    }
   ],
   "ambiance": {
@@ -125,6 +125,11 @@
     "source": "CNBC",
     "titre": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
     "lien": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+    "lien": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories"
    },
    {
     "source": "MarketWatch",
@@ -162,11 +167,6 @@
     "lien": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
    },
    {
-    "source": "MarketWatch",
-    "titre": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-    "lien": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories"
-   },
-   {
     "source": "BBC Business",
     "titre": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
     "lien": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
@@ -198,13 +198,13 @@
    },
    {
     "source": "BBC Business",
-    "titre": "US signs trade deals with Vietnam and India at G20",
-    "lien": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    "titre": "First major redesign of euro banknotes revealed",
+    "lien": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-    "lien": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
+    "titre": "US signs trade deals with Vietnam and India at G20",
+    "lien": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
@@ -228,23 +228,33 @@
    },
    {
     "source": "BBC Monde",
-    "titre": "Billionaire Warren Buffett leaves millions for longtime employees",
-    "lien": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+    "titre": "Venezuela pardons more than 1,000 people detained over political protests",
+    "lien": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Ghana's controversial anti-LGBT bill heads to president for approval",
-    "lien": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss"
+    "titre": "South Africa's top court strikes down rape law in landmark ruling on consent",
+    "lien": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
+    "titre": "Oklahoma town reels after police force quits following violent traffic stop",
     "lien": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "South Africa's poet laureate Wally Serote dies aged 82",
-    "lien": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss"
+    "titre": "US star Dionne Warwick, 86, announces retirement from performing",
+    "lien": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "India to buy $500bn of US goods under trade deal: How did they get here?",
+    "lien": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+    "lien": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
@@ -275,16 +285,6 @@
     "source": "Al Jazeera",
     "titre": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
     "lien": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
-    "lien": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
-    "lien": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss"
    },
    {
     "source": "OilPrice",
