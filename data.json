@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-16",
-  "maj": "2026-12-16T06:48:39.923272+00:00",
+  "maj": "2026-12-16T07:03:13.524148+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.46,
-    "var": 0.47
+    "valeur": 76.39,
+    "var": 0.38
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,44 +36,44 @@
    }
   ],
   "resume": {
-   "titre": "Tempête sur Wall Street : entre craintes inflationnistes et chute technologique",
-   "en_bref": "Le S&P 500 a clôturé en baisse de 1,37 % hier, marquant une journée de tension généralisée sur les marchés. Avant l'ouverture, les investisseurs restent sur la défensive face aux incertitudes économiques et aux mauvais résultats technologiques.",
+   "titre": "Le S&P 500 sous pression : entre craintes inflationnistes et débâcle technologique",
+   "en_bref": "Le S&P 500 a clôturé en baisse de 1,37 % hier, reflétant une nervosité croissante sur les marchés financiers. À l'approche de l'ouverture de Wall Street, l'incertitude domine face aux risques de hausses de taux et aux difficultés persistantes du secteur technologique.",
    "analyse": [
     {
-     "titre": "Contexte macroéconomique incertain",
-     "texte": "La faiblesse persistante de l'économie chinoise et les tensions géopolitiques liées au sommet du G20 pèsent sur le moral des investisseurs mondiaux. Ce climat d'incertitude freine l'appétit pour le risque et renforce l'aversion des marchés. Les participants craignent que ces facteurs ne provoquent un ralentissement économique global prolongé."
+     "titre": "Contexte économique global",
+     "texte": "La faiblesse de l'économie chinoise et les tensions géopolitiques mondiales, notamment au G20, pèsent sur le moral des investisseurs. Cette fragilité internationale limite l'appétit pour le risque. Les incertitudes diplomatiques maintiennent les marchés dans une posture défensive."
     },
     {
-     "titre": "Tensions sur les taux et rhétorique de la Fed",
-     "texte": "Le président de la Fed de New York, M. Williams, a évoqué la possibilité de hausses de taux supplémentaires, citant l'impact transformationnel de l'IA. Cette perspective restrictive maintient la pression sur les valorisations boursières en augmentant le coût du capital. Par conséquent, le marché obligataire et les indices actions réagissent avec volatilité."
+     "titre": "Politique monétaire et taux",
+     "texte": "Les déclarations du président de la Fed de New York, John Williams, évoquant de nouvelles hausses de taux, refroidissent les espoirs d'une politique accommodante. Des taux plus élevés augmentent le coût du crédit pour les entreprises. Cela pèse mécaniquement sur les valorisations boursières."
     },
     {
-     "titre": "Énergie et instabilité mondiale",
-     "texte": "Le pétrole WTI remonte légèrement suite à une baisse surprise des stocks américains, malgré les volumes records de pétrole russe en mer. Cette dynamique complexe entre offre contrainte et demande incertaine entretient l'inflation énergétique. Les pays importateurs doivent donc naviguer dans un marché où les prix restent vulnérables aux chocs d'approvisionnement."
+     "titre": "Énergie et instabilité",
+     "texte": "Les prix du pétrole repartent à la hausse suite à une baisse surprise des stocks américains, malgré des niveaux records de pétrole russe en mer. Cette volatilité énergétique entretient des craintes inflationnistes persistantes. La situation force les marchés à rester vigilants sur les coûts de l'énergie."
     },
     {
-     "titre": "Le choc Nvidia et la tech sous pression",
-     "texte": "Nvidia a subi une correction massive de 50 % en 50 jours, illustrant une remise en question brutale des entreprises liées à l'IA. Cette chute entraîne une méfiance généralisée envers les titres technologiques autrefois surévalués. Les investisseurs attendent désormais de voir si d'autres fabricants de puces pourront tirer profit de ce scandale sectoriel."
+     "titre": "Le choc technologique",
+     "texte": "Nvidia, pilier du marché, a perdu 50 % de sa valeur en moins de 50 séances, cristallisant les doutes sur l'IA. Les investisseurs craignent désormais que la vitesse du développement de l'IA dépasse la capacité humaine à suivre. Ce retournement sectoriel pèse lourdement sur les indices Nasdaq et S&P 500."
     }
    ],
    "scenarios": {
-    "haussier": "Une stabilisation des ventes au détail au-dessus des prévisions pourrait offrir un rebond technique après la baisse de 1,37 % d'hier.",
-    "baissier": "La poursuite du recul de Nvidia et une confirmation des craintes de la Fed pourraient faire basculer l'indice sous de nouveaux supports psychologiques."
+    "haussier": "Une stabilisation des ventes au détail au-dessus des prévisions pourrait offrir un léger rebond technique après la chute d'hier.",
+    "baissier": "La poursuite du désintérêt pour les valeurs technologiques et des craintes de hausse des taux pourraient enfoncer le S&P 500 sous ses niveaux actuels."
    },
    "sentiment": {
     "haussier": 15,
     "neutre": 25,
     "baissier": 60,
-    "explication": "Le ton est nettement anxieux, marqué par une forte hausse du VIX et la défiance envers les leaders technologiques."
+    "explication": "Le ton est nettement pessimiste, marqué par la peur du VIX, la déroute de Nvidia et les signaux restrictifs de la Fed."
    },
    "calendrier": [
     {
-     "fr": "Ventes au détail de base (mensuel)",
-     "pourquoi": "Indicateur clé pour mesurer la consommation des ménages américains."
+     "fr": "Core Retail Sales",
+     "pourquoi": "Indicateur clé de la consommation réelle des ménages hors automobile."
     },
     {
-     "fr": "Ventes au détail (mensuel)",
-     "pourquoi": "Donnée essentielle évaluant la santé économique réelle des consommateurs."
+     "fr": "Retail Sales",
+     "pourquoi": "Mesure globale de la demande des consommateurs influençant les anticipations inflationnistes."
     }
    ],
    "ambiance": {
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.6%",
-    "fr": "Ventes au détail de base (mensuel)",
-    "pourquoi": "Indicateur clé pour mesurer la consommation des ménages américains."
+    "fr": "Core Retail Sales",
+    "pourquoi": "Indicateur clé de la consommation réelle des ménages hors automobile."
    },
    {
     "t": "2026-12-16T13:30:00+00:00",
@@ -97,8 +97,8 @@
     "impact": 3,
     "prevu": "0.0%",
     "precedent": "0.2%",
-    "fr": "Ventes au détail (mensuel)",
-    "pourquoi": "Donnée essentielle évaluant la santé économique réelle des consommateurs."
+    "fr": "Retail Sales",
+    "pourquoi": "Mesure globale de la demande des consommateurs influençant les anticipations inflationnistes."
    }
   ],
   "ambiance": {
