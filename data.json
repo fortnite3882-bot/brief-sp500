@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-16",
-  "maj": "2026-12-16T06:37:51.605272+00:00",
+  "maj": "2026-12-16T06:48:39.923272+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.4,
-    "var": 0.39
+    "valeur": 76.46,
+    "var": 0.47
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,49 +36,49 @@
    }
   ],
   "resume": {
-   "titre": "Tempête sur les marchés : le S&P 500 sous pression face aux incertitudes monétaires et technologiques",
-   "en_bref": "Le S&P 500 a terminé la séance précédente en recul de 1,37 %, reflétant une nervosité accrue des investisseurs. Alors que Wall Street s'apprête à ouvrir, les tensions sur les taux et les doutes persistants sur les fleurons technologiques dominent l'actualité.",
+   "titre": "Tempête sur Wall Street : entre craintes inflationnistes et chute technologique",
+   "en_bref": "Le S&P 500 a clôturé en baisse de 1,37 % hier, marquant une journée de tension généralisée sur les marchés. Avant l'ouverture, les investisseurs restent sur la défensive face aux incertitudes économiques et aux mauvais résultats technologiques.",
    "analyse": [
     {
-     "titre": "Contexte économique global et incertitudes",
-     "texte": "La faiblesse persistante de l'économie chinoise et les tensions géopolitiques liées aux sommets du G20 pèsent sur le sentiment des investisseurs. Cette fragilité mondiale limite l'appétit pour le risque sur les marchés actions américains. Une croissance mondiale ralentie pourrait inévitablement freiner les perspectives de bénéfices des multinationales présentes dans le S&P 500."
+     "titre": "Contexte macroéconomique incertain",
+     "texte": "La faiblesse persistante de l'économie chinoise et les tensions géopolitiques liées au sommet du G20 pèsent sur le moral des investisseurs mondiaux. Ce climat d'incertitude freine l'appétit pour le risque et renforce l'aversion des marchés. Les participants craignent que ces facteurs ne provoquent un ralentissement économique global prolongé."
     },
     {
-     "titre": "Taux d'intérêt et discours de la Fed",
-     "texte": "Le président de la Fed de New York a évoqué la possibilité de hausses de taux supplémentaires, une perspective qui effraie traditionnellement les marchés. Des taux plus élevés augmentent le coût du crédit pour les entreprises et réduisent l'attractivité des actions face aux obligations. Ce durcissement monétaire potentiel cherche à contrer des pressions inflationnistes persistantes."
+     "titre": "Tensions sur les taux et rhétorique de la Fed",
+     "texte": "Le président de la Fed de New York, M. Williams, a évoqué la possibilité de hausses de taux supplémentaires, citant l'impact transformationnel de l'IA. Cette perspective restrictive maintient la pression sur les valorisations boursières en augmentant le coût du capital. Par conséquent, le marché obligataire et les indices actions réagissent avec volatilité."
     },
     {
      "titre": "Énergie et instabilité mondiale",
-     "texte": "Malgré les tensions internationales, le pétrole WTI affiche une légère hausse suite à une baisse surprise des stocks américains. Les fluctuations des cours de l'énergie influencent directement l'inflation et les marges des entreprises. La volatilité dans ce secteur reste un facteur de risque majeur pour la stabilité des coûts opérationnels."
+     "texte": "Le pétrole WTI remonte légèrement suite à une baisse surprise des stocks américains, malgré les volumes records de pétrole russe en mer. Cette dynamique complexe entre offre contrainte et demande incertaine entretient l'inflation énergétique. Les pays importateurs doivent donc naviguer dans un marché où les prix restent vulnérables aux chocs d'approvisionnement."
     },
     {
-     "titre": "Le choc Nvidia et l'ère de l'IA",
-     "texte": "Nvidia subit une correction sévère, perdant 50 % de sa valeur en un temps record, sur fond d'un scandale préoccupant. Cette chute fragilise le secteur de l'intelligence artificielle, moteur de la hausse des indices ces derniers mois. Les investisseurs craignent désormais que le rythme effréné de l'IA ne rencontre des limites structurelles et réglementaires."
+     "titre": "Le choc Nvidia et la tech sous pression",
+     "texte": "Nvidia a subi une correction massive de 50 % en 50 jours, illustrant une remise en question brutale des entreprises liées à l'IA. Cette chute entraîne une méfiance généralisée envers les titres technologiques autrefois surévalués. Les investisseurs attendent désormais de voir si d'autres fabricants de puces pourront tirer profit de ce scandale sectoriel."
     }
    ],
    "scenarios": {
-    "haussier": "Une stabilisation des indicateurs de vente au détail pourrait rassurer et permettre un rebond technique après la chute de 1,37 % d'hier.",
-    "baissier": "Si les chiffres du commerce de détail déçoivent et que la nervosité sur Nvidia persiste, l'indice pourrait enfoncer ses supports actuels."
+    "haussier": "Une stabilisation des ventes au détail au-dessus des prévisions pourrait offrir un rebond technique après la baisse de 1,37 % d'hier.",
+    "baissier": "La poursuite du recul de Nvidia et une confirmation des craintes de la Fed pourraient faire basculer l'indice sous de nouveaux supports psychologiques."
    },
    "sentiment": {
     "haussier": 15,
     "neutre": 25,
     "baissier": 60,
-    "explication": "La nette montée du VIX, indicateur de peur, et les perspectives prudentes des analystes témoignent d'un climat d'inquiétude généralisée."
+    "explication": "Le ton est nettement anxieux, marqué par une forte hausse du VIX et la défiance envers les leaders technologiques."
    },
    "calendrier": [
     {
-     "fr": "Ventes au détail de base (Core Retail Sales)",
-     "pourquoi": "Mesure la consommation hors automobile, reflet direct de la santé du pouvoir d'achat américain."
+     "fr": "Ventes au détail de base (mensuel)",
+     "pourquoi": "Indicateur clé pour mesurer la consommation des ménages américains."
     },
     {
-     "fr": "Ventes au détail mensuelles",
-     "pourquoi": "Indicateur clé de la demande des ménages, moteur essentiel de la croissance économique aux USA."
+     "fr": "Ventes au détail (mensuel)",
+     "pourquoi": "Donnée essentielle évaluant la santé économique réelle des consommateurs."
     }
    ],
    "ambiance": {
-    "nom": "Anxieux",
-    "teinte": 20
+    "nom": "Tendu",
+    "teinte": 10
    }
   },
   "calendrier": [
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.6%",
-    "fr": "Ventes au détail de base (Core Retail Sales)",
-    "pourquoi": "Mesure la consommation hors automobile, reflet direct de la santé du pouvoir d'achat américain."
+    "fr": "Ventes au détail de base (mensuel)",
+    "pourquoi": "Indicateur clé pour mesurer la consommation des ménages américains."
    },
    {
     "t": "2026-12-16T13:30:00+00:00",
@@ -97,13 +97,13 @@
     "impact": 3,
     "prevu": "0.0%",
     "precedent": "0.2%",
-    "fr": "Ventes au détail mensuelles",
-    "pourquoi": "Indicateur clé de la demande des ménages, moteur essentiel de la croissance économique aux USA."
+    "fr": "Ventes au détail (mensuel)",
+    "pourquoi": "Donnée essentielle évaluant la santé économique réelle des consommateurs."
    }
   ],
   "ambiance": {
-   "nom": "Anxieux",
-   "teinte": 20
+   "nom": "Tendu",
+   "teinte": 10
   },
   "titres": [
    {
@@ -168,7 +168,7 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Government to propose mandatory £150 fee on all households to fund BBC",
+    "titre": "Government to propose £150 fee on all households to fund BBC",
     "lien": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
    },
    {
@@ -188,13 +188,13 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-    "lien": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+    "titre": "Will the Nvidia scandal help rival chip makers?",
+    "lien": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
-    "titre": "Will the Nvidia scandal help rival chip makers?",
-    "lien": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+    "titre": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+    "lien": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
@@ -248,6 +248,21 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+    "lien": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
+    "lien": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Death toll from India’s mine blast rises to at least 18",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss"
    },
@@ -270,21 +285,6 @@
     "source": "Al Jazeera",
     "titre": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
     "lien": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-    "lien": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-    "lien": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "IPL auction 2027 live: Player draft, PSL signings, withdrawals,",
-    "lien": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss"
    },
    {
     "source": "OilPrice",
