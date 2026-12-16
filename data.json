@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-16",
-  "maj": "2026-12-16T07:03:13.524148+00:00",
+  "maj": "2026-12-16T07:25:15.265379+00:00",
   "seance": "2026-12-14",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 76.39,
-    "var": 0.38
+    "valeur": 76.49,
+    "var": 0.51
    },
    {
     "nom": "Taux US 10 ans",
@@ -36,49 +36,49 @@
    }
   ],
   "resume": {
-   "titre": "Le S&P 500 sous pression : entre craintes inflationnistes et débâcle technologique",
-   "en_bref": "Le S&P 500 a clôturé en baisse de 1,37 % hier, reflétant une nervosité croissante sur les marchés financiers. À l'approche de l'ouverture de Wall Street, l'incertitude domine face aux risques de hausses de taux et aux difficultés persistantes du secteur technologique.",
+   "titre": "Tempête sur les marchés : Wall Street face à l'incertitude et à la chute technologique",
+   "en_bref": "Le S&P 500 a clôturé hier en baisse de 1,37 % dans un climat d'inquiétude marqué par une forte hausse de l'indice de la peur, le VIX. Avant l'ouverture, les investisseurs restent prudents alors que les indicateurs économiques américains sont scrutés pour anticiper la trajectoire des taux.",
    "analyse": [
     {
-     "titre": "Contexte économique global",
-     "texte": "La faiblesse de l'économie chinoise et les tensions géopolitiques mondiales, notamment au G20, pèsent sur le moral des investisseurs. Cette fragilité internationale limite l'appétit pour le risque. Les incertitudes diplomatiques maintiennent les marchés dans une posture défensive."
+     "titre": "Contexte économique global et géopolitique",
+     "texte": "La faiblesse persistante de l'économie chinoise et les tensions géopolitiques aux sommets du G20 pèsent sur le moral des investisseurs mondiaux. Ces incertitudes internationales se propagent aux marchés, réduisant l'appétit pour le risque. La méfiance croissante envers la stabilité mondiale renforce le besoin de prudence sur les marchés actions."
     },
     {
-     "titre": "Politique monétaire et taux",
-     "texte": "Les déclarations du président de la Fed de New York, John Williams, évoquant de nouvelles hausses de taux, refroidissent les espoirs d'une politique accommodante. Des taux plus élevés augmentent le coût du crédit pour les entreprises. Cela pèse mécaniquement sur les valorisations boursières."
+     "titre": "Politique monétaire et taux directeurs",
+     "texte": "Les déclarations du président de la Fed de New York, John Williams, suggérant de nouvelles hausses de taux pour contrer l'impact inflationniste de l'IA, refroidissent les ardeurs. Des taux plus élevés augmentent le coût de l'emprunt pour les entreprises et les particuliers, ce qui pèse mécaniquement sur les valorisations boursières. La Fed cherche ainsi à équilibrer la croissance technologique avec une stabilité monétaire nécessaire."
     },
     {
-     "titre": "Énergie et instabilité",
-     "texte": "Les prix du pétrole repartent à la hausse suite à une baisse surprise des stocks américains, malgré des niveaux records de pétrole russe en mer. Cette volatilité énergétique entretient des craintes inflationnistes persistantes. La situation force les marchés à rester vigilants sur les coûts de l'énergie."
+     "titre": "Énergie et matières premières",
+     "texte": "Le pétrole WTI affiche une hausse après une baisse surprise des stocks américains, malgré une offre russe record en mer. Cette tension sur les stocks soutient les prix de l'énergie, ce qui pourrait alimenter les pressions inflationnistes à court terme. Les investisseurs surveillent ces données car elles influencent directement les coûts opérationnels des entreprises et, par ricochet, les bénéfices."
     },
     {
-     "titre": "Le choc technologique",
-     "texte": "Nvidia, pilier du marché, a perdu 50 % de sa valeur en moins de 50 séances, cristallisant les doutes sur l'IA. Les investisseurs craignent désormais que la vitesse du développement de l'IA dépasse la capacité humaine à suivre. Ce retournement sectoriel pèse lourdement sur les indices Nasdaq et S&P 500."
+     "titre": "Le choc technologique et les résultats des entreprises",
+     "texte": "Le secteur technologique subit une correction sévère, illustrée par la chute de 50 % de l'action Nvidia en 50 jours et les scandales associés. Cette défiance envers les leaders de l'IA entraîne une baisse globale des indices, les investisseurs s'interrogeant sur la soutenabilité des valorisations. La fragilité actuelle de ces piliers technologiques affaiblit la confiance globale du marché."
     }
    ],
    "scenarios": {
-    "haussier": "Une stabilisation des ventes au détail au-dessus des prévisions pourrait offrir un léger rebond technique après la chute d'hier.",
-    "baissier": "La poursuite du désintérêt pour les valeurs technologiques et des craintes de hausse des taux pourraient enfoncer le S&P 500 sous ses niveaux actuels."
+    "haussier": "Si les ventes au détail montrent une résilience inattendue, le marché pourrait stabiliser sa chute après la baisse de 1,37 % d'hier.",
+    "baissier": "Une persistance de la morosité technologique et des chiffres économiques décevants pourrait accentuer la panique, poussant le S&P 500 encore plus bas."
    },
    "sentiment": {
-    "haussier": 15,
-    "neutre": 25,
-    "baissier": 60,
-    "explication": "Le ton est nettement pessimiste, marqué par la peur du VIX, la déroute de Nvidia et les signaux restrictifs de la Fed."
+    "haussier": 20,
+    "neutre": 30,
+    "baissier": 50,
+    "explication": "Le ton est nettement dominé par la méfiance suite aux turbulences sur les valeurs technologiques et aux inquiétudes sur les taux."
    },
    "calendrier": [
     {
-     "fr": "Core Retail Sales",
-     "pourquoi": "Indicateur clé de la consommation réelle des ménages hors automobile."
+     "fr": "Ventes au détail de base (Core)",
+     "pourquoi": "Mesure la santé de la consommation des ménages hors automobile."
     },
     {
-     "fr": "Retail Sales",
-     "pourquoi": "Mesure globale de la demande des consommateurs influençant les anticipations inflationnistes."
+     "fr": "Ventes au détail",
+     "pourquoi": "Indicateur clé pour évaluer la vitalité économique et la demande interne."
     }
    ],
    "ambiance": {
-    "nom": "Tendu",
-    "teinte": 10
+    "nom": "Incertitude",
+    "teinte": 35
    }
   },
   "calendrier": [
@@ -88,8 +88,8 @@
     "impact": 3,
     "prevu": "-0.1%",
     "precedent": "0.6%",
-    "fr": "Core Retail Sales",
-    "pourquoi": "Indicateur clé de la consommation réelle des ménages hors automobile."
+    "fr": "Ventes au détail de base (Core)",
+    "pourquoi": "Mesure la santé de la consommation des ménages hors automobile."
    },
    {
     "t": "2026-12-16T13:30:00+00:00",
@@ -97,13 +97,13 @@
     "impact": 3,
     "prevu": "0.0%",
     "precedent": "0.2%",
-    "fr": "Retail Sales",
-    "pourquoi": "Mesure globale de la demande des consommateurs influençant les anticipations inflationnistes."
+    "fr": "Ventes au détail",
+    "pourquoi": "Indicateur clé pour évaluer la vitalité économique et la demande interne."
    }
   ],
   "ambiance": {
-   "nom": "Tendu",
-   "teinte": 10
+   "nom": "Incertitude",
+   "teinte": 35
   },
   "titres": [
    {
@@ -248,6 +248,16 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Should AI be shaped by faith?",
+    "lien": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "India coal mine blast death toll rises to 18",
+    "lien": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
     "lien": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
    },
@@ -275,16 +285,6 @@
     "source": "Al Jazeera",
     "titre": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-    "lien": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-    "lien": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
    },
    {
     "source": "OilPrice",
