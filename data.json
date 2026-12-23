@@ -1,5 +1,327 @@
 {
  "aujourdhui": {
+  "date": "2026-12-23",
+  "maj": "2026-12-23T19:37:40.968356+00:00",
+  "seance": "2026-12-23",
+  "cours": [
+   {
+    "nom": "S&P 500",
+    "valeur": 7359.76,
+    "var": 0.59
+   },
+   {
+    "nom": "Nasdaq",
+    "valeur": 24952.11,
+    "var": 0.93
+   },
+   {
+    "nom": "Dow Jones",
+    "valeur": 50024.22,
+    "var": 0.37
+   },
+   {
+    "nom": "Pétrole WTI",
+    "valeur": 81.16,
+    "var": -3.82
+   },
+   {
+    "nom": "Taux US 10 ans",
+    "valeur": 5.03,
+    "var": 0.08
+   },
+   {
+    "nom": "VIX (peur)",
+    "valeur": 15.86,
+    "var": -8.11
+   }
+  ],
+  "resume": {
+   "titre": "Entre optimisme boursier et vigilance économique, le S&P 500 face aux indicateurs de fin d'année",
+   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,59% dans un climat de confiance, mais les investisseurs abordent l'ouverture d'aujourd'hui avec prudence face aux données macroéconomiques. La séance sera rythmée par la publication des chiffres clés du PIB et de l'inflation PCE, déterminants pour la suite de la tendance.",
+   "analyse": [
+    {
+     "titre": "Le contexte macroéconomique",
+     "texte": "L'économie américaine montre des signaux mixtes avec une consommation jugée prudente, comme le suggère l'indicateur des sapins de Noël, et des ventes de logements neufs au plus bas. Les investisseurs surveillent attentivement le PIB final et l'inflation PCE pour évaluer la solidité de la croissance. Ces données conditionneront le sentiment des marchés quant à la résilience de la demande globale."
+    },
+    {
+     "titre": "Taux et politique monétaire",
+     "texte": "Les taux à 10 ans américains atteignent 5,03%, un niveau qui pèse mécaniquement sur le coût du crédit et le pouvoir d'achat des ménages. Une hausse des taux rend les emprunts plus onéreux, ce qui refroidit le secteur immobilier. La Fed est ainsi contrainte de naviguer entre une inflation sous surveillance et le risque de ralentissement économique."
+    },
+    {
+     "titre": "Pétrole et géopolitique",
+     "texte": "Le cours du pétrole WTI a reculé de 3,82%, influencé par une hausse des stocks américains et des tensions persistantes en Europe et au Moyen-Orient. Bien que la baisse du pétrole puisse réduire les coûts énergétiques pour les entreprises, l'incertitude géopolitique maintient une prime de risque élevée. Ce facteur influence directement la volatilité, bien que l'indice VIX ait nettement chuté hier."
+    },
+    {
+     "titre": "Entreprises et dynamique technologique",
+     "texte": "Le secteur de l'intelligence artificielle reste au cœur des attentions, avec Anthropic affichant une progression boursière notable malgré des questions sur la sécurité des agents autonomes. Parallèlement, de nouvelles réglementations sur les puces électroniques créent des défis pour les exportations, obligeant les entreprises à s'adapter. Les investisseurs privilégient ainsi les valeurs technologiques en croissance tout en s'appuyant sur des outils de diversification pour limiter la volatilité."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Si les indicateurs PCE confirment un ralentissement de l'inflation, le marché pourrait poursuivre sa progression entamée hier.",
+    "baissier": "Une surprise à la hausse sur l'inflation ou un PIB décevant pourrait faire remonter les taux et freiner l'enthousiasme post-clôture."
+   },
+   "sentiment": {
+    "haussier": 50,
+    "neutre": 30,
+    "baissier": 20,
+    "explication": "Le ton est globalement optimiste sur les actions technologiques tout en manifestant une grande vigilance face aux risques macroéconomiques et géopolitiques."
+   },
+   "calendrier": [
+    {
+     "fr": "Indice PCE (inflation)",
+     "pourquoi": "Indicateur favori de la Fed pour ajuster sa politique monétaire et ses taux."
+    },
+    {
+     "fr": "PIB final",
+     "pourquoi": "Confirmation de la santé économique réelle des États-Unis pour le trimestre écoulé."
+    },
+    {
+     "fr": "Indice des prix du PIB",
+     "pourquoi": "Mesure l'évolution des prix de tous les biens et services produits intérieurement."
+    }
+   ],
+   "ambiance": {
+    "nom": "Sereine",
+    "teinte": 120
+   }
+  },
+  "calendrier": [
+   {
+    "t": "2026-12-23T13:30:00+00:00",
+    "titre": "Core PCE Price Index m/m",
+    "impact": 3,
+    "prevu": "0.2%",
+    "precedent": "0.3%",
+    "fr": "Indice PCE (inflation)",
+    "pourquoi": "Indicateur favori de la Fed pour ajuster sa politique monétaire et ses taux."
+   },
+   {
+    "t": "2026-12-23T13:30:00+00:00",
+    "titre": "Final GDP q/q",
+    "impact": 3,
+    "prevu": "4.3%",
+    "precedent": "4.3%",
+    "fr": "PIB final",
+    "pourquoi": "Confirmation de la santé économique réelle des États-Unis pour le trimestre écoulé."
+   },
+   {
+    "t": "2026-12-23T13:30:00+00:00",
+    "titre": "Final GDP Price Index q/q",
+    "impact": 2,
+    "prevu": "1.9%",
+    "precedent": "1.9%",
+    "fr": "Indice des prix du PIB",
+    "pourquoi": "Mesure l'évolution des prix de tous les biens et services produits intérieurement."
+   }
+  ],
+  "ambiance": {
+   "nom": "Sereine",
+   "teinte": 120
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "Christmas tree indicator points to cautious consumer spending",
+    "lien": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "lien": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "lien": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "lien": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+    "lien": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "lien": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+    "lien": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "lien": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+    "lien": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+    "lien": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "How AI helped us plan our 55th anniversary trip to Italy",
+    "lien": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Pet owners given more information on vet costs as reforms kick in",
+    "lien": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Why new US chip controls will be all but impossible to enforce",
+    "lien": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "lien": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    "lien": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Festive 1p supermarket veg sale causes farmer fury",
+    "lien": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Why TV prices are beating inflation",
+    "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "China and EU criticise US move to restrict AI chip exports",
+    "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "UK government borrows less than expected in November",
+    "lien": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "lien": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "lien": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "lien": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "lien": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+    "lien": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "lien": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "lien": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Kenya declares itself free of Ebola after 42 days with no new cases",
+    "lien": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Six killed in South Africa by lightning strike during football match",
+    "lien": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+    "lien": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+    "lien": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "US new home sales hit four-year low amid mortgage rate spike",
+    "lien": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "IBU ban on Russian athletes remains in place after CAS ruling",
+    "lien": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+    "lien": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Argentina approves tax breaks to attract AI data centre investment",
+    "lien": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+    "lien": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "U.S. Oil Rig Count Continues to Creep Up",
+    "lien": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Germany's Chemical Industry Braces for a Tougher 2027",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "EIA Shows US Petroleum Inventories Resume Their Climb",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-22",
   "maj": "2026-12-22T13:59:26.308995+00:00",
   "seance": "2026-12-21",
@@ -292,287 +614,6 @@
     "source": "OilPrice",
     "titre": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-21",
-  "maj": "2026-12-21T13:52:01.190970+00:00",
-  "seance": "2026-12-18",
-  "cours": [
-   {
-    "nom": "S&P 500",
-    "valeur": 7301.33,
-    "var": 1.42
-   },
-   {
-    "nom": "Nasdaq",
-    "valeur": 24888.18,
-    "var": 2.0
-   },
-   {
-    "nom": "Dow Jones",
-    "valeur": 49574.63,
-    "var": 0.85
-   },
-   {
-    "nom": "Pétrole WTI",
-    "valeur": 81.63,
-    "var": 0.46
-   },
-   {
-    "nom": "Taux US 10 ans",
-    "valeur": 5.01,
-    "var": -0.04
-   },
-   {
-    "nom": "VIX (peur)",
-    "valeur": 17.33,
-    "var": -2.31
-   }
-  ],
-  "resume": {
-   "titre": "Le S&P 500 sur une dynamique forte à l'approche de l'ouverture après une séance solide.",
-   "en_bref": "Le S&P 500 a clôturé en hausse de 1,42 % vendredi, porté par un regain d'optimisme généralisé. Alors que la séance de ce jour débute, les investisseurs surveillent si cet élan pourra se maintenir malgré les tensions géopolitiques persistantes.",
-   "analyse": [
-    {
-     "titre": "Contexte global et confiance des investisseurs",
-     "texte": "Le marché affiche un optimisme robuste, illustré par la chute de l'indice VIX, témoin d'une baisse notable de la peur chez les investisseurs. Morgan Stanley estime que les trois obstacles majeurs qui freinaient les actions ont été levés, favorisant ainsi une stratégie de placement tournée vers 2027. Cette confiance retrouvée pourrait soutenir les indices si aucune nouvelle incertitude ne survient."
-    },
-    {
-     "titre": "Taux et conditions monétaires",
-     "texte": "Les taux des obligations américaines à 10 ans sont en léger repli, ce qui constitue généralement un signal favorable pour les actions. Une stabilisation ou une baisse des taux diminue le coût du financement pour les entreprises et rend les actions plus attractives par rapport aux obligations. C'est un facteur clé qui soutient actuellement la valorisation du S&P 500."
-    },
-    {
-     "titre": "Pétrole et géopolitique",
-     "texte": "Les prix du pétrole WTI sont en hausse, réagissant aux tensions dans le Golfe où les attaques des Houthis visent des infrastructures pétrolières. Cette instabilité énergétique crée un risque de volatilité sur les marchés mondiaux, malgré l'afflux record de gaz naturel en Europe. Une montée durable des prix du pétrole pourrait raviver les craintes inflationnistes."
-    },
-    {
-     "titre": "Dynamique des entreprises et IA",
-     "texte": "Le secteur de l'IA reste sous les projecteurs, avec des acteurs comme Citadel Securities adoptant une vision haussière suite à une adaptation des entreprises à ces technologies. Toutefois, des débats persistent sur la gestion éthique des modèles d'IA et les risques de sécurité, tandis que les exportations de puces vers la Chine font face à des menaces de représailles. Cette dualité entre opportunité technologique et risque réglementaire définit la tendance actuelle."
-    }
-   ],
-   "scenarios": {
-    "haussier": "La dynamique positive de la clôture de vendredi se poursuit, portée par un sentiment de confiance, poussant le S&P 500 vers de nouveaux sommets.",
-    "baissier": "Les tensions géopolitiques au Moyen-Orient s'aggravent brutalement, provoquant un pic sur le pétrole qui fragilise l'optimisme observé à la clôture de vendredi."
-   },
-   "sentiment": {
-    "haussier": 65,
-    "neutre": 25,
-    "baissier": 10,
-    "explication": "Le ton est résolument optimiste, porté par la hausse des marchés et l'idée que les obstacles structurels sont levés."
-   },
-   "calendrier": [],
-   "ambiance": {
-    "nom": "Sereine",
-    "teinte": 120
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Sereine",
-   "teinte": 120
-  },
-  "titres": [
-   {
-    "source": "MarketWatch",
-    "titre": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-    "lien": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-    "lien": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-    "lien": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "lien": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-    "lien": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-    "lien": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "lien": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
-    "lien": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "lien": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "lien": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'Dunesday' helps smash US box office record with $465m weekend",
-    "lien": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "South East Water shareholders exploring possible sale",
-    "lien": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "We're optimistic about the new Spanish government",
-    "lien": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Controversial park homes fee could be scrapped",
-    "lien": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Iran bans sale of GTA 6 over violence and nudity",
-    "lien": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Four Seasons singer Frankie Valli dies aged 92",
-    "lien": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "European investigators to help Serbia establish cause of deadly explosion",
-    "lien": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-    "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-    "lien": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Many at Stanford want to know why a  student charged with rape returned to class",
-    "lien": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "lien": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Aliens and Terminator actor Lance Henriksen dies at 86",
-    "lien": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-    "lien": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-    "lien": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-    "lien": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "North Korea’s growing nuclear and missile arsenal, visualised",
-    "lien": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "French FM enters Gaza, calls on Israel to lift blockade",
-    "lien": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-    "lien": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Manchester United fans watch their team sink to 90-year low",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "European Gas Prices Crash 5% On Record LNG Influx",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Houthis Hit Saudi Red Sea Port as Attacks Intensify",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Canada Says New Oil Pipeline Is Critical to National Security",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Iran War Deepens China’s Dependence on U.S. Ethane",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Oil Exports through Hormuz Have Rebounded, At A Cost",
-    "lien": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html"
    }
   ]
  }
