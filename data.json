@@ -1,5 +1,301 @@
 {
  "aujourdhui": {
+  "date": "2026-12-28",
+  "maj": "2026-12-28T23:24:30.130972+00:00",
+  "seance": "2026-12-28",
+  "cours": [
+   {
+    "nom": "S&P 500",
+    "valeur": 7418.97,
+    "var": 0.32
+   },
+   {
+    "nom": "Nasdaq",
+    "valeur": 25090.63,
+    "var": 0.23
+   },
+   {
+    "nom": "Dow Jones",
+    "valeur": 50481.92,
+    "var": 0.05
+   },
+   {
+    "nom": "Pétrole WTI",
+    "valeur": 80.16,
+    "var": 0.05
+   },
+   {
+    "nom": "Taux US 10 ans",
+    "valeur": 5.04,
+    "var": 0.24
+   },
+   {
+    "nom": "VIX (peur)",
+    "valeur": 15.43,
+    "var": -9.98
+   }
+  ],
+  "resume": {
+   "titre": "Entre pressions politiques et enjeux technologiques, le S&P 500 navigue en eaux troubles",
+   "en_bref": "Le S&P 500 a clôturé en hausse de 0,32% hier à 7418,97 points, porté par un calme relatif sur l'indice VIX qui a chuté de près de 10%. À l'ouverture ce soir, les investisseurs surveilleront les tensions géopolitiques à Cuba et les déclarations de Donald Trump sur la politique monétaire.",
+   "analyse": [
+    {
+     "titre": "Contexte global et géopolitique",
+     "texte": "Le marché fait face à une multiplication des foyers de tension, notamment les récents événements à Cuba et les conflits internationaux persistants. Cette instabilité augmente l'incertitude globale, incitant les investisseurs à la prudence face aux risques sur les chaînes d'approvisionnement. Bien que le VIX ait baissé, ces tensions géopolitiques pourraient déclencher une volatilité soudaine si les risques de blocages commerciaux s'intensifiaient."
+    },
+    {
+     "titre": "Politique monétaire et la Fed",
+     "texte": "Les déclarations virulentes de Donald Trump qualifiant la Réserve fédérale d'ennemi numéro un créent un climat de défiance institutionnelle. Malgré les appels présidentiels à baisser les taux, le niveau élevé des taux à 10 ans (5,04%) témoigne de la persistance des pressions inflationnistes. Cette confrontation entre la Maison Blanche et la Banque centrale complique la lisibilité des taux pour les entreprises et les investisseurs."
+    },
+    {
+     "titre": "Pétrole et ressources énergétiques",
+     "texte": "Le marché pétrolier reste sous pression avec un WTI à 80,16 dollars, influencé par des dynamiques d'offre complexes, notamment les risques sur les exportations cubaines et les changements de stratégie de l'Irak. L'interdiction européenne du GNL russe s'ajoute aux contraintes logistiques mondiales. Ces facteurs maintiennent un plancher sur les prix de l'énergie, ce qui pèse sur les coûts de production industriels."
+    },
+    {
+     "titre": "IA, Technologie et Marchés",
+     "texte": "Le secteur de l'intelligence artificielle entre dans une phase de maturité où les gains faciles se raréfient, poussant les investisseurs à chercher des relais de croissance. Le refus de Trump d'imposer des restrictions strictes sur les exportations de puces IA soutient temporairement les géants du secteur, bien que les scandales de corruption (Nvidia) et les contrôles sur la Chine restent des menaces directes. La tech doit désormais prouver sa rentabilité opérationnelle plutôt que son simple potentiel de croissance."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Une stabilisation des discours sur la Fed pourrait permettre au S&P 500 de poursuivre son élan, validant la confiance affichée par la baisse du VIX.",
+    "baissier": "Un durcissement des tensions à Cuba ou une nouvelle flambée des taux obligataires pourraient invalider les gains d'hier et ramener l'indice vers ses supports."
+   },
+   "sentiment": {
+    "haussier": 30,
+    "neutre": 40,
+    "baissier": 30,
+    "explication": "Le ton est à une vigilance prudente, partagée entre l'optimisme des marchés actions et une méfiance croissante envers les discours politiques agressifs."
+   },
+   "calendrier": [
+    {
+     "fr": "Discours du Président Trump",
+     "pourquoi": "Déclarations sur la Fed et les frappes à Cuba influençant le climat des affaires."
+    }
+   ],
+   "ambiance": {
+    "nom": "électrique",
+    "teinte": 300
+   }
+  },
+  "calendrier": [
+   {
+    "t": "2026-12-28T14:30:00+00:00",
+    "titre": "President Trump Speaks",
+    "impact": 2,
+    "prevu": "",
+    "precedent": "",
+    "fr": "Discours du Président Trump",
+    "pourquoi": "Déclarations sur la Fed et les frappes à Cuba influençant le climat des affaires."
+   }
+  ],
+  "ambiance": {
+   "nom": "électrique",
+   "teinte": 300
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "lien": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "lien": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+    "lien": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+    "lien": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+    "lien": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+    "lien": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+    "lien": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+    "lien": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "lien": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+    "lien": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "lien": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Historic Paris BHV department store closes after 170 years",
+    "lien": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
+    "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "lien": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Serbia's student-led movement declares victory in presidential election",
+    "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "lien": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Japan executes man who stabbed 19 people in a care home",
+    "lien": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+    "lien": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Why did Trump strike Cuba now?",
+    "lien": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+    "lien": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "World reacts to US strikes on Cuba",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+    "lien": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+    "lien": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+    "lien": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Why Iraq Won't Leave OPEC in 2027",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+    "lien": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+    "lien": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "India Adds Record Renewable Energy Capacity in 2026",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+    "lien": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-27",
   "maj": "2026-12-27T18:29:49.253535+00:00",
   "seance": "2026-12-24",
@@ -252,257 +548,6 @@
     "source": "OilPrice",
     "titre": "7 Commodities That Could Choke the Clean Energy Boom",
     "lien": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-26",
-  "maj": "2026-12-26T18:09:41.551266+00:00",
-  "seance": "2026-12-24",
-  "cours": [
-   {
-    "nom": "S&P 500",
-    "valeur": 7430.93,
-    "var": 0.47
-   },
-   {
-    "nom": "Nasdaq",
-    "valeur": 25187.15,
-    "var": 0.3
-   },
-   {
-    "nom": "Dow Jones",
-    "valeur": 50539.15,
-    "var": 0.61
-   },
-   {
-    "nom": "Pétrole WTI",
-    "valeur": 80.93,
-    "var": -0.31
-   },
-   {
-    "nom": "Taux US 10 ans",
-    "valeur": 5.03,
-    "var": 0.0
-   },
-   {
-    "nom": "VIX (peur)",
-    "valeur": 14.82,
-    "var": -5.48
-   }
-  ],
-  "resume": {
-   "titre": "Entre optimisme boursier et turbulences géopolitiques : quel cap pour le S&P 500 ?",
-   "en_bref": "Le S&P 500 a terminé la séance du 24 décembre en hausse de 0,47 % à 7430,93 points, reflétant une confiance persistante des investisseurs. À l'approche de l'ouverture de ce 26 décembre, le marché semble digérer les tensions internationales tout en restant attentif aux fondamentaux des entreprises.",
-   "analyse": [
-    {
-     "titre": "Contexte global et confiance",
-     "texte": "Le marché actions témoigne d'une résilience remarquable malgré une actualité internationale chargée. La baisse de l'indice VIX, indicateur de la peur, suggère que les investisseurs privilégient la stabilité actuelle des indices. Cette confiance soutient les valorisations, bien que la prudence reste de mise face aux événements mondiaux imprévisibles."
-    },
-    {
-     "titre": "Stabilité des taux d'intérêt",
-     "texte": "Les taux US à 10 ans se maintiennent à 5,03 % sans variation notable. Cette stabilité est un signal positif pour les valorisations boursières, car elle évite une pression immédiate sur les coûts d'emprunt des entreprises. Une absence de volatilité sur ce front permet aux investisseurs de se concentrer sur la croissance interne des sociétés."
-    },
-    {
-     "titre": "Géopolitique et marché pétrolier",
-     "texte": "Des tensions accrues dans le détroit d'Hormuz et des conflits au Moyen-Orient introduisent un risque sur l'approvisionnement énergétique. Bien que le WTI ait reculé de 0,31 %, ces zones de friction géopolitique menacent d'injecter de la volatilité sur les prix des matières premières. Toute perturbation prolongée pourrait peser sur les coûts opérationnels des entreprises globales."
-    },
-    {
-     "titre": "Poids technologique et résultats",
-     "texte": "La croissance des bénéfices du S&P 500 demeure largement dépendante de leaders comme Nvidia et Micron. Cette concentration technologique est le moteur principal de la dynamique actuelle du marché. La capacité de ces entreprises à maintenir leur avance dans l'IA sera déterminante pour soutenir la tendance haussière des indices."
-    }
-   ],
-   "scenarios": {
-    "haussier": "Si la confiance observée lors de la clôture du 24 décembre se confirme, les indices pourraient poursuivre leur progression.",
-    "baissier": "Un regain de tension géopolitique ou une baisse marquée de la consommation après les fêtes pourrait inverser la tendance positive."
-   },
-   "sentiment": {
-    "haussier": 55,
-    "neutre": 30,
-    "baissier": 15,
-    "explication": "Le ton est globalement optimiste sur les marchés malgré un flux d'actualités internationales instable."
-   },
-   "calendrier": [],
-   "ambiance": {
-    "nom": "Sereine",
-    "teinte": 180
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Sereine",
-   "teinte": 180
-  },
-  "titres": [
-   {
-    "source": "MarketWatch",
-    "titre": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "lien": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "lien": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-    "lien": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-    "lien": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    "lien": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-    "lien": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-    "lien": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-    "lien": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Boxing Day sales footfall down 11% year on year",
-    "lien": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "lien": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "China warns of global economic chaos over US chip law",
-    "lien": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Are influencers changing the way we see car boot sales?",
-    "lien": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "lien": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Christmas shows 'our fears can be met with hope beyond measure'",
-    "lien": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Watch: Are Boxing Day sales as popular as they used to be?",
-    "lien": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "lien": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "lien": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "lien": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "At least 14 elderly people killed in retirement home fire in Brazil",
-    "lien": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Japan's defence minister admits failures over soldier's death",
-    "lien": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Love Is Blind South Africa fuels debate over paying bride prices",
-    "lien": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Bruce Willis' wife calls for US dementia registry",
-    "lien": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-    "lien": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Peruvians fight on Christmas Day to settle disputes",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-    "lien": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-    "lien": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Hezbollah supporters block Beirut airport road as protests resume",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "7 Commodities That Could Choke the Clean Energy Boom",
-    "lien": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "World’s Largest Wind Farm Begins Operations in North Sea",
-    "lien": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-    "lien": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html"
    }
   ]
  }
