@@ -1,83 +1,88 @@
 {
  "aujourdhui": {
   "date": "2026-12-29",
-  "maj": "2026-12-29T00:41:21.902720+00:00",
-  "seance": "2026-12-28",
+  "maj": "2026-12-29T20:49:18.166996+00:00",
+  "seance": "2026-12-29",
   "cours": [
    {
     "nom": "S&P 500",
-    "valeur": 7418.97,
-    "var": 0.32
+    "valeur": 7393.47,
+    "var": -0.18
    },
    {
     "nom": "Nasdaq",
-    "valeur": 25090.63,
-    "var": 0.23
+    "valeur": 24928.46,
+    "var": -0.51
    },
    {
     "nom": "Dow Jones",
-    "valeur": 50481.92,
-    "var": 0.05
+    "valeur": 50477.91,
+    "var": 0.04
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 80.05,
-    "var": -0.09
+    "valeur": 78.73,
+    "var": -1.73
    },
    {
     "nom": "Taux US 10 ans",
-    "valeur": 5.04,
-    "var": 0.24
+    "valeur": 5.06,
+    "var": 0.0
    },
    {
     "nom": "VIX (peur)",
-    "valeur": 15.43,
-    "var": -9.98
+    "valeur": 15.5,
+    "var": -0.32
    }
   ],
   "resume": {
-   "titre": "Entre tensions géopolitiques et pressions sur la Fed, le S&P 500 navigue en eaux troubles",
-   "en_bref": "Le S&P 500 a clôturé en légère hausse de 0,32 % hier à 7418,97, porté par une baisse notable de l'indice de peur VIX. La séance qui s'ouvre sera marquée par les incertitudes diplomatiques liées aux frappes américaines sur Cuba et les pressions politiques sur la Réserve fédérale.",
+   "titre": "Entre tensions géopolitiques et signaux techniques, le S&P 500 navigue en eaux troubles",
+   "en_bref": "Le S&P 500 a clôturé en léger repli hier, subissant les incertitudes persistantes des investisseurs. À l'approche de l'ouverture, le marché semble suspendu à la gestion des risques géopolitiques et à l'absence de rallye de fin d'année.",
    "analyse": [
     {
-     "titre": "Le contexte géopolitique sous haute tension",
-     "texte": "Les frappes américaines sur Cuba et les conflits persistants au Moyen-Orient créent une instabilité mondiale imprévisible. Ces tensions peuvent entraîner des pics de volatilité soudains sur les marchés financiers. Les investisseurs craignent que ces événements perturbent les chaînes d'approvisionnement et pèsent sur le moral des entreprises internationales."
+     "titre": "Contexte global : entre fragilité économique et inquiétudes",
+     "texte": "L'économie mondiale fait face à des signaux contradictoires, avec des craintes sur la croissance du PIB liées aux objectifs net-zéro et une hausse des dettes des ménages. Ce climat d'incertitude pèse sur le moral des investisseurs. En conséquence, les marchés pourraient continuer d'osciller selon la réaction des consommateurs face au coût de la vie."
     },
     {
-     "titre": "La Fed en ligne de mire politique",
-     "texte": "Les déclarations virulentes de Donald Trump qualifiant la Fed d'ennemi numéro un accroissent l'incertitude sur la trajectoire des taux. Avec un taux à 10 ans grimpant à 5,04 %, le coût du financement devient un frein pour la croissance. La pression politique pour réduire les taux malgré l'inflation pourrait brouiller la lisibilité des prochaines décisions monétaires."
+     "titre": "La Fed sous pression politique",
+     "texte": "Donald Trump a récemment désigné la Réserve fédérale comme un ennemi, exigeant une baisse des taux directeurs. Cette pression politique inédite crée une méfiance sur l'indépendance de la banque centrale. Si les taux restaient élevés à 5,06 %, le coût du crédit pourrait continuer d'étouffer les investissements des entreprises."
     },
     {
-     "titre": "Énergie et matières premières sous pression",
-     "texte": "Le pétrole WTI subit une légère baisse, tandis que le gaz naturel chute en raison d'une météo clémente. Cependant, les blocages logistiques et les risques sur les exportations d'énergie vers l'Europe maintiennent une vigilance sur les coûts de production. Ce contexte énergétique volatil influence directement les marges des entreprises industrielles du S&P 500."
+     "titre": "Tensions géopolitiques et énergie",
+     "texte": "Les récentes frappes américaines sur Cuba et les conflits au Moyen-Orient exacerbent l'instabilité internationale. Ces tensions provoquent des fluctuations sur le prix du pétrole, qui a reculé malgré les risques sur les chaînes d'approvisionnement. Une flambée des cours de l'énergie pourrait mécaniquement freiner la reprise économique globale."
     },
     {
-     "titre": "L'IA à la croisée des chemins",
-     "texte": "L'évolution des exportations de puces vers la Chine et les régulations sur l'intelligence artificielle deviennent des variables critiques pour les géants technologiques. Si le secteur a été le moteur principal du marché, les analystes commencent à anticiper une fin des profits faciles. La capacité des entreprises à maintenir leurs marges face à ces contraintes sera déterminante pour la tendance future."
+     "titre": "Technique et perspectives d'entreprises",
+     "texte": "Le marché observe avec inquiétude l'apparition potentielle d'un 'death cross' sur les indices majeurs, un signal technique historiquement baissier. Parallèlement, des enquêtes sur des entreprises comme Tesla et des difficultés dans certains secteurs industriels fragilisent la confiance. Ces éléments cumulés incitent les investisseurs à la prudence avant de prendre de nouvelles positions."
     }
    ],
    "scenarios": {
-    "haussier": "Si le calme revient sur le front cubain et que le VIX reste bas, le S&P 500 pourrait consolider ses gains de la veille.",
-    "baissier": "Une escalade géopolitique imprévue couplée à une hausse persistante des taux pourrait rapidement effacer la hausse enregistrée hier soir."
+    "haussier": "Une stabilisation géopolitique pourrait redonner confiance, permettant au S&P 500 de rebondir techniquement après le repli d'hier.",
+    "baissier": "La confirmation du 'death cross' technique, combinée à une escalade des tensions internationales, pourrait accentuer la pression vendeuse à l'ouverture."
    },
    "sentiment": {
-    "haussier": 30,
-    "neutre": 40,
-    "baissier": 30,
-    "explication": "Le ton est à une vigilance prudente, partagé entre la résilience des marchés et l'accumulation de risques géopolitiques."
+    "haussier": 20,
+    "neutre": 30,
+    "baissier": 50,
+    "explication": "Le ton est marqué par l'anxiété géopolitique et une crainte latente de retournement des signaux techniques boursiers."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "électrique",
-    "teinte": 30
+    "nom": "Incertitude",
+    "teinte": 45
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "électrique",
-   "teinte": 30
+   "nom": "Incertitude",
+   "teinte": 45
   },
   "titres": [
+   {
+    "source": "CNBC",
+    "titre": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "lien": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html"
+   },
    {
     "source": "CNBC",
     "titre": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -90,33 +95,8 @@
    },
    {
     "source": "MarketWatch",
-    "titre": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-    "lien": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-    "lien": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-    "lien": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-    "lien": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-    "lien": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-    "lien": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+    "titre": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+    "lien": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
    },
    {
     "source": "MarketWatch",
@@ -125,8 +105,38 @@
    },
    {
     "source": "MarketWatch",
-    "titre": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-    "lien": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories"
+    "titre": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+    "lien": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+    "lien": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Want to work less but not ready to retire? Here’s how to make the shift.",
+    "lien": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "lien": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+    "lien": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    "lien": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Discount retailer Poundstretcher on brink of administration",
+    "lien": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
@@ -135,28 +145,18 @@
    },
    {
     "source": "BBC Business",
-    "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "lien": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Historic Paris BHV department store closes after 170 years",
-    "lien": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
     "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
     "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Man who sofa surfed for two years calls for housing action",
+    "lien": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Cost of living increases debt concerns",
+    "lien": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Business",
@@ -165,118 +165,118 @@
    },
    {
     "source": "BBC Monde",
-    "titre": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    "lien": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+    "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    "titre": "US strike on Havana in maps and images",
+    "lien": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    "titre": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "lien": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    "titre": "One dead and five injured after California Sikh temple shooting",
+    "lien": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Serbia's student-led movement declares victory in presidential election",
-    "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    "titre": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "lien": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-    "lien": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+    "titre": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "lien": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    "titre": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "BBC Monde",
-    "titre": "Japan executes man who stabbed 19 people to death in a care home",
-    "lien": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+    "titre": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "lien": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "Trump blames Cuba for funding Black Lives Matter protests",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss"
+    "titre": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+    "lien": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "Morocco’s Israel ties face public opposition over Gaza war",
-    "lien": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+    "titre": "‘Hands off Cuba’: Protests continue over US air strikes",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "Why did the US attack Cuba?",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+    "titre": "MSF suspends South Sudan clinics after staff attacks",
+    "lien": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
-    "lien": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+    "titre": "UN Security Council members spar over US strike on Cuba, international law",
+    "lien": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "British couple imprisoned in Iran plead for international help",
-    "lien": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+    "titre": "Israel joining UNICEF board despite killing over 20,000 children",
+    "lien": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-    "lien": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+    "titre": "US envoy likens Cuba to Houthis at emergency UN meeting",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "Why did Trump strike Cuba now?",
-    "lien": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+    "titre": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+    "lien": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
    },
    {
     "source": "Al Jazeera",
-    "titre": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+    "titre": "US expands Tesla door handle probe to almost all vehicles in the country",
+    "lien": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
    },
    {
     "source": "OilPrice",
-    "titre": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
-    "lien": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html"
+    "titre": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
    },
    {
     "source": "OilPrice",
-    "titre": "Why Iraq Won't Leave OPEC in 2027",
-    "lien": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html"
+    "titre": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html"
    },
    {
     "source": "OilPrice",
-    "titre": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
-    "lien": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
+    "titre": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
+    "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html"
    },
    {
     "source": "OilPrice",
-    "titre": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
-    "lien": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html"
+    "titre": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+    "lien": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html"
    },
    {
     "source": "OilPrice",
-    "titre": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html"
+    "titre": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+    "lien": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html"
    },
    {
     "source": "OilPrice",
-    "titre": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
-    "lien": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html"
+    "titre": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
    },
    {
     "source": "OilPrice",
-    "titre": "India Adds Record Renewable Energy Capacity in 2026",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html"
+    "titre": "How Long Could Cuba Hold Out Against a US Invasion?",
+    "lien": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html"
    }
   ]
  },
