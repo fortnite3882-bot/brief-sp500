@@ -1,7 +1,7 @@
 {
  "aujourdhui": {
   "date": "2026-12-29",
-  "maj": "2026-12-29T00:14:48.485823+00:00",
+  "maj": "2026-12-29T00:41:21.902720+00:00",
   "seance": "2026-12-28",
   "cours": [
    {
@@ -21,8 +21,8 @@
    },
    {
     "nom": "Pétrole WTI",
-    "valeur": 80.12,
-    "var": 0.0
+    "valeur": 80.05,
+    "var": -0.09
    },
    {
     "nom": "Taux US 10 ans",
@@ -37,45 +37,45 @@
   ],
   "resume": {
    "titre": "Entre tensions géopolitiques et pressions sur la Fed, le S&P 500 navigue en eaux troubles",
-   "en_bref": "Le S&P 500 a clôturé hier en hausse de 0,32 %, soutenu par un apaisement notable de l'indice VIX, signe d'une confiance relative malgré une instabilité globale. À l'approche de l'ouverture de Wall Street, les investisseurs restent prudents face aux déclarations politiques musclées et aux risques persistants sur les taux.",
+   "en_bref": "Le S&P 500 a clôturé en légère hausse de 0,32 % hier à 7418,97, porté par une baisse notable de l'indice de peur VIX. La séance qui s'ouvre sera marquée par les incertitudes diplomatiques liées aux frappes américaines sur Cuba et les pressions politiques sur la Réserve fédérale.",
    "analyse": [
     {
-     "titre": "Contexte global et géopolitique",
-     "texte": "L'actualité est marquée par des tensions accrues, notamment les frappes américaines sur Cuba et des conflits régionaux persistants, créant un climat d'incertitude. Ces événements perturbent les chaînes logistiques et pèsent sur le sentiment des investisseurs internationaux. La volatilité pourrait augmenter si ces foyers de tension s'étendent, affectant les flux financiers mondiaux."
+     "titre": "Le contexte géopolitique sous haute tension",
+     "texte": "Les frappes américaines sur Cuba et les conflits persistants au Moyen-Orient créent une instabilité mondiale imprévisible. Ces tensions peuvent entraîner des pics de volatilité soudains sur les marchés financiers. Les investisseurs craignent que ces événements perturbent les chaînes d'approvisionnement et pèsent sur le moral des entreprises internationales."
     },
     {
-     "titre": "La Fed sous pression politique",
-     "texte": "Les critiques virulentes de Donald Trump envers la Réserve fédérale, qualifiée d'ennemi, créent une atmosphère de défiance institutionnelle. Bien que ces déclarations appellent à une baisse des taux, l'indépendance de la Fed limite l'impact réel sur la politique monétaire actuelle. Une telle rhétorique installe cependant un doute durable chez les investisseurs quant à la stabilité de la stratégie anti-inflationniste."
+     "titre": "La Fed en ligne de mire politique",
+     "texte": "Les déclarations virulentes de Donald Trump qualifiant la Fed d'ennemi numéro un accroissent l'incertitude sur la trajectoire des taux. Avec un taux à 10 ans grimpant à 5,04 %, le coût du financement devient un frein pour la croissance. La pression politique pour réduire les taux malgré l'inflation pourrait brouiller la lisibilité des prochaines décisions monétaires."
     },
     {
-     "titre": "Énergie et matières premières",
-     "texte": "Le cours du pétrole WTI stagne alors que les exportations de brut américain ralentissent, tandis que les prix du gaz naturel chutent en raison d'une météo clémente. Ces variations reflètent des inquiétudes sur l'offre et la demande mondiale, essentielles pour la rentabilité des entreprises énergétiques du S&P 500. Le marché surveille désormais la viabilité des nouvelles frontières d'exploration énergétique face aux restrictions européennes."
+     "titre": "Énergie et matières premières sous pression",
+     "texte": "Le pétrole WTI subit une légère baisse, tandis que le gaz naturel chute en raison d'une météo clémente. Cependant, les blocages logistiques et les risques sur les exportations d'énergie vers l'Europe maintiennent une vigilance sur les coûts de production. Ce contexte énergétique volatil influence directement les marges des entreprises industrielles du S&P 500."
     },
     {
-     "titre": "Entreprises, IA et exportations",
-     "texte": "Le secteur technologique fait face à un double défi : le refus de Trump de signer des restrictions strictes sur l'exportation de puces IA et les scandales liés aux fournisseurs comme Megaspeed. Si l'IA reste un moteur de croissance, la fin des profits faciles oblige les investisseurs à être plus sélectifs. Les entreprises devront prouver leur résilience face à ce cadre réglementaire et géopolitique en constante mutation."
+     "titre": "L'IA à la croisée des chemins",
+     "texte": "L'évolution des exportations de puces vers la Chine et les régulations sur l'intelligence artificielle deviennent des variables critiques pour les géants technologiques. Si le secteur a été le moteur principal du marché, les analystes commencent à anticiper une fin des profits faciles. La capacité des entreprises à maintenir leurs marges face à ces contraintes sera déterminante pour la tendance future."
     }
    ],
    "scenarios": {
-    "haussier": "La détente sur le VIX observée hier pourrait se poursuivre si les tensions géopolitiques immédiates se stabilisent, poussant le S&P 500 vers de nouveaux sommets.",
-    "baissier": "Une escalade verbale contre la Fed ou une crise d'approvisionnement imprévue pourrait briser l'optimisme de la clôture d'hier, entraînant une correction rapide du marché."
+    "haussier": "Si le calme revient sur le front cubain et que le VIX reste bas, le S&P 500 pourrait consolider ses gains de la veille.",
+    "baissier": "Une escalade géopolitique imprévue couplée à une hausse persistante des taux pourrait rapidement effacer la hausse enregistrée hier soir."
    },
    "sentiment": {
     "haussier": 30,
     "neutre": 40,
     "baissier": 30,
-    "explication": "Le ton est à une vigilance prudente, oscillant entre des résultats boursiers positifs et un environnement politique mondial hautement imprévisible."
+    "explication": "Le ton est à une vigilance prudente, partagé entre la résilience des marchés et l'accumulation de risques géopolitiques."
    },
    "calendrier": [],
    "ambiance": {
-    "nom": "Tendu",
-    "teinte": 20
+    "nom": "électrique",
+    "teinte": 30
    }
   },
   "calendrier": [],
   "ambiance": {
-   "nom": "Tendu",
-   "teinte": 20
+   "nom": "électrique",
+   "teinte": 30
   },
   "titres": [
    {
@@ -205,6 +205,26 @@
    },
    {
     "source": "Al Jazeera",
+    "titre": "Trump blames Cuba for funding Black Lives Matter protests",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Morocco’s Israel ties face public opposition over Gaza war",
+    "lien": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Why did the US attack Cuba?",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
+    "lien": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
     "titre": "British couple imprisoned in Iran plead for international help",
     "lien": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
    },
@@ -222,26 +242,6 @@
     "source": "Al Jazeera",
     "titre": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-    "lien": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "World reacts to US strikes on Cuba",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-    "lien": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-    "lien": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
    },
    {
     "source": "OilPrice",
