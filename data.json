@@ -1,5 +1,281 @@
 {
  "aujourdhui": {
+  "date": "2026-12-31",
+  "maj": "2026-12-31T20:34:41.846360+00:00",
+  "seance": "2026-12-31",
+  "cours": [
+   {
+    "nom": "S&P 500",
+    "valeur": 7262.07,
+    "var": -0.72
+   },
+   {
+    "nom": "Nasdaq",
+    "valeur": 24482.5,
+    "var": -0.85
+   },
+   {
+    "nom": "Dow Jones",
+    "valeur": 49488.87,
+    "var": -0.71
+   },
+   {
+    "nom": "Taux US 10 ans",
+    "valeur": 5.2,
+    "var": 1.29
+   },
+   {
+    "nom": "VIX (peur)",
+    "valeur": 17.92,
+    "var": 1.7
+   }
+  ],
+  "resume": {
+   "titre": "Le S&P 500 face à l'incertitude : entre craintes inflationnistes et tensions géopolitiques",
+   "en_bref": "Le S&P 500 a clôturé l'année 2026 en baisse de 0,72 %, reflétant une nervosité accrue des marchés financiers. À l'ouverture de cette séance du 31 décembre, les investisseurs restent prudents face à la montée des taux obligataires et aux tensions internationales.",
+   "analyse": [
+    {
+     "titre": "Le spectre des taux élevés",
+     "texte": "La Fed a laissé entendre dans ses minutes qu'elle pourrait poursuivre ses hausses de taux face à une inflation persistante. Cette perspective maintient les taux obligataires à 5,2 %, rendant le financement des entreprises plus coûteux. Pour l'investisseur, cela signifie une pression baissière sur les actions, car les obligations deviennent une alternative plus attractive."
+    },
+    {
+     "titre": "La prime de risque pétrolière",
+     "texte": "Les cours du pétrole bondissent de 5,7 % en raison des menaces de frappes américaines contre l'Iran, réintroduisant une 'prime de guerre'. Ce choc sur l'énergie pourrait alimenter l'inflation globale et peser sur les marges des entreprises. La volatilité du secteur énergétique devient donc un facteur clé pour surveiller la stabilité du marché boursier."
+    },
+    {
+     "titre": "Tensions commerciales et technologiques",
+     "texte": "Le bannissement des voitures chinoises par les États-Unis et la course à l'IA marquent un tournant protectionniste majeur pour 2027. Ces décisions affectent directement les chaînes d'approvisionnement mondiales et la compétitivité des entreprises tech américaines. Cette polarisation pourrait limiter la croissance des profits à l'international pour les géants du S&P 500."
+    },
+    {
+     "titre": "Climat de méfiance généralisée",
+     "texte": "Entre les cyberattaques coûteuses et les scandales de gouvernance, la confiance des investisseurs est mise à l'épreuve. L'indice VIX en hausse de 1,7 % montre que la peur revient sur les marchés. La prudence est de mise pour les épargnants cherchant une visibilité claire dans ce contexte de fin d'année instable."
+    }
+   ],
+   "scenarios": {
+    "haussier": "Une désescalade diplomatique au Moyen-Orient pourrait apaiser les cours du pétrole et relancer l'appétit pour le risque en cette fin de séance.",
+    "baissier": "Si les craintes sur les taux et les risques géopolitiques persistent, le S&P 500 pourrait accentuer ses pertes de la clôture d'hier."
+   },
+   "sentiment": {
+    "haussier": 20,
+    "neutre": 30,
+    "baissier": 50,
+    "explication": "Le ton des titres est dominé par l'anxiété géopolitique et les craintes économiques persistantes pour 2027."
+   },
+   "calendrier": [],
+   "ambiance": {
+    "nom": "Alerte",
+    "teinte": 10
+   }
+  },
+  "calendrier": [],
+  "ambiance": {
+   "nom": "Alerte",
+   "teinte": 10
+  },
+  "titres": [
+   {
+    "source": "CNBC",
+    "titre": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "lien": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Prediction market traders are split on rate outlook for 2027",
+    "lien": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+   },
+   {
+    "source": "CNBC",
+    "titre": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "lien": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+    "lien": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+    "lien": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+    "lien": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "How the stock market has been transformed heading into 2027",
+    "lien": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "lien": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+    "lien": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "lien": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+   },
+   {
+    "source": "MarketWatch",
+    "titre": "Want to work less but not ready to retire? Here’s how to make the shift.",
+    "lien": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Why has the US banned Chinese cars?",
+    "lien": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+    "lien": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Household energy bills forecast to fall in spring - but by just 1%",
+    "lien": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Trump signs legislation to ban Chinese cars from US market",
+    "lien": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Bet365 boss gets £276m payout but profits fall",
+    "lien": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "lien": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    "lien": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Business",
+    "titre": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "lien": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "lien": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "lien": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "lien": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Trump signs legislation to ban Chinese cars from US market",
+    "lien": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "lien": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "lien": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "BBC Monde",
+    "titre": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "lien": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Cities across the world are welcoming 2027",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Cuba opposition leader released after 57-hour detention, NGO says",
+    "lien": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+    "lien": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Could the war in Sudan spread beyond its borders?",
+    "lien": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "In rare move, Trump administration continues TPS legal status for Ukraine",
+    "lien": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "FCC approves second US data centre project in space",
+    "lien": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss"
+   },
+   {
+    "source": "Al Jazeera",
+    "titre": "Trump signs law targeting Chinese vehicle technology over US security fears",
+    "lien": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
+    "lien": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Oil’s War Premium Returns With a Vengeance",
+    "lien": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+    "lien": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "U.S. Rig Count Posts First Annual Gain Since 2022",
+    "lien": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html"
+   },
+   {
+    "source": "OilPrice",
+    "titre": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+   }
+  ]
+ },
+ "hier": {
   "date": "2026-12-30",
   "maj": "2026-12-30T23:31:36.568937+00:00",
   "seance": "2026-12-30",
@@ -287,287 +563,6 @@
     "source": "OilPrice",
     "titre": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
     "lien": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html"
-   }
-  ]
- },
- "hier": {
-  "date": "2026-12-29",
-  "maj": "2026-12-29T20:49:18.166996+00:00",
-  "seance": "2026-12-29",
-  "cours": [
-   {
-    "nom": "S&P 500",
-    "valeur": 7393.47,
-    "var": -0.18
-   },
-   {
-    "nom": "Nasdaq",
-    "valeur": 24928.46,
-    "var": -0.51
-   },
-   {
-    "nom": "Dow Jones",
-    "valeur": 50477.91,
-    "var": 0.04
-   },
-   {
-    "nom": "Pétrole WTI",
-    "valeur": 78.73,
-    "var": -1.73
-   },
-   {
-    "nom": "Taux US 10 ans",
-    "valeur": 5.06,
-    "var": 0.0
-   },
-   {
-    "nom": "VIX (peur)",
-    "valeur": 15.5,
-    "var": -0.32
-   }
-  ],
-  "resume": {
-   "titre": "Entre tensions géopolitiques et signaux techniques, le S&P 500 navigue en eaux troubles",
-   "en_bref": "Le S&P 500 a clôturé en léger repli hier, subissant les incertitudes persistantes des investisseurs. À l'approche de l'ouverture, le marché semble suspendu à la gestion des risques géopolitiques et à l'absence de rallye de fin d'année.",
-   "analyse": [
-    {
-     "titre": "Contexte global : entre fragilité économique et inquiétudes",
-     "texte": "L'économie mondiale fait face à des signaux contradictoires, avec des craintes sur la croissance du PIB liées aux objectifs net-zéro et une hausse des dettes des ménages. Ce climat d'incertitude pèse sur le moral des investisseurs. En conséquence, les marchés pourraient continuer d'osciller selon la réaction des consommateurs face au coût de la vie."
-    },
-    {
-     "titre": "La Fed sous pression politique",
-     "texte": "Donald Trump a récemment désigné la Réserve fédérale comme un ennemi, exigeant une baisse des taux directeurs. Cette pression politique inédite crée une méfiance sur l'indépendance de la banque centrale. Si les taux restaient élevés à 5,06 %, le coût du crédit pourrait continuer d'étouffer les investissements des entreprises."
-    },
-    {
-     "titre": "Tensions géopolitiques et énergie",
-     "texte": "Les récentes frappes américaines sur Cuba et les conflits au Moyen-Orient exacerbent l'instabilité internationale. Ces tensions provoquent des fluctuations sur le prix du pétrole, qui a reculé malgré les risques sur les chaînes d'approvisionnement. Une flambée des cours de l'énergie pourrait mécaniquement freiner la reprise économique globale."
-    },
-    {
-     "titre": "Technique et perspectives d'entreprises",
-     "texte": "Le marché observe avec inquiétude l'apparition potentielle d'un 'death cross' sur les indices majeurs, un signal technique historiquement baissier. Parallèlement, des enquêtes sur des entreprises comme Tesla et des difficultés dans certains secteurs industriels fragilisent la confiance. Ces éléments cumulés incitent les investisseurs à la prudence avant de prendre de nouvelles positions."
-    }
-   ],
-   "scenarios": {
-    "haussier": "Une stabilisation géopolitique pourrait redonner confiance, permettant au S&P 500 de rebondir techniquement après le repli d'hier.",
-    "baissier": "La confirmation du 'death cross' technique, combinée à une escalade des tensions internationales, pourrait accentuer la pression vendeuse à l'ouverture."
-   },
-   "sentiment": {
-    "haussier": 20,
-    "neutre": 30,
-    "baissier": 50,
-    "explication": "Le ton est marqué par l'anxiété géopolitique et une crainte latente de retournement des signaux techniques boursiers."
-   },
-   "calendrier": [],
-   "ambiance": {
-    "nom": "Incertitude",
-    "teinte": 45
-   }
-  },
-  "calendrier": [],
-  "ambiance": {
-   "nom": "Incertitude",
-   "teinte": 45
-  },
-  "titres": [
-   {
-    "source": "CNBC",
-    "titre": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-    "lien": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-    "lien": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
-   },
-   {
-    "source": "CNBC",
-    "titre": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "lien": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-    "lien": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "lien": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-    "lien": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-    "lien": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Want to work less but not ready to retire? Here’s how to make the shift.",
-    "lien": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "lien": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-    "lien": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories"
-   },
-   {
-    "source": "MarketWatch",
-    "titre": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "lien": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Discount retailer Poundstretcher on brink of administration",
-    "lien": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
-    "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
-    "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Man who sofa surfed for two years calls for housing action",
-    "lien": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "Cost of living increases debt concerns",
-    "lien": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Business",
-    "titre": "'I'm not a size 10!' - Your rights to return Christmas presents",
-    "lien": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "US strike on Havana in maps and images",
-    "lien": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "lien": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "One dead and five injured after California Sikh temple shooting",
-    "lien": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-    "lien": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Pope welcomes Chow Chow puppy Max to Vatican",
-    "lien": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "BBC Monde",
-    "titre": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "lien": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-    "lien": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "‘Hands off Cuba’: Protests continue over US air strikes",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "MSF suspends South Sudan clinics after staff attacks",
-    "lien": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "UN Security Council members spar over US strike on Cuba, international law",
-    "lien": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "Israel joining UNICEF board despite killing over 20,000 children",
-    "lien": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US envoy likens Cuba to Houthis at emergency UN meeting",
-    "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-    "lien": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
-   },
-   {
-    "source": "Al Jazeera",
-    "titre": "US expands Tesla door handle probe to almost all vehicles in the country",
-    "lien": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Colombia Turns to More Imported LNG as Domestic Production Falls",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
-    "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
-    "lien": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "The Trillion-Dollar Race to Fix the World’s Power Grids",
-    "lien": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
-    "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
-   },
-   {
-    "source": "OilPrice",
-    "titre": "How Long Could Cuba Hold Out Against a US Invasion?",
-    "lien": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html"
    }
   ]
  }
